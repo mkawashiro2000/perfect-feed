@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <id>https://perfect-feed.kawashiro.dev</id>
   <title>Perfect Feed — Noticias en Español</title>
-  <updated>2026-12-01T13:21:10.637691+00:00</updated>
+  <updated>2026-12-02T13:18:33.141807+00:00</updated>
   <author>
     <name>Perfect Feed</name>
   </author>
@@ -11,65 +11,9 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Noticias de tecnología, F1, data science y economía traducidas al español, con tasas de cambio de República Dominicana.</subtitle>
   <entry>
-    <id>https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html</id>
-    <title>[Economía] Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing</title>
-    <updated>2026-12-01T13:21:10.638933+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"/>
-    <summary>La empresa de criptomonedas World Liberty Financial, apoyada por la familia de Donald Trump, tenía un pool de criptomonedas valioso $105 millones. Sin embargo, el valor de su token de gobernanza, WLFI, cayó más del 50% el fin de semana pasado. Como resultado, los prestamistas quedaron con casi nada, ya que solo quedaban $10 en el pool. La empresa afirmó que el valor del token no afecta su respaldo, pero la situación ha generado preocupación entre los inversores. La empresa también ha vendido activos para pagar deudas y ha reducido el precio de liquidación de su token. La situación ha generado especulaciones sobre qué desencadenó el colapso del valor del token.
-
-Por qué importa:
-La situación de World Liberty Financial es preocupante porque la empresa es 38% propiedad de una entidad afiliada a la familia de Donald Trump; La empresa ha estado involucrada en controversias legales, incluyendo una demanda de $2 mil millones por parte de un ciudadano chino que alega que la empresa ha sido corrupta. La empresa ha negado las acusaciones, pero la situación ha generado dudas sobre su estabilidad financiera; La caída del valor del token de la empresa ha generado preocupación entre los inversores y ha llevado a algunos a cuestionar la solidez de la empresa.</summary>
-    <published>2026-11-30T13:01:13+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html</id>
-    <title>[Economía] Un fallo de router en el sistema de la FAA causó un parón nacional de tráfico aéreo en Estados Unidos.</title>
-    <updated>2026-12-01T13:21:10.638898+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html"/>
-    <summary>El 13 de noviembre, el sistema de la FAA se sobrecargó con mensajes debido a una incompatibilidad entre dos tipos de routers de red, lo que llevó a un parón nacional de tráfico aéreo. L3Harris Technologies atribuyó el fallo a la incompatibilidad y a una reciente actualización de circuito telefónico de cobre a fibra. El fallo afectó a 17 de los 22 centros de control de tráfico aéreo y a varias instalaciones de radar de terminales. Se cancelaron aproximadamente 18.000 vuelos entre el 13 y el 16 de noviembre, con retrasos y cancelaciones que se extendieron hasta el fin de semana. Los afectados incluyeron a cientos de miles de pasajeros, lo que fue solo el segundo parón nacional desde 9/11. Las aerolíneas American Airlines, Delta Air Lines, Southwest Airlines y United Airlines fueron las más afectadas, con cancelaciones de vuelos del 23% al 18% de su programación. El presidente Donald Trump negó cualquier responsabilidad por el parón. Después del incidente, el secretario de transporte Sean Duffy solicitó a Congresso $50 mil millones para actualizaciones del sistema de control aéreo estadounidense y proyectos de aeropuertos.
-
-Por qué importa:
-El fallo del sistema de la FAA tuvo un impacto significativo en la industria aérea y en los viajeros, quienes se vieron afectados por retrasos y cancelaciones de vuelos. El incidente también resaltó la necesidad de actualizaciones del sistema de control aéreo estadounidense, que ha sido criticado por su edad y complejidad.</summary>
-    <published>2026-12-01T05:50:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html</id>
-    <title>[Economía] Aprobación de Tata Sons para plan de IPO, poniendo en conflicto a la mayoría de accionistas</title>
-    <updated>2026-12-01T13:21:10.638860+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html"/>
-    <summary>El plan de IPO de Tata Sons, la empresa matriz de la conglomeración india que posee Jaguar Land Rover, Air India y el proveedor clave de Apple Tata Electronics, fue aprobado por el consejo de administración el lunes, pero enfrenta desafíos legales y regulatorios que podrían alterar su lista. El consejo también rechazó una propuesta alternativa del mayor accionista Tata Trusts, Chair Noel Tata, quien había desafiado la reelección del presidente ejecutivo N. Chandrasekaran en la Corte de Bombay. La decisión de proceder con el IPO está condicionada a la resolución final de la corte. El conflicto entre Chandrasekaran y Tata Trusts se centra en la diferencia en cómo deben operar la empresa. Mientras que Chandrasekaran quiere listar la empresa para financiar sus inversiones, Tata Trusts quiere mantenerla privada y conservar capital para maximizar los rendimientos para los accionistas. El consejo de Tata Sons ha aprobado la lista, pero el próximo paso requiere la aprobación de los accionistas, lo que podría ser difícil dada la oposición de Tata Trusts. La empresa también enfrenta desafíos legales y regulatorios, incluyendo la necesidad de cumplir con las normas del Banco de la India y la resolución de la disputa pendiente en la Corte de Bombay. El plazo para la lista es el 11 de diciembre y la empresa necesita presentar un plan de lista y cumplir con las normas antes de ese plazo.
-
-Por qué importa:
-La aprobación del plan de IPO de Tata Sons es importante porque podría tener un impacto significativo en la industria financiera india y en la economía en general. La empresa es una de las más grandes y exitosas de la India y su lista podría ser una de las más grandes y exitosas de la historia; Sin embargo, la disputa entre Chandrasekaran y Tata Trusts también podría tener consecuencias negativas para la empresa y sus accionistas.</summary>
-    <published>2026-12-01T08:33:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html</id>
-    <title>[Economía] Nvidia anuncia Nemotron 4 con el modelo abierto campeón Huang de regreso al timón</title>
-    <updated>2026-12-01T13:21:10.638821+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"/>
-    <summary>Nvidia anunció nuevos modelos de inteligencia artificial abiertos, incluyendo Nemotron 4, su último modelo de frontera para el código y los agentes. El anuncio reafirma el papel de Nvidia como uno de los principales patrocinadores corporativos de modelos abiertos. Kari Briski, vicepresidenta de Nvidia para software de inteligencia genérica, afirmó que los modelos abiertos son una "comitment a largo plazo" para la empresa. Nvidia es el mayor contribuyente de datos y modelos de inteligencia a Hugging Face, según Briski. La empresa anunció planes para comprar Hugging Face por casi $13 mil millones en septiembre. El CEO de Nvidia, Jensen Huang, está enfrentando preguntas en el Congreso debido a un escándalo de relaciones. Huang se retiró después de que The New York Times informó que había tenido una relación con una mujer creída ser una activista de inteligencia china. El modelo abierto Nemotron 4 se lanzará en tres tamaños: Ultra, Super y Lightning. Super será el primero en lanzarse en 2027 y será preciso para el código y el trabajo de conocimiento. La empresa también lanzará nuevos modelos de inteligencia para la biotecnología, vehículos autónomos, robots y análisis de datos estructurados.
-
-Por qué importa:
-La noticia de Nvidia sobre Nemotron 4 es significativa porque refuerza la posición de la empresa como defensora de los modelos abiertos; La preocupación sobre la seguridad de los modelos abiertos es un tema de debate, ya que algunos de los mejores modelos abiertos fueron desarrollados por empresas chinas. La decisión de Nvidia de lanzar Nemotron 4 en tres tamaños es un paso importante hacia la implementación de modelos abiertos en una variedad de aplicaciones.</summary>
-    <published>2026-12-01T10:00:01+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html</id>
     <title>[Economía] S&amp;P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions</title>
-    <updated>2026-12-01T13:21:10.638782+00:00</updated>
+    <updated>2026-12-02T13:18:33.142955+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -83,7 +27,7 @@ Saxo Bank ha presentado sus predicciones más audaces para 2027, que incluyen es
   <entry>
     <id>https://www.cnbc.com/2026/12/01/anthropic-stock-options-traders.html</id>
     <title>[Economía] Las acciones de Anthropic regresan a sus altos de IPO y los traders apostan por ganancias aún mayores</title>
-    <updated>2026-12-01T13:21:10.638743+00:00</updated>
+    <updated>2026-12-02T13:18:33.142922+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -95,79 +39,65 @@ La recuperación de Anthropic es importante porque refleja la creciente confianz
     <published>2026-12-01T12:45:01+00:00</published>
   </entry>
   <entry>
-    <id>https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/</id>
-    <title>[Data Science] Construyendo un cliente MCP en Python desde cero</title>
-    <updated>2026-12-01T13:21:10.638707+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html</id>
+    <title>[Economía] El comité bancario del Senado está dispuesto a forzar a la secretaria de Comercio a testificar sobre Nvidia</title>
+    <updated>2026-12-02T13:18:33.142886+00:00</updated>
     <author>
-      <name>MachineLearningMastery.com</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://machinelearningmastery.com/building-an-mcp-client-in-python-from-scratch/"/>
-    <summary>El artículo guía al lector a construir un cliente MCP en Python utilizando la biblioteca MCP Python SDK 2.0. El proceso implica crear un servidor local utilizando el comando uv run explore.py, probar la conexión y luego desarrollar un cliente que se comunica con el servidor y convierte los resultados en el formato de Claude. El cliente utiliza la biblioteca mcp y la herramienta uv para establecer la conexión y ejecutar las herramientas. El proceso se complica con la gestión de errores y la convención de herramientas. El artículo cubre los pasos necesarios para construir un cliente MCP completo y funcional. El cliente se utiliza para ejecutar herramientas y convierte los resultados en el formato de Claude. El proceso se complica con la gestión de errores y la convención de herramientas. El artículo proporciona una guía detallada para construir un cliente MCP en Python desde cero.
+    <link href="https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"/>
+    <summary>El comité bancario del Senado, presidido por Tim Scott, está dispuesto a forzar a la secretaria de Comercio, Howard Lutnick, a testificar sobre Nvidia después de que este renegó en su compromiso de hacerlo. Lutnick había acordado testificar sobre Nvidia en noviembre, pero luego cambió de opinión; El comité está solicitando que Lutnick retorne a testificar y está dispuesto a tomar medidas legales para lograrlo. El comité también está investigando la posible división de chips de inteligencia avanzada a China; El secretario de Comercio había acordado testificar voluntariamente, pero luego cambió de opinión. El comité está trabajando para obtener respuestas sobre la situación y está dispuesto a seguir adelante con su investigación. El senador John Kennedy ha dicho que está dispuesto a votar a favor de la solicitud de Lutnick para ser forzado a testificar. El comité está trabajando para obtener respuestas sobre la situación y está dispuesto a seguir adelante con su investigación. El comité está solicitando que Lutnick retorne a testificar y está dispuesto a tomar medidas legales para lograrlo. El comité está investigando la posible división de chips de inteligencia avanzada a China. El comité está trabajando para obtener respuestas sobre la situación y está dispuesto a seguir adelante con su investigación. El comité está dispuesto a seguir adelante con su investigación y está trabajando para obtener respuestas sobre la situación.
 
 Por qué importa:
-El cliente MCP es una herramienta importante en el entorno de Anthropic, y su construcción requiere una comprensión profunda de la biblioteca MCP Python SDK 2.0 y la convención de herramientas; El artículo proporciona una guía detallada para construir un cliente MCP completo y funcional. El proceso implica crear un servidor local utilizando el comando uv run explore.py, probar la conexión y luego desarrollar un cliente que se comunica con el servidor y convierte los resultados en el formato de Claude; El cliente se utiliza para ejecutar herramientas y convierte los resultados en el formato de Claude; El proceso se complica con la gestión de errores y la convención de herramientas.</summary>
-    <published>2026-11-30T11:00:00+00:00</published>
+La situación es importante porque involucra la posible división de chips de inteligencia avanzada a China, lo que plantea preocupaciones de seguridad nacional. El comité está trabajando para obtener respuestas sobre la situación y está dispuesto a seguir adelante con su investigación.</summary>
+    <published>2026-12-02T04:20:11+00:00</published>
   </entry>
   <entry>
-    <id>https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent</id>
-    <title>[Data Science] 5 útiles scripts de Python para construir tu primer agente de inteligencia artificial</title>
-    <updated>2026-12-01T13:21:10.638671+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html</id>
+    <title>[Economía] MLB comienza lockout de jugadores después de fallar en alcanzar un nuevo acuerdo colectivo</title>
+    <updated>2026-12-02T13:18:33.142853+00:00</updated>
     <author>
-      <name>KDnuggets</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent"/>
-    <summary>El artículo presenta 5 scripts de Python prácticos para construir un primer agente de inteligencia artificial. Los scripts cubren temas como el uso de herramientas, la planificación, la memoria, la recuperación de errores y la seguridad. Los autores explican cómo construir un agente que decida qué hacer a continuación, utilice herramientas para llevar a cabo acciones, evalúe los resultados y repita el proceso hasta que se complete. Los scripts también cubren la creación de un modelo que pueda aprender y adaptarse. Los autores recomiendan comenzar con los modos de prueba en línea para entender los principios básicos y luego cambiar a un modelo de su elección y hacer cambios gradualmente. El artículo también destaca la importancia de la seguridad y la privacidad en la construcción de agentes de inteligencia artificial.
+    <link href="https://www.cnbc.com/2026/12/02/mlb-agreement-players-lockout.html"/>
+    <summary>Major League Baseball comenzó una lockout de sus jugadores a las 12:01 a.m. ET del miércoles después de fallar en alcanzar un nuevo acuerdo colectivo con la Asociación de Jugadores de MLB. El comisionado Rob Manfred anunció el movimiento en una carta a los fanáticos. El acuerdo colectivo anterior, firmado en 2022, introdujo cambios como el reloj de lanzamiento y el sistema de desafío automático de pelotas o strikes. La lockout ha congelado las firmas de agentes libres y las transacciones hasta que se llegue a un nuevo acuerdo. Los jugadores y los clubes no pueden comunicarse ni realizar negocios oficiales entre sí durante el lockout. El comisionado Manfred dijo que el lockout le dará a ambos lados la oportunidad de resolver sus diferencias durante el verano y evitar una repetición del año 1994, cuando la temporada continuó sin un nuevo acuerdo antes de que un strike de jugadores terminara la temporada sin una postseason ni una serie mundial. Los jugadores y los clubes necesitarían aumentar un total de $636 millones para cumplir con el piso de gastos, mientras que otros necesitarían reducir un total de $528 millones para cumplir con el techo de gastos.
 
 Por qué importa:
-El artículo es escrito por Bala Priya, una desarrolladora, educadora y escritora técnica de la India; Ella es conocida por escribir artículos y tutoriales sobre temas como la inteligencia artificial, la ciencia de datos y la aprendizaje automático. El artículo es una guía práctica para construir un primer agente de inteligencia artificial utilizando scripts de Python; Los autores explican cómo construir un agente que pueda aprender y adaptarse, y cómo utilizar herramientas y técnicas para mejorar su rendimiento; El artículo también destaca la importancia de la seguridad y la privacidad en la construcción de agentes de inteligencia artificial.</summary>
-    <published>2026-11-30T13:00:00+00:00</published>
+La lockout es importante porque afectará directamente a los jugadores y los clubes.</summary>
+    <published>2026-12-02T05:34:20+00:00</published>
   </entry>
   <entry>
-    <id>https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/</id>
-    <title>[Data Science] GPT-6.2 Sol vs. Gemini 4 Neon para Coding en Codex y Antigravity</title>
-    <updated>2026-12-01T13:21:10.638637+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html</id>
+    <title>[Economía] Nvidia CEO Jensen Huang exhibitó "voluntaria ceguera" sobre chips y nacionalidad</title>
+    <updated>2026-12-02T13:18:33.142818+00:00</updated>
     <author>
-      <name>Towards Data Science</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/"/>
-    <summary>OpenAI lanzó GPT-6.2 Sol y Google lanzó Gemini 4 Neon el 17 y 18 de noviembre, generando curiosidad sobre el timing. Neon tiene un precio más alto que Sol y no tiene un plan de precios gratuito. En pruebas de código, Neon obtuvo una puntuación del 65.2% y Sol del 61.5% en Terminal-bench 4.1. Neon mejoró su rendimiento en Antigravity, mientras que Sol disminuyó en Codex. OpenAI afirma que Sol es similar al modelo de GPT-6.2 Astra, pero a un quinto del costo. La herramienta puede ser tan importante como el modelo, ya que la herramienta es como la base sobre la que el modelo se sienta. Neon usó 1,924 tokens de pensamiento en el nivel bajo y $0.0373 en el nivel de bajo, mientras que Neon usó 6,766 tokens de pensamiento en el nivel de alto y $0.1128 en el nivel de alto. El plan Plus de OpenAI estimó 17 a 180 mensajes locales cada cinco horas, dependiendo de la tarea. El autor cree que el rango de mensajes es razonable. El autor prefiere Sol sobre Neon debido a su costo.
+    <link href="https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"/>
+    <summary>El CEO de Nvidia, Jensen Huang, exhibió "voluntaria ceguera" sobre la nacionalidad y los chips durante su testimonio ante líderes de dos comités de la Cámara de Representantes, según dijo el portavoz del comité de Asuntos Extranjeros, Rep. Brian Mast. Huang admitió tener una relación extraconjugada con una ejecutiva de Megaspeed, una empresa de Nvidia que está bajo investigación por supuestamente contrabandear chips avanzados a China. El CEO también dijo que no sabía de la venta de chips a China y que no sabía de la relación de su ejecutiva con la empresa. Los comités de la Cámara de Representantes expresaron frustración por la falta de transparencia de Huang y pidieron más detalles sobre su relación con la ejecutiva y su posible papel en la supuesta violación de controles de exportación. El presidente Donald Trump ha acreditado su papel en la reinstalación de la ejecutiva, aunque un portavoz del vicepresidente JD Vance no respondió a preguntas sobre la afirmación.
 
 Por qué importa:
-La comparación entre GPT-6.2 Sol y Gemini 4 Neon es importante porque ambos modelos tienen aplicaciones en diferentes áreas, como Codex y Antigravity. La elección del modelo adecuado puede afectar la eficiencia y la precisión de las tareas.</summary>
-    <published>2026-11-30T13:00:00+00:00</published>
+La cuestión de la nacionalidad y los chips es un tema sensible, ya que los chips avanzados pueden ser utilizados para fines militares y de espionaje; La investigación de Megaspeed y la posible violación de controles de exportación plantean preocupaciones sobre la seguridad nacional y la lealtad de Nvidia. La falta de transparencia de Huang y su posible papel en la supuesta violación de controles de exportación han generado una gran cantidad de atención y debate en el país.</summary>
+    <published>2026-12-02T12:10:29+00:00</published>
   </entry>
   <entry>
-    <id>https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed</id>
-    <title>[Data Science] El camino hacia convertirse en un científico de datos en 2026 (El rol ha cambiado)</title>
-    <updated>2026-12-01T13:21:10.638601+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html</id>
+    <title>[Economía] Macy's posts sexto trimestre consecutivo de crecimiento de ventas comparables</title>
+    <updated>2026-12-02T13:18:33.142785+00:00</updated>
     <author>
-      <name>KDnuggets</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed"/>
-    <summary>El rol de científico de datos sigue siendo uno de los más buscados en la tecnología, pero la descripción del trabajo en 2026 es muy diferente a la de dos años atrás. El camino hacia convertirse en un científico de datos sigue siendo importante, pero no es el único camino. En 2026, el rol de científico de datos se ha convertido en un especialista en análisis de datos y modelado de aprendizaje automático. La industria ha argumentado durante años sobre qué es un científico de datos, y en 2026, ese debate ha terminado. El rol de científico de datos ahora se enfoca en la integración de herramientas de aprendizaje automático y generación de texto, y se espera que los científicos de datos tengan una comprensión profunda de cómo se mueve el datos antes de que lleguen a ellos. El empleo de científicos de datos se proyecta a crecer un 34% entre 2024 y 2034, lo que lo convierte en el cuarto empleo más rápido en crecimiento en la economía estadounidense.
+    <link href="https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html"/>
+    <summary>Macy's ha reportado su sexto trimestre consecutivo de crecimiento de ventas comparables, lo que indica que la empresa está mostrando signos de que su recuperación está tomando forma. La compañía informó que sus ventas comparables aumentaron un 1% durante su tercer trimestre fiscal, superando su guía previa. Las ventas de la marca Macy's propietaria fueron estacionarias, pero las de Bluemercury crecieron un 5,8% y la marca de belleza Bluemercury vio un aumento del 2,1%. Macy's también ha aumentado su guía de crecimiento anual de ventas comparables a un 1,2% a un 1,6%, y ha ajustado su guía de ingresos netos y sus ganancias ajustadas por acción. El CEO Tony Spring ha expresado confianza en la capacidad de las tiendas reimaginadas para impulsar las ventas. El CEO ha destacado la importancia de la recuperación de la empresa y ha expresado su confianza en la capacidad de la empresa para seguir creciendo.
 
 Por qué importa:
-El rol de científico de datos en 2026 es más exigente que en 2020, pero también más interesante; Con las herramientas de aprendizaje automático automatizando partes del código, la ingeniería de características y incluso la selección de modelos, el rol del científico de datos está cambiando de constructor a estratega. Los profesionales que están haciendo bien en este entorno no son aquellos que conocen más herramientas, sino aquellos que pueden razonar claramente, comunicarse bien y adaptarse a los cambios en las herramientas.</summary>
-    <published>2026-11-30T15:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/</id>
-    <title>[Data Science] Superposición vs. Clean Neurons Testadas en un Modelo de 40 Neuronas</title>
-    <updated>2026-12-01T13:21:10.638565+00:00</updated>
-    <author>
-      <name>Towards Data Science</name>
-    </author>
-    <link href="https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/"/>
-    <summary>Nick Cammarata ha publicado un artículo en el que argumenta que la superposición en el campo de la inteligencia artificial es incorrecta. Afirma que los neuronas no están combinando información disímil, sino que representan información no nombrada. Desarrolló un modelo de red neuronal que se basa en la idea de que los neuronas están en un estado "árbol" en lugar de "desorden". El modelo puede explicar solo el 1,7% de las neuronas que analiza, lo que sugiere que la superposición puede no ser la forma correcta de entender la estructura de las redes neuronales. Cammarata ha demostrado que en algunos casos, los neuronas se comportan como si estuvieran en un estado de desorden, pero en otros casos, se comportan como si estuvieran en un estado árbol. El autor ha expresado que "si la red no es un nudo, desenredarla puede hacer que parezca un nudo". El modelo se basa en la idea de que los grupos de características se activan juntos, pero no se combinan en un mismo neuronema. En el mundo 2, cuando la cohesión de grupos aumenta, alrededor del 40% de los componentes especializan y la pérdida de prueba se reduce considerablemente. En el mundo 2, la estructura de datos facilita el rendimiento en la función y permite asignar neuronas individuales a características. Dos redes con el mismo número de neuronas pueden diferir mucho en la pérdida de prueba.
-
-Por qué importa:
-La investigación de Cammarata es importante porque puede tener implicaciones significativas en el campo de la inteligencia artificial y la comprensión de la estructura de las redes neuronales.</summary>
-    <published>2026-11-30T18:30:00+00:00</published>
+Macy's ha mostrado signos de recuperación en su sexto trimestre consecutivo de crecimiento de ventas comparables; La empresa ha estado trabajando en su estrategia de turnaround, que incluye cerrar tiendas no rentables y invertir en servicios al cliente y diseños de tiendas. El CEO Tony Spring ha expresado su confianza en la capacidad de las tiendas reimaginadas para impulsar las ventas y ha destacado la importancia de la recuperación de la empresa.</summary>
+    <published>2026-12-02T12:58:50+00:00</published>
   </entry>
   <entry>
     <id>https://towardsdatascience.com/ab-testing-explained-three-methods-one-082-point-retention-drop/</id>
     <title>[Data Science] A/B Testing Explained: Three Methods, One 0.82-Point Retention Drop</title>
-    <updated>2026-12-01T13:21:10.638531+00:00</updated>
+    <updated>2026-12-02T13:18:33.142749+00:00</updated>
     <author>
       <name>Towards Data Science</name>
     </author>
@@ -179,9 +109,79 @@ La experimentación de A/B testing es importante porque permite a los desarrolla
     <published>2026-12-01T12:00:00+00:00</published>
   </entry>
   <entry>
+    <id>https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027</id>
+    <title>[Data Science] Frameworks That Will Define Agentic AI Development in 2027</title>
+    <updated>2026-12-02T13:18:33.142714+00:00</updated>
+    <author>
+      <name>KDnuggets</name>
+    </author>
+    <link href="https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027"/>
+    <summary>LangGraph se ha establecido como el estándar para controles de estado fiables y controles de estado fiables en agentic AI, con 90 millones de descargas mensuales y producción en empresas como Uber, JP Morgan y BlackRock. CrewAI es el líder en desarrollo de demostraciones rápidas, con un tiempo de desarrollo de 2-3 días, pero su modelo de estado mental gráfico tiene un mayor costo de aprendizaje. MCP ha alcanzado 97 millones de instalaciones en 16 meses y ha sido adoptado por todas las principales proveedoras de AI. La elección de un framework es un compromiso que implica decisiones de infraestructura con implicaciones a largo plazo. LangGraph es más adecuado para producción, mientras que CrewAI es más adecuado para prototipado y alineación de equipos. La adopción de frameworks de agentic AI en 2027 dependerá de su capacidad para mejorar la gobernanza, observabilidad y supervisión humana. La implementación de agentes está escalando a un ritmo de 8 veces más rápido que la madurez de la gobernanza. La herramientería de evaluación es crucial para entender qué están haciendo los agentes y detectar errores. La evaluación como despuésthought es un patrón común en equipos que abandonan sus proyectos de agentic AI antes de la producción.
+
+Por qué importa:
+La elección de un framework de agentic AI es crucial para la gobernanza y supervisión de los sistemas de agentes. La adopción de frameworks de agentic AI en 2027 dependerá de su capacidad para mejorar la gobernanza, observabilidad y supervisión humana.</summary>
+    <published>2026-12-01T15:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/</id>
+    <title>[Data Science] Una guía para crear una pipeline perfecta con Enterprise RAG</title>
+    <updated>2026-12-02T13:18:33.142680+00:00</updated>
+    <author>
+      <name>Towards Data Science</name>
+    </author>
+    <link href="https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/"/>
+    <summary>En este calendario de Navidad, el autor presenta una guía para crear una pipeline perfecta con Enterprise RAG. La fábrica interactiva es un modelo 3D que representa el proceso RAG, con una puerta que se abre cada día para ilustrar la técnica o paso del proceso. El objetivo es discutir si es necesario utilizar un LLM para cada operación y presentar un juego de adivinanza que utiliza instrucciones de lenguaje natural tanto como entrada como instrucciones del sistema. El autor también presenta una guía para implementar el stack técnico de RAG, que incluye lectura de PDF estándar, OCR clásico, almacenamiento de embeddings en una base de datos de vectores y búsqueda de similitud. La primera puerta se abre con el primer paso de la pipeline: la lectura de un PDF. El autor quiere mostrar técnicas raras en este calendario de Navidad para RAG para la empresa. La guía es importante para entender estas técnicas desde una perspectiva humana. El objetivo es crear una pipeline perfecta que entienda la pregunta del usuario, la intención detrás de ella y manejar solicitudes que son traducciones, resúmenes, comparaciones de dos versiones o comparaciones de documentos con estructuras diferentes.
+
+Por qué importa:
+La guía para crear una pipeline perfecta con Enterprise RAG es importante porque permite a las empresas entender la pregunta del usuario, la intención detrás de ella y manejar solicitudes de manera efectiva. La guía también es útil para entender las técnicas raras de RAG y cómo aplicarlas en la práctica.</summary>
+    <published>2026-12-01T18:54:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/</id>
+    <title>[Data Science] Evaluación de modelos de lenguaje natural ligera en Python</title>
+    <updated>2026-12-02T13:18:33.142645+00:00</updated>
+    <author>
+      <name>MachineLearningMastery.com</name>
+    </author>
+    <link href="https://machinelearningmastery.com/build-a-lightweight-llm-evaluation-harness-in-python/"/>
+    <summary>Un equipo de expertos ha creado un marco de evaluación ligero para modelos de lenguaje natural en Python, que combina la evaluación exacta, un modelo de lenguaje como juez y seguimiento de versiones para detectar cambios en los prompts. El marco utiliza una función de wrapper para separar el código de la llamada al modelo. El equipo ha utilizado un conjunto de ejemplos mock para evitar costos de API, pero el marco está diseñado para ser utilizado con API reales. El marco es fácil de usar y puede ser incrementado para convertirse en un flujo de trabajo de producción. El equipo ha demostrado que el marco puede mejorar la precisión de la evaluación y detectar errores de prompt. El marco es una herramienta útil para cualquier equipo que necesite evaluar modelos de lenguaje natural. El equipo ha documentado el código y lo ha hecho disponible para que otros puedan utilizarlo.
+
+Por qué importa:
+El marco de evaluación ligero para modelos de lenguaje natural en Python es una herramienta útil para cualquier equipo que necesite evaluar modelos de lenguaje natural; El marco es diseñado para ser fácil de usar y puede ser incrementado para convertirse en un flujo de trabajo de producción; El equipo ha demostrado que el marco puede mejorar la precisión de la evaluación y detectar errores de prompt. El marco es una herramienta valiosa para cualquier equipo que necesite evaluar modelos de lenguaje natural; El equipo ha documentado el código y lo ha hecho disponible para que otros puedan utilizarlo.</summary>
+    <published>2026-12-02T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/</id>
+    <title>[Data Science] Construir un wiki de LLM desde primeros principios</title>
+    <updated>2026-12-02T13:18:33.142607+00:00</updated>
+    <author>
+      <name>Radar</name>
+    </author>
+    <link href="https://www.oreilly.com/radar/build-an-llm-wiki-from-first-principles/"/>
+    <summary>El autor de un modelo de aprendizaje automático (LLM) describe cómo construyó un wiki personalizado para almacenar y recuperar información. Utiliza un token-efficient memory layer y un script de Python para crear el índice del wiki; El modelo utiliza un conjunto de Markdown files y scripts para procesar la información y responder a preguntas. El wiki es una base de datos de conocimiento que se actualiza cuando se ingresa un nuevo documento. El autor utiliza un sistema de frontmatter para estructurar la información y permitir la búsqueda de datos; El modelo utiliza un sistema de adaptadores para conectar diferentes fuentes de información. El autor también utiliza un sistema de notas para almacenar información adicional y permitir la creación de conceptos y entidades; El modelo utiliza un sistema de logs para registrar preguntas y respuestas; El wiki es una graph de conocimiento representado con Markdown files. El autor utiliza un wiki por proyecto, eliminado cuando el proyecto termina; El modelo de aprendizaje automático (LLM) utiliza un wiki para almacenar y recuperar información. El modelo utiliza un conjunto de Markdown files y scripts para procesar la información y responder a preguntas. El modelo utiliza un sistema de frontmatter para estructurar la información y permitir la búsqueda de datos; El modelo utiliza un sistema de adaptadores para conectar diferentes fuentes de información. El modelo utiliza un sistema de notas para almacenar información adicional y permitir la creación de conceptos y entidades; El modelo utiliza un sistema de logs para registrar preguntas y respuestas. El modelo utiliza un sistema de notas para almacenar información adicional y permitir la creación de conceptos y entidades; El modelo utiliza un sistema de notas para almacenar información adicional y permitir la creación de conceptos y entidades.
+
+Por qué importa:
+El uso de wikis en los modelos de aprendizaje automático es una tendencia creciente; Los modelos utilizan wikis para almacenar y recuperar información de manera eficiente. El autor de este artículo es un experto en el campo del aprendizaje automático y ha desarrollado un wiki personalizado para su uso; El artículo proporciona una visión general de cómo se construyó el wiki y cómo se utiliza para procesar la información y responder a preguntas.</summary>
+    <published>2026-12-02T11:33:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science</id>
+    <title>[Data Science] 10 GitHub Repositories to Master SQL for Data Science</title>
+    <updated>2026-12-02T13:18:33.142572+00:00</updated>
+    <author>
+      <name>KDnuggets</name>
+    </author>
+    <link href="https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science"/>
+    <summary>El artículo destaca 10 repositorios de GitHub que pueden ayudar a los usuarios a dominar SQL para la ciencia de datos. Entre ellos se encuentran el doocs/leetcode, el Data Engineering Handbook, el Practicing SQL, DuckDB, PEV2, PgHero, SQLFluff, Data Engineering Zoomcamp y jaffle-shop. Estos repositorios ofrecen una variedad de recursos, incluyendo problemas de SQL, bases de datos, visualizadores de planes y herramientas de optimización. Algunos de los repositorios, como dbt, permiten a los usuarios "transformar sus datos utilizando las mismas prácticas que los ingenieros de software utilizan para construir aplicaciones". La versión v2.0 de dbt es más rápida en compilar proyectos que la versión v1. El Data Engineering Handbook es el segundo repositorio más estrellado de la lista, con más de 45,000 estrellas. El repositorio Practicing SQL tiene una base de datos de 300,000 registros de empleados y 2,8 millones de entradas de salario. El proyecto jaffle-shop es una sandbox oficial de dbt Labs construido alrededor de una cadena de restaurantes ficticia. El doocs/leetcode tiene 309 problemas de SQL, cada uno con una explicación escrita y varias soluciones. SQLGlot es un parser, transpiler y optimizador de SQL escrito en Python puro; La versión v2.0 de dbt es una reescritura en Rust que se ha liberado bajo la licencia Apache 2.0.
+
+Por qué importa:
+El artículo destaca la importancia de dominar SQL para la ciencia de datos, ya que permite a los usuarios trabajar con grandes conjuntos de datos de manera eficiente.</summary>
+    <published>2026-12-02T13:00:00+00:00</published>
+  </entry>
+  <entry>
     <id>https://www.f1technical.net/news/29651</id>
     <title>[Fórmula 1] Antonelli gana en Qatar como Russell sufre más mala suerte</title>
-    <updated>2026-12-01T13:21:10.638495+00:00</updated>
+    <updated>2026-12-02T13:18:33.142535+00:00</updated>
     <author>
       <name>F1Technical.net . Motorsport news</name>
     </author>
@@ -195,7 +195,7 @@ La victoria de Antonelli en Qatar es importante porque muestra que la Mercedes s
   <entry>
     <id>https://www.racefans.net/2026/11/30/russell-cant-wait-for-atrocious-season-to-end/</id>
     <title>[Fórmula 1] Russell no puede esperar para que termine la temporada</title>
-    <updated>2026-12-01T13:21:10.638461+00:00</updated>
+    <updated>2026-12-02T13:18:33.142500+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -209,7 +209,7 @@ La mala suerte de Russell ha sido un tema recurrente en su temporada, y su desap
   <entry>
     <id>https://www.racefans.net/2026/11/30/formula-1-will-always-be-hybrid-says-domenicali/</id>
     <title>[Fórmula 1] Formula 1 “will always be hybrid”, dice Domenicali</title>
-    <updated>2026-12-01T13:21:10.638424+00:00</updated>
+    <updated>2026-12-02T13:18:33.142465+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -223,7 +223,7 @@ La decisión de Domenicali de mantener la combinación de combustión y energía
   <entry>
     <id>https://www.racefans.net/2026/11/30/spotlight-wolff-criticises-all-show-no-substance-cadillac-shareholders-over-sale-reports/</id>
     <title>[Fórmula 1] Wolff criticises “all show, no substance” Cadillac shareholders over sale reports</title>
-    <updated>2026-12-01T13:21:10.638386+00:00</updated>
+    <updated>2026-12-02T13:18:33.142428+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -237,7 +237,7 @@ La venta de una participación en el equipo de F1 de Cadillac ha generado preocu
   <entry>
     <id>https://www.racefans.net/2026/12/01/scheckter-sad-f1-chose-rwanda-over-south-africa-for-grand-prix-return/</id>
     <title>[Fórmula 1] Scheckter “sad” F1 chose Rwanda over South Africa para grand prix return</title>
-    <updated>2026-12-01T13:21:10.638348+00:00</updated>
+    <updated>2026-12-02T13:18:33.142393+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -251,7 +251,7 @@ La elección de Rwanda como anfitrión del primer gran prix en la región en dé
   <entry>
     <id>https://www.racefans.net/2026/12/01/fia-reviews-procedures-after-qatar-gp-started-with-a-marshal-on-the-grid/</id>
     <title>[Fórmula 1] Revisa la FIA después de que el GP de Qatar comenzó con un guardia en la grilla</title>
-    <updated>2026-12-01T13:21:10.638303+00:00</updated>
+    <updated>2026-12-02T13:18:33.142356+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -263,135 +263,107 @@ Este incidente es importante porque muestra la importancia de seguir las procedi
     <published>2026-12-01T11:02:57+00:00</published>
   </entry>
   <entry>
-    <id>https://www.theverge.com/gadgets/1045983/nex-playground-console-bundle-cyber-monday-deal-2026</id>
-    <title>[Tecnología] La Nex Playground está en oferta del 30% durante Cyber Monday</title>
-    <updated>2026-12-01T13:21:10.638256+00:00</updated>
+    <id>https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/</id>
+    <title>[Tecnología] Actualizaciones de Android 17 de diciembre</title>
+    <updated>2026-12-02T13:18:33.142319+00:00</updated>
     <author>
-      <name>The Verge</name>
+      <name>Technology</name>
     </author>
-    <link href="https://www.theverge.com/gadgets/1045983/nex-playground-console-bundle-cyber-monday-deal-2026"/>
-    <summary>La Nex Playground, una consola de juegos controlada por movimiento destinada a niños, está disponible en un 30% de descuento durante Cyber Monday en Amazon, Best Buy y Target. El precio se reduce a $209, un descuento de $90 desde su precio habitual de $250 en abril. Además, se puede adquirir un paquete reducido por $60 más, que incluye la consola y una suscripción de 12 meses a Nex Play Pass, lo que amplía la biblioteca de juegos de 5 a más de 60. La consola ha sido testada por su colega Sean Hollister, quien descubrió que sus hijos disfrutaron de sus juegos creativos y divertidos. Aunque hubo algunos problemas con la pista de seguimiento, la familia se sorprendió de cómo mucho disfrutaron de juegos como bowling. La biblioteca de juegos es diversa, con versiones reconocibles de juegos clásicos y títulos nuevos que aprovechan la cámara de la consola para experiencias únicas. La Nex Playground es una opción interesante para familias que buscan una forma de entretenimiento interactivo. La consola utiliza una sola cámara sin tecnología de profundidad o infrarrojos para seguir a los jugadores. La Nex Playground es una opción a considerar para aquellos que buscan una forma de entretenimiento divertida y creativa para niños. La consola ha sido bien recibida por sus juegos y su valor; La Nex Playground es una opción a considerar para familias que buscan una forma de entretenimiento interactivo y divertido.
+    <link href="https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/"/>
+    <summary>El Android 17 de diciembre ofrece más control sobre el color de la pantalla, nuevas características de transmisión de voz a través de Auracast, y mejoras en la protección y la transparencia. El update se está desplegando para darle a los usuarios más control sobre su teléfono. Pueden ahora personalizar el color de la pantalla, transmitir su voz a escuchadores cercanos, y gestionar sus audífonos directamente desde la pantalla de inicio. Además, se han agregado nuevas herramientas de seguridad para proteger el dispositivo en redes Wi-Fi públicas; Estas actualizaciones están disponibles a partir de hoy para teléfonos y tabletas compatibles. El update incluye una nueva función de transmisión de voz que permite a los usuarios transmitir su voz a través de Auracast. Los usuarios pueden utilizar su micrófono interno o un micrófono conectado para transmitir su voz; Los escuchadores cercanos pueden recibir la transmisión de voz desde la pantalla de inicio utilizando Auracast-compatible. Los usuarios también pueden unirse a streams de audio públicos utilizando un código QR o tecnología NFC "tap-to-join"; La aplicación también incluye una función de "Audio streams" en la pantalla de configuración rápida. El update también incluye mejoras en la protección de seguridad, incluyendo la opción de "Advanced Protection" que incluye características de protección avanzada, como la protección de USB y la desactivación automática de la conexión a redes Wi-Fi no seguras. El update también permite a los usuarios controlar sus audífonos desde la pantalla de inicio y con Gemini. El Android 17 de diciembre está disponible a partir de hoy y se desplegará a los teléfonos y tabletas compatibles en los próximos meses.
 
 Por qué importa:
-La Nex Playground es una consola de juegos controlada por movimiento destinada a niños que ofrece una forma de entretenimiento interactivo y divertida; La consola utiliza una sola cámara sin tecnología de profundidad o infrarrojos para seguir a los jugadores, lo que puede causar problemas con la pista de seguimiento. Sin embargo, la biblioteca de juegos es diversa y ofrece experiencias únicas que aprovechan la cámara de la consola; La Nex Playground es una opción interesante para familias que buscan una forma de entretenimiento interactivo y divertido.</summary>
-    <published>2026-11-30T12:15:00+00:00</published>
+Estas actualizaciones son importantes porque ofrecen a los usuarios más control sobre su teléfono y mejoras en la seguridad y la transparencia.</summary>
+    <published>2026-12-01T19:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.wired.com/live/cyber-monday-live-2026/</id>
-    <title>[Tecnología] La fiesta de compras más importante del año</title>
-    <updated>2026-12-01T13:21:10.638217+00:00</updated>
-    <author>
-      <name>Gear Latest</name>
-    </author>
-    <link href="https://www.wired.com/live/cyber-monday-live-2026/"/>
-    <summary>La fiesta de compras más importante del año, Cyber Monday, ha alcanzado dos décadas de edad y se ha convertido en una tradición en los Estados Unidos; En este año, los expertos de nuestro lector personal de noticias te presentan una selección de los mejores deals y productos para disfrutar de esta fiesta de compras. El Sonos Play es el mejor primer Sonos speaker que se puede comprar, ya sea para uno mismo o como regalo; El Fellow Carter Wide Mug es perfecto en todos los sentidos, con una boca ancha que permite disfrutar de su café de manera cómoda. El Anker es nuestra recomendación de batería de potencia para cualquier persona que quiera recargar dispositivos más exigentes que un teléfono. El Roombas de la generación moderna de robotas de aspiradora cambiarán tu vida, ya que no solo cambiarán la suya, sino también la de sus seres queridos; El Hatch Restore 3 es una alarma de sol con una gran oferta, con opciones para luzes de sol, sonidos y rutinas a través de una aplicación. El Insta360 Link 2C es una de las cámaras web favoritas que he probado, y el Insta360 Link 2C Pro es aún mejor en términos de rendimiento en la oscuridad. La generación moderna de aspiradoras robóticas mapea el hogar, evita a los mascotas y limpia los suelos en un solo paso; La marca Roborock sigue siendo una de las mejores, con modelos como el Qrevo 2 Pro y el Qrevo Curv 2 Flow a precios más bajos que de costumbre. El filtro de agua de la marca favorita se encuentra a un precio récord, lo que hace que sea una excelente opción para aquellos que buscan un filtro de agua de alta calidad. El Kindle Colorsoft, que originalmente costaba más que el Paperwhite, ahora se encuentra a un precio competitivo y es una buena opción para aquellos que buscan un dispositivo con pantalla de color. El Apple Watch SE 3 es una buena opción para aquellos que buscan un reloj inteligente con una pantalla siempre encendida y una buena calidad de sonido; ReMarkable ofrece digital notebooks de alta calidad con una software potente y fácil de usar, y ahora se pueden encontrar a precios más bajos que de costumbre. La marca Laundry Oil ofrece un aceite de lavandería que elimina el olor a cloro y PFAS de los ropa, y se puede encontrar a un precio más asequible que de costumbre.
-
-Por qué importa:
-Cyber Monday es una de las fiestas de compras más importantes del año en los Estados Unidos, y esta vez ha alcanzado una edad de dos décadas. La tradición de esta fiesta de compras se ha convertido en una expectativa para muchos consumidores, que buscan aprovechar las mejores ofertas y descuentos en línea.</summary>
-    <published>2026-11-30T12:50:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/</id>
-    <title>[Tecnología] India lidera Soket’s $27M round después de que los VCs se negaron a sus ambiciones de modelo de inteligencia artificial</title>
-    <updated>2026-12-01T13:21:10.638177+00:00</updated>
-    <author>
-      <name>TechCrunch</name>
-    </author>
-    <link href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"/>
-    <summary>La India ha liderado una ronda de financiamiento de $27 millones para Soket AI, una startup de 20 personas que busca impulsar las ambiciones de la nación para tener un modelo de inteligencia artificial soberano. La ronda incluye $21 millones de apoyo gubernamental, principalmente en forma de recursos de computación y almacenamiento, a través de la IndiaAI Mission, y $6 millones de inversión privada de Bajaj Finserv, Pennant Technologies y Finvolve. Soket ha desarrollado un modelo de inteligencia artificial de 26.3 billones de parámetros llamado Eka-1, que fue presentado por el gobierno de la India en enero. El modelo utiliza una arquitectura híbrida que activa aproximadamente 3 billones de parámetros por token, reduciendo las necesidades de recursos de computación para ejecutar el modelo. La startup prioriza 22 idiomas indios y alrededor de 20 otros idiomas hablados en el sur global en su entrenamiento. Eka-1 entra en un segmento ya muy competitivo que incluye modelos de Alibaba, PrismML y Thinking Machines Lab. Soket busca diferenciarse al optimizar las capacidades de razonamiento matemático y programación para tareas que requieren resultados precisos, especialmente en industrias como la banca y la finanza.
-
-Por qué importa:
-La India está liderando la carrera de países para desarrollar sus propios modelos de inteligencia artificial y reducir su dependencia de contendores estadounidenses y chinos; La IndiaAI Mission, una iniciativa del gobierno de la India, ha asignado más de $238 millones a 12 organizaciones, incluyendo startups como Soket y instituciones académicas, para desarrollar modelos de inteligencia artificial fundamentales. Esto representa un enfoque diferente a la construcción de un ecosistema de inteligencia artificial en Silicon Valley, donde las empresas de capital de riesgo y las empresas de tecnología han invertido billones de dólares en desarrolladores de modelos.</summary>
-    <published>2026-12-01T08:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/</id>
-    <title>[Tecnología] Ikea Flips Out With a New $71 Kulturell Speaker</title>
-    <updated>2026-12-01T13:21:10.638140+00:00</updated>
-    <author>
-      <name>Gear Latest</name>
-    </author>
-    <link href="https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/"/>
-    <summary>Ikea ha lanzado una nueva serie de altavoces Bluetooth llamados Kulturell, diseñados por Johanna Jelinek, una experta de la empresa con más de 20 años de experiencia. El Kulturell es un altavoz innovador con una forma curva que se cree que puede ser descrito como una onda de sonido. El altavoz tiene un diseño de chrome efecto y ABS plástico, y cuenta con un sistema de altavoces de 15 watts y 5 watts, con un total de 20 watts de salida. El Kulturell es el más expresivo altavoz que Ikea ha producido hasta ahora. El altavoz tiene un rango de frecuencia de 90 a 20,000 Hz y puede alcanzar un volumen máximo de 81 decibelos. El Kulturell es disponible en el mercado este mes y tiene un precio de $71.
-
-Por qué importa:
-El Kulturell es importante porque representa una innovación en el diseño de altavoces de Ikea, y su forma curva y diseño de chrome efecto lo convierten en un elemento decorativo para cualquier habitación. La inclusión de un pequeño dimmable de luz en el interior del altavoz agrega un toque de lujo y belleza al producto.</summary>
-    <published>2026-12-01T09:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/</id>
-    <title>[Tecnología] NVIDIA's 'Kyber Galaxy' GPUs son diseñados para centros de datos de AI en satélites de Elon Musk</title>
-    <updated>2026-12-01T13:21:10.638104+00:00</updated>
-    <author>
-      <name>Engadget - Technology News &amp; Expert Reviews</name>
-    </author>
-    <link href="https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/"/>
-    <summary>La empresa NVIDIA ha presentado el sistema Kyber Galaxy, diseñado para centros de datos de AI en satélites, que incluye 72 unidades de procesamiento Rubin y 32 unidades de procesamiento de CPU Vera. El sistema ha sido "rediseñado para el espacio" y es un tercio más pequeño que el sistema actual de la empresa. La empresa SpaceX, liderada por Elon Musk, ha obtenido la aprobación del FCC para su proyecto de centros de datos de AI en satélites, que incluirá 1 millón de unidades. El sistema es solar-powered y radiativamente enfriado, y combina tecnologías para soportar las condiciones del espacio. La empresa espera lanzar el sistema en orbita a principios del próximo año. La tecnología se espera que aporte una gran capacidad de procesamiento y permita a SpaceX ofrecer servicios de computación más rápidos y eficientes. El sistema también ha sido diseñado para ser más pequeño y ligero que el sistema actual, lo que reduce el peso del lanzamiento. La empresa espera que los centros de datos en satélites tengan ventajas como el acceso a energía solar ilimitada y la capacidad de escalar sin límites.
-
-Por qué importa:
-La tecnología de Kyber Galaxy es importante porque podría revolucionar la forma en que se procesan datos en satélites, permitiendo a SpaceX ofrecer servicios de computación más rápidos y eficientes. La empresa espera que los centros de datos en satélites tengan ventajas como el acceso a energía solar ilimitada y la capacidad de escalar sin límites.</summary>
-    <published>2026-12-01T11:34:32+00:00</published>
-  </entry>
-  <entry>
-    <id>https://gizmodo.com/brendan-fraser-is-almost-finished-filming-the-mummy-book-of-the-dead-2000847136</id>
-    <title>[Tecnología] Brendan Fraser está casi terminando de filmar ‘The Mummy: Book of the Dead’</title>
-    <updated>2026-12-01T13:21:10.638063+00:00</updated>
+    <id>https://gizmodo.com/star-wars-starfighter-sets-a-lucasfilm-trailer-record-but-its-no-spider-man-2000847799</id>
+    <title>[Tecnología] Star Wars: Starfighter</title>
+    <updated>2026-12-02T13:18:33.142283+00:00</updated>
     <author>
       <name>Gizmodo</name>
     </author>
-    <link href="https://gizmodo.com/brendan-fraser-is-almost-finished-filming-the-mummy-book-of-the-dead-2000847136"/>
-    <summary>Simon Pegg reveló que él y Edgar Wright están "hablando" de hacer una cuarta película en su trilogía de tres sabores. Brendan Fraser anunció que está en el "home stretch" de filmar Book of the Dead. El actor agradeció a Prince Charles Theater por reanudar la proyección de The Mummy, y reveló que Rachel, Kevin J. O'Connor, John Hannah y Oded Fehr regresarán en el próximo proyecto. Todd McFarlane reveló que hay conversaciones sobre una adaptación de la historia de I Saw Santa: A Spawn Universe Christmas Story. Un sitio web tumbado para un nuevo King Kong film, codificado como Stripes, ha generado especulaciones sobre una posible secuela. El sitio web publicó una imagen de John Stewart en el traje de Green Lantern para el próximo Man of Tomorrow. Una nueva escena de la serie Sonnetal, estrenada en HBO Max, muestra a un criminalista que busca a un asesino inspirado en el libro Struwwelpeter. La serie Mayfair Witches también presentó un nuevo clip con la entrada de la personaje Jessica Mayfair.
+    <link href="https://gizmodo.com/star-wars-starfighter-sets-a-lucasfilm-trailer-record-but-its-no-spider-man-2000847799"/>
+    <summary>La primera visión de piezas de footage de Star Wars: Starfighter se hizo pública y atraería mucha atención; El teaser que se lanzó hace unos días reunió una gran cantidad de vistas. Los fans están emocionados de aprender más sobre la aventura de Shawn Levy, establecida después de El ascenso del Skywalker y protagonizada por Ryan Gosling como un espaciero desafiante. Según el Hollywood Reporter, el trailer de Star Wars: Starfighter se convirtió en el más visto de Lucasfilm y Star Wars, con 126 millones de vistas en 24 horas en diferentes plataformas. El YouTube cuenta con solo 18 millones de vistas en este momento. El reporte de THR no incluyó la cantidad de plataformas que se incluyeron, aunque se mencionó que Star Wars estaba trending en X/Twitter. El trailer de Starfighter superó a los trailers anteriores de Lucasfilm, como The Last Jedi (120 millones de vistas), The Mandalorian y Grogu (119 millones de vistas), The Rise of Skywalker (112 millones de vistas) y The Force Awakens (112 millones de vistas). Aunque es un buen indicador de la popularidad de Star Wars en la gran pantalla después de la decepción de The Mandalorian y Grogu, es apenas un pequeño porcentaje comparado con el trailer más popular de todos los tiempos. Ese honor lo tiene Spider-Man: Brand New Day, que rompió récords cuando alcanzó una billon de vistas en sus primeros cuatro días. Más recientemente, el trailer final de Avengers: Doomsday se convirtió en el trailer más visto de Disney de todos los tiempos, aunque no superó a Brand New Day, que es una producción de Sony/Marvel. Según Deadline, el trailer final de Doomsday noching 563 millones de vistas en sus primeros 24 horas.
 
 Por qué importa:
-La noticia de Brendan Fraser casi terminando de filmar Book of the Dead es emocionante para los fanáticos de la franquicia; La colaboración entre Simon Pegg y Edgar Wright es una buena noticia para los entusiastas de su trilogía de tres sabores. La posible adaptación de I Saw Santa: A Spawn Universe Christmas Story es un proyecto interesante que podría ser un éxito; La especulación sobre un nuevo King Kong film es un tema popular entre los fanáticos de la franquicia; La publicación de una imagen de John Stewart en el traje de Green Lantern es un detalle que puede generar entusiasmo entre los fanáticos de la franquicia.</summary>
-    <published>2026-12-01T12:00:57+00:00</published>
+La noticia es relevante porque nos da una idea de la popularidad de los trailers de películas en la era digital.</summary>
+    <published>2026-12-02T11:00:45+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/fr3shw3b/how-to-run-your-whole-system-locally-and-catch-integration-bugs-1e01</id>
-    <title>[Programación] Cómo ejecutar todo el sistema localmente y detectar problemas de integración</title>
-    <updated>2026-12-01T13:21:10.638020+00:00</updated>
+    <id>https://www.wired.com/review/review-ember-mug-3/</id>
+    <title>[Tecnología] Ember Mug 3 Review (2026): Bigger Than Ever</title>
+    <updated>2026-12-02T13:18:33.142248+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>Gear Latest</name>
     </author>
-    <link href="https://dev.to/fr3shw3b/how-to-run-your-whole-system-locally-and-catch-integration-bugs-1e01"/>
-    <summary>En un sistema de software, es común que "funcione localmente" o "funcione en mi máquina" no sea confiable. Los servidores de desarrollo locales, mocks y pruebas unitarias pueden no reflejar la realidad de la producción. La prueba de integración es crucial para detectar problemas de integración, pero puede ser difícil de implementar en sistemas complejos con muchos microservicios. Uppy puede leer los ETag de los archivos si se omite ExposeHeaders. Los servicios que se comunican entre sí a través de URL deben estar configurados de la misma manera que en producción. LocalStack no verifica firmas de URLs por defecto, por lo que se debe configurar S3_SKIP_SIGNATURE_VALIDATION=0 para que lo haga. Los servicios workers necesitan un
+    <link href="https://www.wired.com/review/review-ember-mug-3/"/>
+    <summary>El Ember Mug 3 es una actualización significativa de la serie, con un diseño mejorado y características adicionales. El mug tiene un capacidad de 16 onzas, es top-rack dishwasher-safe y incluye un slider lid que mantiene los líquidos calientes durante más tiempo. El Ember 3 también tiene la capacidad de seleccionar la temperatura del líquido directamente en el mug, con cinco opciones preestablecidas. El mug puede permanecer caliente durante tres horas y 80 minutos con el slider lid encerrado. El Ember 3 es un producto de inversión, pero ofrece una mejoría significativa en la experiencia del café caliente. El mug es disponible en diferentes tamaños y colores, y es compatible con la aplicación Ember. El Ember Mug 3 es una excelente opción para aquellos que buscan un mug que mantenga su café caliente durante más tiempo.
 
 Por qué importa:
-seguro para registrarse y cada uno está escopado a un solo origen; La testing local es la mejor manera de encontrar y solucionar problemas de bugs; El sistema debe ser probado donde se ejecuta para capturar los bugs de manera efectiva. CONTEXTO_ES: La prueba de integración es crucial para detectar problemas de integración en sistemas complejos, pero puede ser difícil de implementar; La testing local es la mejor manera de encontrar y solucionar problemas de bugs, y el sistema debe ser probado donde se ejecuta para capturar los bugs de manera efectiva.</summary>
-    <published>2026-11-30T12:53:33+00:00</published>
+El Ember Mug 3 es el último lanzamiento de la serie de mugs de temperatura controlada de Ember, una empresa que ha estado trabajando en el diseño de estos productos durante casi una década; El mug es una mejora significativa sobre sus predecesores, con características adicionales como el slider lid y la capacidad de seleccionar la temperatura del líquido. El Ember Mug 3 es una excelente opción para aquellos que buscan un mug que les permita disfrutar de un café caliente durante más tiempo, sin tener que preocuparse por el tiempo que tarda en enfriarse.</summary>
+    <published>2026-12-02T11:33:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/mbit/the-15-minute-erp-and-it-vendor-technical-due-diligence-10-architectural-checks-under-nis2-and-gdpr-2om3</id>
-    <title>[Programación] Evaluación de riesgos de seguridad y protección de datos en ERP y proveedores de servicios de ICT</title>
-    <updated>2026-12-01T13:21:10.637969+00:00</updated>
+    <id>https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/</id>
+    <title>[Tecnología] Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video</title>
+    <updated>2026-12-02T13:18:33.142214+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>Engadget - Technology News &amp; Expert Reviews</name>
     </author>
-    <link href="https://dev.to/mbit/the-15-minute-erp-and-it-vendor-technical-due-diligence-10-architectural-checks-under-nis2-and-gdpr-2om3"/>
-    <summary>La Directiva (EU) 2022/2555 (NIS2 Directive) establece que las empresas deben evaluar las prácticas de seguridad y desarrollo de sus proveedores de servicios de ICT. La Regulación (EU) 2016/679 (GDPR) requiere que los contratos de procesamiento de datos establezcan claramente que el proveedor debe eliminar o devolver los datos personales al final del contrato. La mayoría de las empresas europeas que utilizan software de gestión de la cadena de suministro (ERP) o CRM sufrirán una exposición legal de hasta €10.000.000 o 2% de sus ganancias anuales si no cumplen con las normas de seguridad y protección de datos. La empresa puede ser responsable de las multas y sanciones si no cumple con las normas de seguridad y protección de datos. Es importante realizar un análisis de riesgo de vendor lock-in y exposición de cadena de suministro para evaluar la seguridad y la calidad del software; La empresa debe realizar un análisis de arquitectura y de seguridad para evaluar la calidad del software. La empresa debe realizar un análisis de arquitectura para evaluar la seguridad y la calidad del software; La empresa debe realizar un análisis de seguridad para evaluar la calidad del software. La empresa debe realizar un análisis de riesgo de exposición de cadena de suministro para evaluar la seguridad y la calidad del software. La empresa debe realizar un análisis de arquitectura para evaluar la seguridad y la calidad del software; La empresa debe realizar un análisis de seguridad para evaluar la calidad del software. La empresa debe realizar un análisis de arquitectura para evaluar la seguridad y la calidad del software; La empresa debe realizar un análisis de seguridad para evaluar la calidad del software. La empresa debe realizar un análisis de riesgo de exposición de cadena de suministro para evaluar la seguridad y la calidad del software.
+    <link href="https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/"/>
+    <summary>Fujifilm ha lanzado finalmente la cámara X-T6 mirrorless cuatro años después de la presentación de su popular X-T5. La cámara cuenta con un nuevo sensor de 40.2 megapíxeles X-Trans CMOS 5 HR APS-C con un gimmick interesante: píxeles de fase blancos que mejoran el rendimiento del autofocus en la luz baja y baja contraste. La cámara también promete más velocidad, un diseño actualizado, un nuevo modo de filmación y video de alta definición. El nuevo sensor permite detectar el enfoque en una unidad de luz inferior que el modelo anterior, mientras que la velocidad de procesamiento es 20% mayor gracias a su nuevo X-Processor 6. La cámara también cuenta con un nuevo modo de reconocimiento de sujetos, que permite a los usuarios capturar más imágenes en foco cuando se trata de animales, vehículos, pájaros y otros sujetos. La cámara también tiene una nueva función de ajuste de contraste local, que permite a los usuarios automatizar la mejora de las sombras en ciertas áreas de la imagen. La cámara también cuenta con una resolución de video de 8K a 30 fps y la capacidad de capturar video en 4K a 60 fps. La cámara está disponible para preordenar a $2,100, o $2,500 con el lente de 16-50mm F/2.8-4.8R LM WR.
 
 Por qué importa:
-La evaluación de riesgos de seguridad y protección de datos en ERP y proveedores de servicios de ICT es crucial para las empresas que utilizan software de gestión de la cadena de suministro (ERP) o CRM. La exposición legal de hasta €10.000.000 o 2% de sus ganancias anuales si no cumplen con las normas de seguridad y protección de datos es un riesgo significativo que debe ser evaluado y mitigado.</summary>
-    <published>2026-11-30T12:53:51+00:00</published>
+La cámara X-T6 es una importante actualización para Fujifilm, que busca mejorar el rendimiento de la cámara en diferentes áreas, como el autofocus y la estabilización; La cámara también cuenta con un nuevo diseño y características que la hacen más atractiva para los fotógrafos y videógrafos. La disponibilidad de la cámara para preordenar a un precio elevado puede ser un obstáculo para algunos usuarios, pero la cámara parece ofrecer una gran cantidad de características y mejoras que la hacen valiosa para aquellos que buscan una cámara de alta calidad.</summary>
+    <published>2026-12-02T12:35:43+00:00</published>
   </entry>
   <entry>
-    <id>https://css-tricks.com/css-timeline-scope-multiple-carousels/</id>
-    <title>[Programación] CSS timeline-scope: One Scroll, Multiple Carousels</title>
-    <updated>2026-12-01T13:21:10.637926+00:00</updated>
+    <id>https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator</id>
+    <title>[Tecnología] Lego permite comprar un solo Smart Brick por $30</title>
+    <updated>2026-12-02T13:18:33.142180+00:00</updated>
     <author>
-      <name>CSS-Tricks</name>
+      <name>The Verge</name>
     </author>
-    <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
-    <summary>El CSS timeline-scope permite que una animación timeline esté dentro del alcance de cualquier elemento que comparta un ancestro con el elemento que la define, una vez que ese ancestro esté equipado con un alcance de timeline para la misma. Esto permite que una animación se active en cualquier elemento hijo o descendiente de un elemento que esté dentro del alcance de la timeline. El autor proporciona un ejemplo de cómo se puede utilizar este propietario CSS para crear un efecto de animación en un carousel secundario que se activa cuando el usuario escolla un carousel principal. El autor destaca que este propietario CSS no está en la fase de Baseline y recomienda su uso para partes de una página que sean decorativas y no funcionalidades importantes. El autor también menciona que el uso de este propietario CSS puede ser útil para mostrar múltiples puntos de enfoque visuales con un solo movimiento de la barra de desplazamiento del usuario. El autor proporciona un ejemplo de cómo se puede utilizar el CSS timeline-scope para mostrar carousels secundarios que se activan cuando el usuario escolla un carousel principal. El autor destaca que el uso de este propietario CSS puede ser útil para crear efectos de animación complejos en una página web. El autor también menciona que el uso de este propietario CSS puede ser útil para mostrar carousels secundarios que se activan cuando el usuario escolla un carousel principal. El autor proporciona un ejemplo de cómo se puede utilizar el CSS timeline-scope para mostrar carousels secundarios que se activan cuando el usuario escolla un carousel principal. El autor destaca que el uso de este propietario CSS puede ser útil para crear efectos de animación complejos en una página web.
+    <link href="https://www.theverge.com/gadgets/1048578/lego-smart-brick-standalone-all-in-one-activator"/>
+    <summary>Lego anunció que pronto se podrá comprar un solo Smart Brick por $30. Los Spare Smart Bricks costarán $29.99 cada uno, sin incluir un cargador adicional. Esta medida se implementa para satisfacer la demanda de los usuarios que desean ampliar sus Smart Play sets. El nuevo set de 81 piezas, All-in-One Activator, se lanzará el 1 de enero de 2027 y costará $39.99. El set incluye un Smart Brick, un cargador, un cable USB y todos los piezas necesarias para construir figuras de avión, camión y hipopótamo. Esta medida es un paso hacia la expansión de Smart Play más allá de las alianzas con Star Wars y Pokémon. El lanzamiento de los Smart Bricks individuales se espera en abril de 2027.
 
 Por qué importa:
-El CSS timeline-scope es una propiedad CSS que permite que una animación timeline esté dentro del alcance de cualquier elemento que comparta un ancestro con el elemento que la define, una vez que ese ancestro esté equipado con un alcance de timeline para la misma. Esto permite que una animación se active en cualquier elemento hijo o descendiente de un elemento que esté dentro del alcance de la timeline; El uso de esta propiedad CSS puede ser útil para crear efectos de animación complejos en una página web.</summary>
-    <published>2026-11-30T14:51:09+00:00</published>
+La expansión de Smart Play más allá de las alianzas con Star Wars y Pokémon es un paso importante para Lego, ya que permite a los usuarios crear sus propios conjuntos de manera más flexible.</summary>
+    <published>2026-12-02T12:44:16+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</id>
+    <title>[Tecnología] Sequoia, Index y Bessemer apuestan $75M en Ora para hacer que la web esté lista para los agentes de inteligencia artificial</title>
+    <updated>2026-12-02T13:18:33.142144+00:00</updated>
+    <author>
+      <name>TechCrunch</name>
+    </author>
+    <link href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"/>
+    <summary>Ora, una startup de San Francisco, ha recibido $75 millones en financiación de marquee inversores como Sequoia Capital, Index Ventures y Bessemer Venture Partners para abordar el desafío de adaptar la web a los agentes de inteligencia artificial. La startup, fundada por Assaf Elovic, busca ayudar a las empresas a mejorar la experiencia de los agentes en sus sitios web. Con la inversión, Ora se valora en $435 millones. El CEO Elovic afirma que los agentes consumen grandes cantidades de poder de computación y tokens para realizar tareas que los humanos pueden hacer de manera más eficiente. Ora ofrece una herramienta en línea que permite a las empresas evaluar su experiencia de los agentes y proporcionar retroalimentación para mejorarla. La startup también está trabajando con empresas como Google, Anthropic y OpenAI para establecer estándares para la interacción de los agentes con las servicios en línea.
+
+Por qué importa:
+La web actualmente diseñada para los humanos puede ser un obstáculo para los agentes de inteligencia artificial, que consumen grandes cantidades de poder de computación y tokens para realizar tareas que los humanos pueden hacer de manera más eficiente. Ora busca ayudar a las empresas a mejorar la experiencia de los agentes en sus sitios web, lo que puede tener un impacto significativo en la eficiencia y la productividad.</summary>
+    <published>2026-12-02T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</id>
+    <title>[Programación] La evaluación de código con GitHub Copilot</title>
+    <updated>2026-12-02T13:18:33.142106+00:00</updated>
+    <author>
+      <name>The GitHub Blog</name>
+    </author>
+    <link href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"/>
+    <summary>En GitHub Copilot, se utilizan modelos de inteligencia artificial para ayudar a los revisores humanos a encontrar errores en los códigos. La combinación de varios modelos de IA puede ser más efectiva que un solo modelo, ya que puede encontrar más errores y reducir la cantidad de falsas alarmas. La probabilidad de que un modelo de IA encuentre un error en un código es del 60%, lo que significa que si se ejecuta el modelo dos veces, la probabilidad de que al menos uno de ellos encuentre el error es del 84%. La calidad de los hallazgos de los modelos de IA puede variar, y algunos errores pueden ser difíciles de detectar, incluso con modelos de alta calidad. La copilación de código utiliza dos estrategias para combinar los hallazgos de los modelos de IA: votación y agregación agente. Max tiene una tasa de precisión y recall más alta que Lite y Balanced, y es una buena opción cuando un error no revisado puede costar más que la revisión. Lite es mejor para revisiones frecuentes durante el iteración, mientras que Max es mejor para una revisión final. La combinación de varios modelos de IA también puede reducir el costo y la latencia, ya que solo se necesita un solo modelo para ejecutar.
+
+Por qué importa:
+La evaluación de código es un proceso crucial en el desarrollo de software, y GitHub Copilot está diseñado para ayudar a los desarrolladores a encontrar errores y mejorar la calidad del código. La implementación de modelos de inteligencia artificial en la evaluación de código puede mejorar la precisión y la eficiencia del proceso, lo que puede tener un impacto significativo en la productividad y la calidad del software.</summary>
+    <published>2026-11-30T17:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
     <title>[Programación] Un conjunto de pruebas de navegadores para desarrolladores</title>
-    <updated>2026-12-01T13:21:10.637881+00:00</updated>
+    <updated>2026-12-02T13:18:33.142064+00:00</updated>
     <author>
       <name>Articles on Smashing Magazine — For Web Designers And Developers</name>
     </author>
@@ -405,7 +377,7 @@ El artículo se centra en la importancia de crear un conjunto de pruebas de nave
   <entry>
     <id>https://dev.to/kawsarlog/top-open-source-ai-tools-you-can-use-host-and-customize-for-free-465b</id>
     <title>[Programación] Herramientas de inteligencia artificial abiertas para uso, hosting y personalización gratuita</title>
-    <updated>2026-12-01T13:21:10.637819+00:00</updated>
+    <updated>2026-12-02T13:18:33.142022+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -419,7 +391,7 @@ Las herramientas de inteligencia artificial abiertas ofrecen una alternativa a l
   <entry>
     <id>https://dev.to/websultan/egodev-vs-ecodev-how-tailwind-kills-runtime-and-bem-chokes-on-bureaucracy-meet-quiql-css-rfc-7l3</id>
     <title>[Programación] Quiql CSS supera a EgoDev y EcoDev</title>
-    <updated>2026-12-01T13:21:10.637715+00:00</updated>
+    <updated>2026-12-02T13:18:33.141982+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -429,5 +401,33 @@ Las herramientas de inteligencia artificial abiertas ofrecen una alternativa a l
 Por qué importa:
 La industria se ha dividido en dos campos, ambos con un punto muerto: Tailwind / Utility-first y BEM / Semantic CSS. La cultura de Ego Development (EgoDev) ha llevado a la creación de un "monstruo" que degrada la experiencia del usuario, consumiendo RAM y degradando el rendimiento; Quiql CSS busca eliminar esta vulnerabilidad con su enfoque en Eco Development (EcoDev).</summary>
     <published>2026-12-01T13:00:04+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/sirpurfin/in-the-ai-era-the-ability-to-switch-attention-is-rarer-than-focus-4098</id>
+    <title>[Programación] La capacidad de cambiar la atención es más rara que el enfoque en la era de la inteligencia artificial</title>
+    <updated>2026-12-02T13:18:33.141923+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/sirpurfin/in-the-ai-era-the-ability-to-switch-attention-is-rarer-than-focus-4098"/>
+    <summary>En la era de la inteligencia artificial, la capacidad de cambiar la atención se está convirtiendo en una habilidad esencial. El trabajo en equipo y la supervisión de múltiples flujos de trabajo se están volviendo más comunes; Esto requiere la capacidad de cambiar de tarea y de revisar múltiples flujos de trabajo. Sin embargo, esto puede consumir mucha energía mental; Los investigadores han identificado varias mecanismos detrás de esto. El término "cerebro frito" se ha utilizado para describir el resultado de este proceso. El profesor Sophie Leroy ha realizado experimentos que han encontrado que cuando se hurra de una tarea a otra, la atención no se mueve completamente. Algunos recursos cognitivos se quedan atrapados en la tarea anterior, lo que puede afectar la performance. El profesor Gloria Mark ha realizado investigaciones que han encontrado que la atención se ha reducido a 47 segundos y que recuperar un estado de profundidad de enfoque después de una interrupción tarda 23 minutos y 15 segundos. El trabajo de Leroy y Mark sugiere que las transiciones deliberadas y las pausas pueden ayudar a reducir el estrés y mejorar la productividad. Un ejemplo de esto es el uso de un "anchor" externo para despejar la memoria y tomar un descanso. El autor ha creado una plataforma llamada MindSwitch que utiliza un ciclo de "jugar" → "respirar" → "reanudar" para ayudar a las personas a practicar la transición entre tareas.
+
+Por qué importa:
+La capacidad de cambiar la atención es esencial en la era de la inteligencia artificial debido a la naturaleza de la trabajo en equipo y la supervisión de múltiples flujos de trabajo. Esto requiere la capacidad de cambiar de tarea y revisar múltiples flujos de trabajo, lo que puede consumir mucha energía mental.</summary>
+    <published>2026-12-02T12:53:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/mbit/why-90-of-ai-agent-architectures-fail-enterprise-security-due-diligence-5517</id>
+    <title>[Programación] La mayoría de los arquitectos de agentes de inteligencia artificial generativa interna fallan en la seguridad de la empresa.</title>
+    <updated>2026-12-02T13:18:33.141828+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/mbit/why-90-of-ai-agent-architectures-fail-enterprise-security-due-diligence-5517"/>
+    <summary>La mayoría de las empresas han financiado prototipos de inteligencia artificial generativa internos durante los últimos 24 meses, pero solo el 10% de los agentes de inteligencia automática autónoma son rechazados por los CISO y CRO durante el proceso de revisión de seguridad formal. Los arquitectos confunden un motor de predicción de texto probabilístico con un núcleo de seguridad determinista. La construcción de un sistema con cero garantías matemáticas de seguridad se logra al entregar un super-administrador API a un modelo de lenguaje grande dentro de una biblioteca de orchestramiento. Para pasar la revisión de seguridad en entornos comerciales regulados, los arquitectes deben invertir la relación entre el modelo de lenguaje y el core de la planificación de recursos empresariales. La probabilidad de que un agente de inteligencia automática cometa una violación de seguridad se puede calcular mediante la ecuación compuesta de la probabilidad de error y la probabilidad de exposición de privilegios. En un sistema con un modelo de lenguaje grande, la probabilidad de error se eleva significativamente a medida que se aumenta el número de pasos en la cadena de ejecución. Un sistema determinista, donde cada acción debe pasar por un estado finito y un verificador de credenciales de acceso OAuth 2.0, reduce significativamente la probabilidad de error. Los arquitectos que realizan pre-deployment de seguridad en los agentes de inteligencia automática revisan la topología de credenciales, el gráfico de llamadas RPC, los invariants de transición de estado y los registros de transacciones de base de datos. La auditoría de seguridad es crucial para garantizar la seguridad de la empresa.
+
+Por qué importa:
+La seguridad de la empresa es fundamental para proteger la información confidencial y evitar pérdidas financieras. La revisión de seguridad formal es esencial para garantizar que los agentes de inteligencia automática sean seguros y no comprometan la seguridad de la empresa.</summary>
+    <published>2026-12-02T12:54:04+00:00</published>
   </entry>
 </feed>
