@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <id>https://perfect-feed.kawashiro.dev</id>
   <title>Perfect Feed — Noticias en Español</title>
-  <updated>2026-12-07T13:49:53.272498+00:00</updated>
+  <updated>2026-12-08T13:19:28.628498+00:00</updated>
   <author>
     <name>Perfect Feed</name>
   </author>
@@ -11,65 +11,9 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Noticias de tecnología, F1, data science y economía traducidas al español, con tasas de cambio de República Dominicana.</subtitle>
   <entry>
-    <id>https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html</id>
-    <title>[Economía] Disrupción del Hormuz cuesta a Qatar "billones y billones de dólares"</title>
-    <updated>2026-12-07T13:49:53.273670+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"/>
-    <summary>El ministro de Energía de Qatar, Saad Sherida Al Kaabi, informó a CNBC que la disruptión del tráfico por el Estrecho de Hormuz ha costado al país "billones y billones de dólares". La guerra entre Irán y Israel, que comenzó el 28 de febrero, ha causado una pérdida significativa de ingresos para Qatar, según el ministro. La empresa estatal QatarEnergy ha declarado force majeure en algunos cargos de LNG, lo que ha impactado la producción de energía en Asia y Europa. El ministro estimó que la guerra ha costado a Qatar alrededor de $20 mil millones en ingresos anuales. La empresa espera que la producción de LNG vuelva a la normalidad en 2029, aunque el ministro no especificó cuándo se espera que se completen las reparaciones en la planta de LNG de Ras Laffan. QatarEnergy también ha anunciado planes para aumentar la producción de LNG en el futuro, con la intención de convertirse en el mayor trader de LNG del mundo. El ministro también mencionó que Qatar está explorando proyectos de exploración de petróleo y gas en el extranjero para compensar la pérdida de ingresos causada por la guerra.
-
-Por qué importa:
-La guerra entre Irán y Israel ha causado una crisis en el Estrecho de Hormuz, uno de los puntos críticos de la energía mundial; La disruptión del tráfico por el estrecho ha afectado la producción de energía en Asia y Europa, y ha costado a Qatar billones de dólares. La empresa estatal QatarEnergy ha sido afectada especialmente, ya que la guerra ha dañado dos de sus 14 unidades de procesamiento de LNG y ha declarado force majeure en algunos cargos; El ministro de Energía de Qatar ha anunciado planes para aumentar la producción de LNG en el futuro, con la intención de convertirse en el mayor trader de LNG del mundo.</summary>
-    <published>2026-12-05T12:15:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html</id>
-    <title>[Economía] China prueba arma espacial que puede interceptar misiles desde la órbita por primera vez, según un alto oficial de EE. UU.</title>
-    <updated>2026-12-07T13:49:53.273636+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html"/>
-    <summary>China ha realizado un test con un arma espacial que puede interceptar un misil lanzado desde la Tierra, según el alto oficial de EE. UU; Samuel Paparo; El test, que ocurrió en octubre, fue el "primer ever" según Paparo; China probó un arma espacial para defensa aérea y misilera y intentó ocultar el test lanzando un misil aéreo desde la superficie. El test aumenta las tensiones para Washington en el área de competencia militar en el espacio, incluyendo la interceptación de misiles desde la órbita. El alto oficial expresó sorpresa por la capacidad de China y consideró que presenta un desafío para todos; El gobierno de EE; UU. ha confirmado que está probando armas espaciales y defensas, pero no ha proporcionado detalles sobre su tipo y alcance; En septiembre, EE; UU. confirmó por primera vez que tiene armas en órbita, lo que consideraron significativo, especialmente en un momento en que el espacio está volviendo cada vez más importante para la defensa y la seguridad de los países. El secretario del Ejército del aire de EE; UU., Troy Meink, dijo que las armas espaciales pueden proteger a las fuerzas de EE. UU; de acciones hostiles, sin especificar el tipo de arma; Los expertos han especulado que las armas espaciales pueden tener capacidades de interferencia o daño físico. Meink también dijo que China está avanzando rápidamente en sus armas espaciales, sensores y capacidades de ataque a largo alcance, pero que EE. UU; todavía tiene una ventaja y que los sistemas que ha desplegado o está desplegando pueden mantener esa ventaja durante al menos una década.
-
-Por qué importa:
-El test de China es importante porque muestra que el espacio está volviendo cada vez más relevante para la defensa y la seguridad de los países. El aumento de la competencia militar en el espacio aumenta las tensiones entre las potencias mundiales y requiere que los líderes mundiales tomen medidas para garantizar la seguridad y la estabilidad en el espacio.</summary>
-    <published>2026-12-07T11:08:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html</id>
-    <title>[Economía] Eli Lilly's next-generation obesity drug es el primero en superar a Zepbound en pérdida de peso en un ensayo clínico de etapa tardía</title>
-    <updated>2026-12-07T13:49:53.273602+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html"/>
-    <summary>Eli Lilly anunció que su próximo medicamento contra la obesidad, retatrutide, es el primer medicamento que supera a Zepbound en pérdida de peso en un ensayo clínico de etapa tardía. En un ensayo clínico de 80 semanas, los pacientes que tomaron retatrutide perdieron un promedio del 28.9% de su peso, o 77.4 libras, mientras que los pacientes que tomaron Zepbound perdieron un promedio del 23.5% de su peso, o 62 libras. Esto se debe a que retatrutide, que imita tres hormonas del intestino y el metabolismo, produce la mayor pérdida de peso vista hasta ahora en ensayos clínicos de medicamentos hormonales contra la obesidad llamados incretins. El estudio también mostró que retatrutide supera a Zepbound en la pérdida de peso en pacientes con y sin diabetes tipo 2. Lilly planea presentar la solicitud de aprobación de la FDA para el medicamento en el primer trimestre de 2027. Los expertos estiman que el medicamento podría generar $1.4 billones en ventas por fin de 2028 y $15 billones en ventas por fin de 2032.
-
-Por qué importa:
-La noticia es importante porque Eli Lilly busca expandir su dominio en el mercado de la obesidad y diabetes, y retatrutide podría ser el medicamento que le da la ventaja. La empresa ha visto un aumento significativo en sus acciones este año, en parte debido a la fuerza de su portfolio de medicamentos contra la obesidad y la diabetes.</summary>
-    <published>2026-12-07T11:30:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html</id>
-    <title>[Economía] TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says</title>
-    <updated>2026-12-07T13:49:53.273568+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html"/>
-    <summary>El gobierno de Trump ha utilizado $300 millones de un acuerdo de privacidad de TikTok para financiar proyectos de construcción en Washington D.C., según informa The New York Times. El gobierno ha dirigido estos fondos sin divulgar públicamente las transacciones, lo que genera dudas sobre el control parlamentario de los gastos federales. TikTok, su empresa matriz ByteDance y entidades afiliadas, acordaron en agosto pagar hasta $400 millones para resolver una demanda por supuestas violaciones de las leyes de privacidad de los niños, según el Departamento de Justicia de EE. UU; El acuerdo establece que $300 millones deben pagarse de inmediato, con otra $100 millones condicionales a la vacante de una orden de consentimiento anterior. Durante las negociaciones de acuerdo, TikTok acordó dirigir el pago inicial a un cuenta de la Administración Nacional de Parques de los EE; UU. utilizada para recoger donaciones que pueden apoyar los proyectos de Trump, incluyendo un balcón de la Casa Blanca y una arquitectura triunfal, según un portavoz del Departamento de Justicia. Sin embargo, el acuerdo de acuerdo publicado solo establece que el pago se envía al Tesorero de los EE; UU; El Departamento de Interior y la Administración Nacional de Parques de los EE; UU. están comprometidos a ser buenos administradores de los fondos públicos y a restaurar la seguridad y la belleza del capital nacional, según un portavoz del Departamento de Interior. TikTok no respondió de inmediato a una solicitud de comentarios de CNBC. La Casa Blanca y el Departamento de Justicia no respondieron de inmediato a las solicitudes de comentarios enviadas fuera de las horas de negocio de EE; UU.
-
-Por qué importa:
-El acuerdo de privacidad de TikTok es relevante porque el gobierno de Trump ha utilizado estos fondos sin divulgar públicamente las transacciones, lo que genera dudas sobre el control parlamentario de los gastos federales.</summary>
-    <published>2026-12-07T12:24:53+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html</id>
     <title>[Economía] El mercado de valores se acerca a ser 24/7</title>
-    <updated>2026-12-07T13:49:53.273535+00:00</updated>
+    <updated>2026-12-08T13:19:28.629711+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -83,7 +27,7 @@ La expansión de los horarios de trading puede ser beneficiosa para los inversor
   <entry>
     <id>https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html</id>
     <title>[Economía] SpaceX y Tesla terminan las negociaciones de fusión después de un conflicto sobre valoración</title>
-    <updated>2026-12-07T13:49:53.273501+00:00</updated>
+    <updated>2026-12-08T13:19:28.629678+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -95,65 +39,65 @@ La posible fusión entre SpaceX y Tesla era un tema de gran interés debido a la
     <published>2026-12-07T12:58:50+00:00</published>
   </entry>
   <entry>
-    <id>https://machinelearningmastery.com/continuous-batching-and-scheduling/</id>
-    <title>[Data Science] Batcheo continuo y programación: una introducción</title>
-    <updated>2026-12-07T13:49:53.273466+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html</id>
+    <title>[Economía] Trump amenaza con retirar tropas extranjeras y cortar ayuda a Ucrania si el gobierno se cierra</title>
+    <updated>2026-12-08T13:19:28.629642+00:00</updated>
     <author>
-      <name>MachineLearningMastery.com</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://machinelearningmastery.com/continuous-batching-and-scheduling/"/>
-    <summary>El batcheo continuo es una técnica que permite admitir y eliminar solicitudes entre iteraciones del modelo. Esto permite que las solicitudes de diferentes tamaños y formas se ejecuten de manera eficiente, reduciendo la latencia y el uso de memoria. El scheduler puede admitir nuevas solicitudes, avanzar las solicitudes existentes y eliminar las solicitudes terminadas en cada paso. La elección de qué trabajo programar afecta el tiempo de primera token, el tiempo entre tokens de salida, la throughput y la presión en el caché de KV. Los límites de token, el límite de secuencia activa y la capacidad de caché deben ser considerados para determinar qué trabajo puede ejecutarse a continuación. Los modelos de diferentes tamaños y las características de la GPU pueden afectar el costo de una iteración. Los políticas de scheduler deben ser comparadas bajo el mismo tráfico para evaluar tanto métricas de servicio como métricas de recursos.
+    <link href="https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"/>
+    <summary>El presidente de los Estados Unidos, Donald Trump, ha amenazado con cortar ayuda a Ucrania y retirar tropas estadounidenses de todo el mundo si los legisladores demócratas y republicanos no pueden llegar a un acuerdo para evitar un cierre del gobierno. Los legisladores están trabajando para llegar a un acuerdo de financiamiento antes de la fecha límite de este viernes, lo que genera miedo a otro parcial cierre de agencias federales antes de la temporada de vacaciones del año. El presidente Trump ha dicho que si los demócratas forzan un cierre, "haremos que se vayan nuestros tropas de Asia, Europa (incluyendo Ucrania y Nato), África y otros partes del mundo". Además, no podrán dar más ayuda extranjera, incluyendo a Ucrania. El presidente Trump también ha criticado a los legisladores por su voluntad de proporcionar ayuda militar a Ucrania mientras debate la financiación para las fuerzas estadounidenses. El presidente Trump ha escrito en una publicación en la plataforma de redes sociales Truth Social que "no es irónico que el Congreso esté dispuesto a dar cantidades ilimitadas de dinero, armas y las armas más sofisticadas en el mundo a Ucrania, pero no está dispuesto a dar el dinero y el apoyo necesario para los Estados Unidos de América y nuestras grandes tropas para diseñar y construir nuestras mejores y más sofisticadas armas y equipo militar y para proteger nuestro país". Los comentarios del presidente Trump vienen después de que varios medios informativos reportaron sobre un memorando sin firma del Departamento de Defensa, que parece mostrar que el secretario de Defensa, Pete Hegseth, ha redactado una directiva que haría que se detenga el apoyo estadounidense a Ucrania y se retiren las tropas estadounidenses de Europa si el gobierno estadounidense se cierra. El Departamento de Defensa no ha respondido a las preguntas de CNBC.
 
 Por qué importa:
-El batcheo continuo es importante porque permite a los modelos de lenguaje procesar solicitudes de diferentes tamaños y formas de manera eficiente, reduciendo la latencia y el uso de memoria. Esto es especialmente relevante en aplicaciones donde se requiere una alta throughput y una baja latencia, como en la generación de texto o la traducción automática.</summary>
-    <published>2026-12-04T16:06:58+00:00</published>
+La amenaza de Trump sobre la ayuda a Ucrania y el retiro de tropas estadounidenses de todo el mundo genera preocupación sobre las implicaciones para la seguridad nacional y la estabilidad regional.</summary>
+    <published>2026-12-08T10:10:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end</id>
-    <title>[Data Science] 12 bibliotecas de Python que debes probar antes del año 2027</title>
-    <updated>2026-12-07T13:49:53.273433+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html</id>
+    <title>[Economía] una sola línea 2026 farm bill deal would delay SNAP cost shift, allow year-round E15</title>
+    <updated>2026-12-08T13:19:28.629605+00:00</updated>
     <author>
-      <name>KDnuggets</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end"/>
-    <summary>En este artículo, se presentan 12 bibliotecas de Python que debes conocer antes del año 2027. Entre ellas se encuentran DuckDB, una base de datos SQL analítica que se ejecuta dentro del proceso de Python, y Polars, una biblioteca de DataFrame escrita en Rust. También se mencionan Narwhals, una capa de compatibilidad que elimina la duplicidad de código para pandas y Polars, y marimo, una notebook de Python reactivo que re ejecuta automáticamente las células que dependen de una célula modificada. Además, se presentan otras bibliotecas como ADK, FastMCP, uv, Ruff, Ty y Pyrefly, que ofrecen funcionalidades útiles para desarrolladores de Python. Estas bibliotecas tienen una gran adopción y son utilizadas por grandes empresas y proyectos. Es importante probar estas bibliotecas antes del año 2027 para aprovechar sus funcionalidades y mejorar tus habilidades de programación.
+    <link href="https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html"/>
+    <summary>House and Senate negotiators have brokered a deal on the farm bill, a sprawling once-every-five-year package governing agriculture and nutrition policy that has been stalled for years. Congress has not enacted a farm bill since 2018, and the agreed-upon text represents a compromise that could help farmers, low-income Americans struggling with food insecurity and the biofuel industry. The farm bill includes a two-year delay in SNAP cost-sharing requirements, which Democrats had warned would shift a massive financial burden onto states and greatly reduce program participation. The bill also allows SNAP recipients to purchase rotisserie chickens, a change that advocates argue is a health-conscious ready-made item that can feed families for several days. The bill includes a compromise provision to reimpose a form of mandatory country of origin labeling on beef products, following its repeal in 2015. Biofuel groups also got a significant win in the new farm bill, which would allow the year-round sale of a higher blend of ethanol known as E15. The inclusion of year-round E15 in the revised farm bill text is a big step forward, and biofuel entities, corn growers and their allies on Capitol Hill have long pushed for year-round E15. The bill is now hoping to be attached to a continuing resolution to fund the government that is expected to move this week. Negotiators are now hoping the bill can hitch a ride to President Donald Trump's desk before this Congress ends, with the clock ticking ahead of the holidays and the government days away from shutting down.
 
 Por qué importa:
-Estas bibliotecas de Python son fundamentales para cualquier desarrollador que busque mejorar sus habilidades y aprovechar las últimas tecnologías. Al conocer estas bibliotecas, puedes mejorar la eficiencia y la productividad de tus proyectos, y también puedes estar al día con las últimas tendencias en programación.</summary>
-    <published>2026-12-05T13:00:00+00:00</published>
+El acuerdo de la farm bill de 2026 podría retrasar la transición de costos en SNAP y permitir la venta anual de E15. El acuerdo de la farm bill de 2026 podría retrasar la transición de costos en SNAP y permitir la venta anual de E15.</summary>
+    <published>2026-12-08T11:30:01+00:00</published>
   </entry>
   <entry>
-    <id>https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/</id>
-    <title>[Data Science] ¿Por qué el análisis de componentes principales robusto necesita más que la covarianza: un error de 0,25° gira la línea</title>
-    <updated>2026-12-07T13:49:53.273397+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html</id>
+    <title>[Economía] Trump ayudó a reiniciar a Jensen Huang en Nvidia</title>
+    <updated>2026-12-08T13:19:28.629569+00:00</updated>
     <author>
-      <name>Towards Data Science</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/"/>
-    <summary>Zhouxing Luo, Xin Liu y Lei Wang publicaron un artículo en arXiv en el que derivan un puntuación exacta para el análisis de componentes principales bajo un límite de desplazamiento para resolver algunas de las ambigüedades. El modelo de línea vertical tiene un error cuadrático medio de 4,8 °C², mientras que el modelo de línea horizontal tiene un error cuadrático medio de 5,0 °C². El aumento de 0,2 en el error cuadrático medio del modelo de línea vertical es menor que el aumento del modelo de línea horizontal. El umbral de la radiación de 0,25 es menor que el umbral de la radiación de 0,25. El modelo de línea vertical tiene un error cuadrático medio de 5,5625 °C² con un desplazamiento de un cuarto grado, mientras que el modelo de línea horizontal tiene un error cuadrático medio de 5,6625 °C². El puntuación del error cuadrado de una línea horizontal en el ejemplo de la publicación es de 3,625 °C², mientras que la puntuación del error cuadrado de una línea vertical en el ejemplo de la publicación es de 4 °C². El radio de desplazamiento en el que se puede mover un punto sin usar el allowance total es de 0,25 °. El desventaja inicial del error cuadrado de una línea vertical en comparación con una línea horizontal es de 0,2 °. La fracción en la que el beneficio del movimiento en el intermedio del error cuadrado de una línea vertical supera la desventaja inicial es de 1/6. La fracción en la que el radio de desplazamiento es suficiente para que la línea vertical sea más adecuada que la horizontal es de 1/2.
+    <link href="https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"/>
+    <summary>Presidente Donald Trump llamó a CNBC el 23 de noviembre para celebrar el regreso de Jensen Huang, CEO de Nvidia, y su "extraordinario regreso corporativo". Las acciones de Nvidia subieron más del 30% el 23 de noviembre, y el valor de las inversiones de Trump en Nvidia y 24 empresas relacionadas con la empresa podría haber aumentado hasta $38.5 millones. Trump había perdido hasta $104 millones en sus inversiones en Nvidia antes del regreso de Huang, pero el regreso de Huang ayudó a recuperar parte de esa pérdida. La intervención de Trump en Nvidia no fue motivada por intereses personales, según CNBC, pero los expertos en ética cuestionaron si la independencia de la gestión eliminaba el potencial de conflictos de intereses. Trump tiene una gran cantidad de dinero invertido en la industria de la inteligencia artificial, incluyendo Nvidia, y su administración ha estado apoyando la industria con políticas y inversiones. La salida de Huang de Nvidia pareció actuar como un acelerante para una mayor venta de acciones en la industria de la inteligencia artificial. La intervención de Trump en Nvidia fue vista como un intento de proteger la industria de la inteligencia artificial, pero algunos críticos cuestionaron si la acción fue motivada por intereses personales. La Justicia examina el acuerdo de Groq por preocupaciones de monopolio, según informó The New York Times en septiembre.
 
 Por qué importa:
-Este artículo es importante porque explora la relación entre el análisis de componentes principales robusto y la covarianza, lo que puede tener implicaciones significativas en la comprensión de los patrones de datos. El trabajo de Luo, Liu y Wang proporciona un marco teórico sólido para abordar las ambigüedades en el análisis de componentes principales y ofrece una solución innovadora para mejorar la precisión de los resultados.</summary>
-    <published>2026-12-05T13:00:00+00:00</published>
+La intervención de Trump en Nvidia es relevante porque la industria de la inteligencia artificial es crucial para el desarrollo de tecnologías avanzadas, y la acción de Trump puede tener un impacto significativo en la regulación de la industria.</summary>
+    <published>2026-12-08T11:53:36+00:00</published>
   </entry>
   <entry>
-    <id>https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/</id>
-    <title>[Data Science] Co-Locate LLM Inference and Training on Shared GPUs con NVIDIA MPS</title>
-    <updated>2026-12-07T13:49:53.273363+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html</id>
+    <title>[Economía] El presidente de Microsoft llama a la regulación de seguridad de la inteligencia artificial</title>
+    <updated>2026-12-08T13:19:28.629533+00:00</updated>
     <author>
-      <name>Towards Data Science</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/"/>
-    <summary>Se han publicado cuatro años después de la primera versión de ChatGPT por OpenAI, modelos de LLM que han cambiado la vida diaria de los ingenieros de software. La última versión de los modelos de peso abierto está cerrando la brecha con los modelos de peso cerrado caros; El objetivo de este experimento es demostrar la técnica de compartir recursos entre dos aplicaciones en la misma GPU. Se utilizará la tecnología NVIDIA Multi-Process Service (MPS) para compartir recursos y maximizar la utilización del GPU. El experimento se realizará en una instancia de Amazon EC2 g6e.12xlarge con 4 NVIDIA L40S GPUs y una imagen de Ubuntu 24.04. Se utilizará el modelo de LLM Qwen3.8-27B con 27 billones de parámetros y un modelo de entrenamiento de visión transformer (ViT) para demostrar la técnica. El experimento se realizará en dos contenedores Docker, uno con el servicio de LLM y otro con el modelo de entrenamiento. Se puede medir la latencia del servidor de inferencia una vez que está en ejecución, y el rendimiento de ejecución del servidor de inferencia está resumido en la tabla anterior. El modelo se define en el script train-vit.py y se entrena con DistributedDataParallel (DDP) en un conjunto de datos sintético utilizando cuatro GPUs. El rendimiento promedio es de 3100 muestras/s; Se limita la memoria del trabajo de inferencia a 32 GB y se limita la memoria del trabajo de entrenamiento a 12 GB. Se prioriza la carga de latencia del trabajo de inferencia sobre el trabajo de entrenamiento.
+    <link href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"/>
+    <summary>El presidente de Microsoft, Brad Smith, ha llamado a la regulación de seguridad de la inteligencia artificial, citando el aumento de ataques cibernéticos y la pérdida de control sobre la tecnología. Smith ha propuesto cinco pasos para la industria, incluyendo la creación de límites legales para el desarrollo y uso de inteligencia artificial peligrosa. También ha recomendado que el gobierno tenga la autoridad para bloquear la liberación de modelos de inteligencia artificial considerados peligrosos. La propuesta de Smith ha sido recibida con interés en el Congreso, donde se espera que se debata la regulación de seguridad de la inteligencia artificial en el primer semestre de 2027. El aumento de ataques cibernéticos y la pérdida de control sobre la inteligencia artificial han sido mencionados como motivos para la regulación. La industria de la inteligencia artificial ha estado debatiendo la regulación desde septiembre, cuando el CEO de Anthropic, Dario Amodei, llamó a un ritmo más lento en el desarrollo de modelos avanzados. El presidente de Microsoft ha propuesto que el gobierno y la industria trabajen juntos para crear un marco de seguridad para la inteligencia artificial.
 
 Por qué importa:
-Esta noticia es importante porque muestra cómo la tecnología NVIDIA puede compartir recursos entre aplicaciones en la misma GPU, lo que puede mejorar la eficiencia y reducir los costos. La capacidad de compartir recursos puede ser beneficiosa para la industria de la inteligencia artificial y la computación en la nube.</summary>
-    <published>2026-12-06T15:00:00+00:00</published>
+La regulación de seguridad de la inteligencia artificial es importante porque la tecnología está volviendo a ser un tema de preocupación para el público en general. Los ataques cibernéticos han aumentado en intensidad y volumen, lo que ha llevado a una mayor preocupación sobre la seguridad de la inteligencia artificial; La regulación puede ayudar a proteger a los ciudadanos de peligrosas aplicaciones de inteligencia artificial.</summary>
+    <published>2026-12-08T12:00:01+00:00</published>
   </entry>
   <entry>
     <id>https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/</id>
     <title>[Data Science] Un modelo de soporte al cliente hereda todos los cortapiés en la plataforma de datos</title>
-    <updated>2026-12-07T13:49:53.273326+00:00</updated>
+    <updated>2026-12-08T13:19:28.629497+00:00</updated>
     <author>
       <name>Radar</name>
     </author>
@@ -167,7 +111,7 @@ La comunidad de inteligencia artificial ha comenzado a llamar al trabajo de deci
   <entry>
     <id>https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines</id>
     <title>[Data Science] Automatizando la evolución del esquema: agregar, eliminar y renombrar columnas sin romper las líneas de trabajo</title>
-    <updated>2026-12-07T13:49:53.273291+00:00</updated>
+    <updated>2026-12-08T13:19:28.629462+00:00</updated>
     <author>
       <name>KDnuggets</name>
     </author>
@@ -179,51 +123,65 @@ La evolución del esquema es un aspecto crítico en la gestión de datos, especi
     <published>2026-12-07T13:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.racefans.net/2026/12/05/pirelli-confirms-second-intermediate-tyre-and-six-slick-compounds-for-2027-season/</id>
-    <title>[Fórmula 1] Pirelli confirma dos tipos de neumáticos intermedios y seis neumáticos slick para la temporada 2027 de Fórmula 1</title>
-    <updated>2026-12-07T13:49:53.273259+00:00</updated>
+    <id>https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/</id>
+    <title>[Data Science] uv gana en instalaciones rápidas con 6.89 segundos</title>
+    <updated>2026-12-08T13:19:28.629429+00:00</updated>
     <author>
-      <name>RaceFans</name>
+      <name>Towards Data Science</name>
     </author>
-    <link href="https://www.racefans.net/2026/12/05/pirelli-confirms-second-intermediate-tyre-and-six-slick-compounds-for-2027-season/"/>
-    <summary>Pirelli anunció que expandirá su gama de neumáticos de Fórmula 1 de siete tipos a nueve para la temporada 2027. El nuevo intermedio tendrá un nuevo compuesto y construcción, pero mantendrá el mismo patrón de treads. Además, se ofrecerán dos versiones del intermedio, una para uso normal y otra para condiciones extremadamente calurosas. Para las condiciones secas, Pirelli ofrecerá seis tipos de neumáticos slick, en lugar de los cinco utilizados este año. El nuevo C6 está diseñado para proporcionar el mejor rendimiento en una sola vuelta. Pirelli indicó que cuando el C6 sea nominado, se ofrecerá en lugar del C5. Los pilotos de Fórmula 1 expresaron insatisfacción con los neumáticos de Pirelli en condiciones de lluvia en 2026, aunque solo se utilizaron en eventos como el de Brasil.
+    <link href="https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/"/>
+    <summary>El artículo compara las herramientas de gestión de dependencias para Python, pip, Poetry y uv. El autor encuentra que uv es más rápido en la instalación de paquetes y en la gestión de dependencias. La herramienta uv también proporciona una interfaz más intuitiva y fácil de usar para los desarrolladores. El artículo destaca la importancia de la gestión de dependencias en el desarrollo de proyectos de software. La herramienta uv es recomendada para proyectos nuevos que buscan un flujo de trabajo rápido e integrado. La herramienta Poetry es recomendada para proyectos que requieren una gestión estructurada de dependencias y proyectos. La herramienta uv tiene un enfoque fuerte en el rendimiento y ofrece una mejor experiencia de desarrollador. La herramienta uv es recomendada para proyectos que requieren una gestión fácil de la vida ciclo del proyecto. La herramienta uv ofrece una mejor experiencia de desarrollador que la herramienta pip.
 
 Por qué importa:
-Pirelli está expandiendo su gama de neumáticos para mejorar su rendimiento en diferentes condiciones climáticas. Esto se debe a que los pilotos de Fórmula 1 expresaron insatisfacción con los neumáticos de Pirelli en condiciones de lluvia en 2026.</summary>
-    <published>2026-12-05T10:18:39+00:00</published>
+La gestión de dependencias es un aspecto crucial en el desarrollo de proyectos de software; Una herramienta bien diseñada puede mejorar la productividad y la calidad del código. La elección de la herramienta adecuada puede tener un impacto significativo en el éxito de un proyecto.</summary>
+    <published>2026-12-07T14:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.f1technical.net/news/29655</id>
-    <title>[Fórmula 1] Norris lidera McLaren uno dos tres en la práctica final de Abu Dhabi</title>
-    <updated>2026-12-07T13:49:53.273224+00:00</updated>
+    <id>https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/</id>
+    <title>[Data Science] Measuring and Reducing Catastrophic Forgetting When You Fine-Tune a Small LLM</title>
+    <updated>2026-12-08T13:19:28.629393+00:00</updated>
     <author>
-      <name>F1Technical.net . Motorsport news</name>
+      <name>MachineLearningMastery.com</name>
     </author>
-    <link href="https://www.f1technical.net/news/29655"/>
-    <summary>Lando Norris lideró la práctica final de la temporada 2026 de Fórmula 1, seguido de George Russell y Oscar Piastri; Norris logró un tiempo de 1m 24.902s, 0.160s más rápido que Russell, quien terminó segundo. Piastri completó el podio, 0.042s más lento que Norris; Max Verstappen terminó cuarto, mientras que Kimi Antonelli se colocó en quinto lugar. La práctica final fue dominada por McLaren y Mercedes, quienes utilizaron los neumáticos suaves. La sesión fue interrumpida por un incidente de Russell, quien perdió el control de su coche y se desvió hacia la línea de arranque. Norris se impuso en la práctica final, asegurando la primera posición para McLaren antes de la clasificación; Verstappen terminó cuarto, 0.253s detrás de Norris, pero expresó insatisfacción con el equilibrio de su coche. Hadjar terminó sexto, mientras que Antonelli se colocó en quinto lugar; Ferrari no logró desafiar a McLaren y Mercedes por las primeras posiciones. Lewis Hamilton terminó séptimo, mientras que Charles Leclerc se colocó en octavo lugar; Lindblad terminó noveno para Racing Bulls, mientras que Gabriel Bortoleto se colocó en décimo lugar para Audi. Liam Lawson terminó undécimo, mientras que Nico Hulkenberg y Franco Colapinto se colocaron en duodécimo y treceavo lugar, respectivamente. Ollie Bearman terminó en catorceavo lugar para Haas, mientras que Alex Albon y Carlos Sainz se colocaron en quinceavo y dieciséimo lugar, respectivamente. Rafael Camara terminó en dieciséptimo lugar, mientras que Pierre Gasly se colocó en dieciochoavo lugar; Fernando Alonso y Lance Stroll se colocaron en diecimonoveno y vigésimo lugar, respectivamente.
+    <link href="https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/"/>
+    <summary>Fine-tuning un modelo de lenguaje pequeño (LLM) puede ser una tarea rápida gracias a técnicas avanzadas y entornos de GPU rápidos. Sin embargo, este proceso puede causar un problema conocido como olvido catastrófico, que ocurre cuando el proceso de entrenamiento se empuja demasiado, causando que el modelo degrade en la razón de conocimiento general que utilizaba a bien. Este artículo enseña a fine-tune un pequeño LLM, específicamente Qwen/Qwen3-0.6B, en un conjunto de datos médicos para responder preguntas. A través de un uso experimental suave, se mide la cantidad de conocimiento general que el modelo retiene después de fine-tune comparado con antes. Se aplican y se comparan tres estrategias de mitigación y se evalúan los resultados. El artículo también analiza los resultados y sugiere que cuando se enfrenta al olvido catastrófico en modelos fine-tunados pequeños, es mejor comenzar con medidas más económicas, como reducir el rango de LoRA y la tasa de aprendizaje, y introducir la decaying de peso. Estas medidas pueden ser más efectivas que simplemente suministrar más datos a fine-tune. El experimento sugiere que la construcción de límites en la velocidad de cambio de pesos a menudo funciona a favor, protegiendo las capacidades generales del modelo. Además, esta estrategia puede ser más efectiva que simplemente arrojar más datos a fine-tune.
 
 Por qué importa:
-La práctica final de la temporada 2026 de Fórmula 1 fue dominada por McLaren y Mercedes, quienes utilizaron los neumáticos suaves. La sesión fue interrumpida por un incidente de Russell, quien perdió el control de su coche y se desvió hacia la línea de arranque; La victoria de Norris en la práctica final es importante porque muestra la competitividad de McLaren y Mercedes en la temporada.</summary>
-    <published>2026-12-05T12:12:00+00:00</published>
+El olvido catastrófico es un problema que puede ocurrir cuando se fine-tune un modelo de lenguaje pequeño, lo que puede causar que el modelo degrade en la razón de conocimiento general que utilizaba a bien; Este artículo enseña a fine-tune un pequeño LLM, específicamente Qwen/Qwen3-0.6B, en un conjunto de datos médicos para responder preguntas. El artículo también analiza los resultados de un experimento que compara cuatro estrategias de mitigación del olvido catastrófico y sugiere que la construcción de límites en la velocidad de cambio de pesos a menudo funciona a favor, protegiendo las capacidades generales del modelo.</summary>
+    <published>2026-12-07T15:15:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.f1technical.net/news/29656</id>
-    <title>[Fórmula 1] Isack Hadjar obtiene su primera pole en F1 en Abu Dhabi</title>
-    <updated>2026-12-07T13:49:53.273191+00:00</updated>
+    <id>https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/</id>
+    <title>[Data Science] Un modelo de calificación de riesgo utilizando ordinal logistic regression</title>
+    <updated>2026-12-08T13:19:28.629358+00:00</updated>
     <author>
-      <name>F1Technical.net . Motorsport news</name>
+      <name>Towards Data Science</name>
     </author>
-    <link href="https://www.f1technical.net/news/29656"/>
-    <summary>Isack Hadjar, piloto de Red Bull Racing, se convirtió en el primer piloto en su carrera en obtener una pole en F1 al ser el más rápido en la clasificación de la rueda de calificación del Gran Premio de Abu Dhabi. Kimi Antonelli, piloto de Mercedes, se llevó el segundo lugar, mientras que George Russell y Max Verstappen completaron el top three. La rueda de calificación fue interrumpida por una falla hidráulica en el coche de Gabriel Bortoleto, lo que obligó a su salida. En la segunda parte de la clasificación, Hadjar y Verstappen volvieron a salir, pero solo Hadjar pudo mejorar su tiempo. Russell se llevó el segundo lugar, mientras que Antonelli se vio obligado a ceder su posición a Verstappen. La pole de Hadjar fue su primera en su carrera en F1. La clasificación fue interrumpida por una falla hidráulica en el coche de Gabriel Bortoleto, lo que obligó a su salida. En la segunda parte de la clasificación, Hadjar y Verstappen volvieron a salir, pero solo Hadjar pudo mejorar su tiempo. Russell se llevó el segundo lugar, mientras que Antonelli se vio obligado a ceder su posición a Verstappen. La pole de Hadjar fue su primera en su carrera en F1.
+    <link href="https://towardsdatascience.com/build-a-7-grade-shadow-rating-model-with-ordinal-logistic-regression/"/>
+    <summary>Un equipo de investigadores ha desarrollado un modelo de calificación de riesgo utilizando ordinal logistic regression para evaluar el riesgo de las empresas. El modelo se basa en una escala de 7 clases y utiliza una probabilidad de default para cada clase de riesgo. Después de eliminar observaciones y seleccionar los factores de riesgo más relevantes, el modelo se estima mediante maximum likelihood y se evalúa mediante la matriz de confusión y las tasas de coincidencia. Los resultados del modelo son similares a los de otros modelos, lo que sugiere que el modelo es efectivo para predecir la calificación de riesgo. El modelo también elimina 10 factores de riesgo y selecciona 10 que mejoran el ajuste. La precisión del modelo es del 38,3% en el conjunto de entrenamiento, del 37,9% en el conjunto de prueba y del 36,6% en el conjunto de OOT. El modelo se basa en un dataset de 25,455 observaciones y se utiliza para evaluar el riesgo de las empresas. El modelo se estima mediante maximum likelihood y se evalúa mediante la prueba de Kruskal-Wallis y la prueba de Spearman.
 
 Por qué importa:
-La pole de Isack Hadjar en el Gran Premio de Abu Dhabi es un logro importante para su carrera en F1; Es el primer piloto en su historia en obtener una pole, lo que demuestra su habilidad y dedicación como piloto. La victoria de Hadjar en la clasificación de la rueda de calificación es un paso importante hacia su objetivo de ganar el campeonato de pilotos.</summary>
-    <published>2026-12-05T15:17:38+00:00</published>
+El modelo de calificación de riesgo se desarrolla para evaluar el riesgo de las empresas y se basa en una escala de 7 clases; La empresa de rating utiliza una probabilidad de default para cada clase de riesgo, con SPR21 como la probabilidad de default. El modelo se utiliza para evaluar el riesgo de las empresas y se basa en una distribución de calificaciones centrada en BBB y BB; El modelo se estima mediante maximum likelihood y se evalúa mediante la matriz de confusión y las tasas de coincidencia.</summary>
+    <published>2026-12-08T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow</id>
+    <title>[Data Science] 5 útiles scripts de Python para automatizar el flujo de trabajo de llamada a herramientas de LLM</title>
+    <updated>2026-12-08T13:19:28.629320+00:00</updated>
+    <author>
+      <name>KDnuggets</name>
+    </author>
+    <link href="https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow"/>
+    <summary>La herramienta utiliza la biblioteca `inspect` para leer cada firma de función y `typing.get_type_hints` para resolver las anotaciones de tipo. La herramienta puede importar un módulo y escanear su código sin ejecutarlo, lo que evita problemas de importación de código no confiable. La herramienta puede generar un manifest para cada provider, que incluye la información necesaria para llamar a la función. La herramienta puede exportar el manifest en diferentes formatos, como el formato de OpenAI Chat Completions o Anthropic. La herramienta puede validar el manifest para detectar problemas de calidad y compararlo con un baseline para detectar cambios que rompen la compatibilidad. La herramienta puede ejecutar la función llamada y devolver los resultados en el formato correcto para agregar a la conversación. La herramienta utiliza un compactador de validadores para validar los argumentos enviados por el modelo y detectar errores. Bala Priya es una desarrolladora, educadora y escritora técnica basada en la India, experta en LLM, agente AI, algoritmos de gráficos, visión por computadora, inteligencia explicable y sistemas de ML. Su objetivo es hacer que las ideas técnicas complejas sean prácticas y accesibles para los desarrolladores. Crea tutoriales, guías de cómo hacer y profundas exploraciones que ayudan a los desarrolladores a construir, resolver problemas y entender conceptos técnicos complejos.
+
+Por qué importa:
+La herramienta es útil para automatizar el flujo de trabajo de llamada a herramientas de LLM, lo que puede mejorar la eficiencia y la productividad de los desarrolladores.</summary>
+    <published>2026-12-08T13:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.f1technical.net/news/29657</id>
     <title>[Fórmula 1] Max Verstappen gana emocionante final de temporada en Abu Dhabi</title>
-    <updated>2026-12-07T13:49:53.273158+00:00</updated>
+    <updated>2026-12-08T13:19:28.629285+00:00</updated>
     <author>
       <name>F1Technical.net . Motorsport news</name>
     </author>
@@ -237,7 +195,7 @@ La victoria de Verstappen es importante porque marca el final de su colaboració
   <entry>
     <id>https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/</id>
     <title>[Fórmula 1] Leclerc dice que nunca notó tanto revuelo alrededor de Ferrari antes de 2026</title>
-    <updated>2026-12-07T13:49:53.273123+00:00</updated>
+    <updated>2026-12-08T13:19:28.629250+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -251,7 +209,7 @@ La atención mediática alrededor de Ferrari ha sido un tema de interés en la t
   <entry>
     <id>https://www.racefans.net/2026/12/07/hamilton-talking-nonsense-people-are-starving-musk/</id>
     <title>[Fórmula 1] Elon Musk desafía a Lewis Hamilton sobre la hambruna</title>
-    <updated>2026-12-07T13:49:53.273045+00:00</updated>
+    <updated>2026-12-08T13:19:28.629215+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -263,79 +221,51 @@ Elon Musk desafió a Lewis Hamilton sobre la hambruna, negando que las personas 
     <published>2026-12-07T09:50:16+00:00</published>
   </entry>
   <entry>
-    <id>https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/</id>
-    <title>[Tecnología] In new SEC filing, Nvidia faults its own bosses as Huang probe continues</title>
-    <updated>2026-12-07T13:49:53.273007+00:00</updated>
+    <id>https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/</id>
+    <title>[Fórmula 1] Ella Hakkinen se une al F1 Academy con McLaren</title>
+    <updated>2026-12-08T13:19:28.629181+00:00</updated>
     <author>
-      <name>TechCrunch</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"/>
-    <summary>Nvidia ha presentado un informe de 10-Q retrasado, lo que podría sorprender a la comunidad financiera. La empresa ha admitido que su consejo de administración sigue investigando a su CEO, Jensen Huang, por su relación con una ejecutiva de Megaspeed, una empresa de Singapore que se sospecha de contrabando de chips de Nvidia a China. Además, Nvidia está investigando a su ex director de ventas, Ajay Puri, por su relación con una ejecutiva de Super Micro Computer, Inc. La empresa también ha admitido que no ha reportado relaciones de interés como se requiere por la política de la empresa. La falta de transparencia ha llevado a una reevaluación de las prácticas de exportación de tecnología y la disclosión de riesgos. Nvidia espera presentar el informe de 10-Q dentro de un plazo de cinco días, o antes del 9 de diciembre.
+    <link href="https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/"/>
+    <summary>Ella Hakkinen se unirá a McLaren en el próximo campeonato de F1 Academy, una serie que busca proporcionar oportunidades a conductores femeninos. Ella Hakkinen expresó su emoción por representar a McLaren y continuar la legado de su familia en el deporte. La serie es importante para mostrar a las jóvenes que el deporte es para todos. Ella Hakkinen formará parte de la Driver Development Programme de McLaren junto con Dries Van Langendonck, Christian Costoya, Harry Williams. La serie de F1 Academy tendrá lugar en el próximo año. Ella Hakkinen se convertirá en la primera conductora femenina en competir en la serie. La McLaren Mastercard Formula 1 Team anunció la noticia el 8 de diciembre de 2026. La serie de F1 Academy es una oportunidad para que los conductores jóvenes demuestren sus habilidades y ganen experiencia. Ella Hakkinen estará representando a McLaren en el próximo campeonato de F1 Academy.
 
 Por qué importa:
-La noticia de Nvidia es preocupante porque puede afectar la confianza de los inversores en la empresa; La falta de transparencia y la reevaluación de prácticas de exportación de tecnología pueden tener consecuencias legales y financieras graves. La situación también destaca la importancia de la ética y la responsabilidad en las empresas de tecnología.</summary>
-    <published>2026-12-05T01:29:08+00:00</published>
+La serie de F1 Academy es importante porque busca proporcionar oportunidades a conductores femeninos y mostrarles que el deporte es para todos. Ella Hakkinen se convertirá en la primera conductora femenina en competir en la serie, lo que es un paso importante para el futuro del deporte.</summary>
+    <published>2026-12-08T10:36:47+00:00</published>
   </entry>
   <entry>
-    <id>https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447</id>
-    <title>[Tecnología] Si Tomaras un Trago Cada Vez que Jensen Huang Dijo ‘No Me Recuerdo’ ante el Congreso, Estarías Muerto Antes de Almuerar</title>
-    <updated>2026-12-07T13:49:53.272970+00:00</updated>
+    <id>https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/</id>
+    <title>[Fórmula 1] ¿Por qué Lewis Hamilton se frustró en su última carrera de 2026?</title>
+    <updated>2026-12-08T13:19:28.629144+00:00</updated>
     <author>
-      <name>Gizmodo</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://gizmodo.com/if-you-took-a-shot-every-time-jensen-huang-said-i-do-not-recall-to-congress-youd-be-dead-before-lunch-2000849447"/>
-    <summary>El CEO de Nvidia, Jensen Huang, ha sido acusado de ignorar preguntas sobre sus escándalos en una entrevista privada con miembros de dos comités del Congreso. Según el informe, Huang respondió “no me recuerdo” 138 veces y “no sé” 122 veces. La entrevista duró 12 horas y, si se siguiera un juego de beber un trago cada vez que Huang respondió de esta manera, el bebedor moriría antes de almorzar. Los legisladores están furiosos y algunos están llamando por su persecución. La situación ha empeorado después de una audiencia pública en la Comisión de Banca del Senado, donde los senadores le hicieron preguntas difíciles sobre sus respuestas. La situación ha generado una gran controversia y Huang está programado para aparecer ante la Comisión de Inteligencia del Congreso la semana que viene.
+    <link href="https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/"/>
+    <summary>Lewis Hamilton se frustró con su estrategia durante el Gran Premio de Abu Dhabi del 2026; Durante el último stint, Hamilton y Leclerc intercambiaron lugares tres veces. Si Hamilton hubiera estado 2.1 segundos más cerca de Lando Norris al final del carrera, podría haber ganado una posición del McLaren driver después de su penalización y terminado en el cuarto lugar en la clasificación. Al final del año, Hamilton se encontró en el quinto lugar; En el segundo carrera consecutiva, Hamilton perdió tiempo durante un período de Virtual Safety Car. En la carrera, Hamilton luchó por el agarre trasero desde el principio; Norris comenzó a presionar a Hamilton, y una vez que Hamilton comenzó a perder tiempo en la batalla con McLaren, Ferrari lo llamó a la pista. Hamilton salió de la pista detrás de Oliver Bearman; George Russell salió de la pista por delante de Hamilton, luego pasó a Isack Hadjar, quien se convirtió en el objetivo de Hamilton. Una vez que los conductores de McLaren entraron en la pista, Hamilton lideró la carrera en el lap 35, luego hizo su segundo parada de pitos. Desafortunadamente para Hamilton, el Virtual Safety Car se activó poco después de su parada de pitos, lo que permitió a Charles Leclerc hacer una parada rápida en el otro Ferrari y salir de la pista por delante de él. A pesar de tener buena velocidad en su segundo stint, Hamilton se sintió frustrado al descubrir que los líderes estaban muy lejos de su alcance al comenzar su último stint; Ferrari le dijo a Leclerc que lo dejara pasar, pero no pudo ganar terreno sobre los coches delanteros. Hamilton le permitió pasar a Leclerc, pero tres vueltas más tarde, cuando Norris y Russell, que estaban adelante, perdieron tiempo luchando entre sí, Hamilton repasó a su compañero de equipo. Hamilton cruzó la línea de meta siete segundos detrás de Norris; Si no le había permitido pasar a Leclerc, podría haber quedado lo suficientemente cerca para beneficiarse del penalización de cinco segundos de Norris:.
 
 Por qué importa:
-La situación de Huang se ha deteriorado después de una audiencia pública en la Comisión de Banca del Senado, donde los senadores le hicieron preguntas difíciles sobre sus respuestas. La controversia se ha centrado en las acusaciones de que Huang ignoró preguntas sobre sus escándalos y en las respuestas vagas y inconsistentes que dio durante la entrevista; La situación ha generado una gran controversia y Huang está programado para aparecer ante la Comisión de Inteligencia del Congreso la semana que viene.</summary>
-    <published>2026-12-05T04:39:15+00:00</published>
+La frustración de Hamilton se debe en parte a que su estrategia no fue la adecuada, ya que no pudo aprovechar la penalización de Norris para ganar una posición. La importancia de esta carrera para Hamilton se debe a que es su última carrera de 2026 y su posición en la clasificación.</summary>
+    <published>2026-12-08T11:07:27+00:00</published>
   </entry>
   <entry>
-    <id>https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/</id>
-    <title>[Tecnología] Recap de las reseñas de Engadget: Motorola Signature 27, Snap Specs y más</title>
-    <updated>2026-12-07T13:49:53.272935+00:00</updated>
+    <id>https://www.f1technical.net/news/29659</id>
+    <title>[Fórmula 1] El cambio inesperado de Aston Martin después de la temporada de Abu Dhabi</title>
+    <updated>2026-12-08T13:19:28.629099+00:00</updated>
     <author>
-      <name>Engadget - Technology News &amp; Expert Reviews</name>
+      <name>F1Technical.net . Motorsport news</name>
     </author>
-    <link href="https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/"/>
-    <summary>En este recopilación de reseñas de Engadget, se presentan varios productos que no han sido mencionados en otras fuentes. El Motorola Signature 27 es un teléfono premium que ofrece tecnología de vanguardia, lo que lo hace único en su clase. Las gafas de realidad aumentada de Snap, el Plaud One, son dispositivos de anotación de notas con tecnología de inteligencia artificial. El Subaru 2026 Trailblazer es un vehículo eléctrico que combina características de un Outback con una solución de carga más grande. El Samsung Odyssey G8 es un monitor de juego con una resolución de 6K, pero su utilidad es cuestionable. El Acer Predator Atlas 8 es un portátil de juego con un procesador Intel potente. El Fraimic es un dispositivo que combina una imagen generada con una pantalla inteligente. El Boox Note Air6 C es un lector de libros electrónicos que ofrece una experiencia de trabajo. El Breville Spiral Luxe es una máquina de café con automatización, pero tiene algunos problemas menores. El Boox Picco es un lector de libros electrónicos pequeño y portátil.
+    <link href="https://www.f1technical.net/news/29659"/>
+    <summary>Mike Krack ha dejado Aston Martin después de la conclusión de la temporada de 2026 de Fórmula 1, marcando el final de un período de cinco años con la equipe; Krack, ingeniero luxemburgués, dejó su cargo como Jefe de la pista después de haber ocupado el puesto de Principal de equipo durante un período de gran éxito para la equipo. Krack se unió a Aston Martin en enero de 2022 y, después de trabajar con BMW, Sauber y Porsche, se encargó de impulsar la ambición del equipo para establecerse entre las equipos de Fórmula 1 de vanguardia. En su primer año, Aston Martin logró un gran paso adelante, con Fernando Alonso consiguiendo ocho pódiums en las primeras etapas de la temporada. El equipo terminó quinto en la clasificación de constructores con 280 puntos, una mejora significativa en comparación con sus campañas anteriores; Sin embargo, el equipo no pudo mantener ese ritmo en las siguientes temporadas, y su puntuación cayó drásticamente a 94 en 2024. Krack dejó su cargo como Principal de equipo para convertirse en Jefe de la pista, y Andy Cowell asumió el puesto; Luego, Adrian Newey se convirtió en Principal de equipo, pero Krack siguió liderando las operaciones de la pista del equipo. La temporada de 2026 fue particularmente desafiante para Aston Martin, con su nueva alianza técnica con Honda fallando a los expectativas, y el equipo logró solo siete puntos en la temporada. Krack anunció su partida en un video publicado en redes sociales, agradeciendo a los miembros del equipo por su apoyo durante los últimos cinco años; "La temporada de 2026 ha terminado; Teníamos ambos coches en la meta, lo cual fue muy bueno; También marca el final para mí con el equipo después de cinco años", dijo. "Tuve un año muy bueno con el equipo, con muchos buenos resultados, y también aprendí muchas lecciones duras; Solo quiero agradecer a todos por cinco años, por el apoyo y la energía que siempre tuvimos. " Krack también deseó suerte al equipo y a sus socios, y dijo que seguiría siguiendo el progreso del equipo, aunque ya no estuviera parte de su organización. "Deseo al equipo y a todos sus socios mucho éxito en los años que vienen; Cambiaré de equipo; Cambiaré a ser fanático también, y estaré el primero en aplaudir cuando el equipo verde tenga éxito", dijo.
 
 Por qué importa:
-Estas reseñas de Engadget ofrecen una visión general de varios productos que no han sido mencionados en otras fuentes. Es interesante ver cómo estos dispositivos pueden mejorar nuestra vida diaria, desde la tecnología de realidad aumentada hasta la automatización en la cocina.</summary>
-    <published>2026-12-05T12:30:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wired.com/story/best-portable-cd-player/</id>
-    <title>[Tecnología] Los mejores reproductores de CD portátiles de 2026</title>
-    <updated>2026-12-07T13:49:53.272901+00:00</updated>
-    <author>
-      <name>Gear Latest</name>
-    </author>
-    <link href="https://www.wired.com/story/best-portable-cd-player/"/>
-    <summary>El año 2026 ha visto el lanzamiento de varios reproductores de CD portátiles de alta calidad, como el Shanling, el FiiO DM15 R2R y el FiiO DM13. Estos dispositivos ofrecen una buena calidad de audio y una buena relación calidad-precio. El Shanling es considerado el más cercano a un "portátil" y tiene una buena calidad de audio. El FiiO DM15 R2R tiene un DAC R2R que le da un sonido más cálido y lleno, especialmente cuando se escucha con altavoces de buena calidad. El FiiO DM13 es una opción más asequible que el DM15 R2R, pero sigue siendo una buena opción para aquellos que buscan una buena calidad de audio. Los reproductores de CD también ofrecen una buena relación calidad-precio, como el Syitren R300, que tiene una buena calidad de audio y una buena relación calidad-precio. Por otro lado, el Oakcastle es una opción más asequible que el Shanling, pero tiene una menor calidad de audio y un diseño más básico. El reproductor de CD también viene con características como un cable de carga USB y un buffer de 40 segundos para saltar canciones. En general, estos reproductores de CD portátiles son adecuados para un uso casual y no crítico.
-
-Por qué importa:
-Estos reproductores de CD portátiles son importantes porque ofrecen una forma de disfrutar de la música en un formato físico, como los CD, en un dispositivo portátil y fácil de llevar.</summary>
-    <published>2026-12-07T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/</id>
-    <title>[Tecnología] 3 cool ways to customize your iPhone's lock screen in iOS 27</title>
-    <updated>2026-12-07T13:49:53.272866+00:00</updated>
-    <author>
-      <name>Engadget - Technology News &amp; Expert Reviews</name>
-    </author>
-    <link href="https://www.engadget.com/2335104/cool-ways-customize-iphone-lock-screen-ios-27/"/>
-    <summary>En iOS 27, se han introducido varias opciones para personalizar la pantalla de bloqueo del iPhone. Se pueden utilizar wallpapers rotatorios, una reestilización del reloj y mejores imágenes de fondo. Además, se puede utilizar la función de AI para crear versiones de imágenes personalizadas o extender imágenes para que se ajusten a la pantalla. Estas opciones permiten personalizar la pantalla de bloqueo del iPhone de manera más efectiva y atractiva. Se recomienda utilizar wallpapers personalizados o de alta calidad para obtener mejores resultados. La función de AI también puede ser útil para mejorar la calidad de las imágenes. Sin embargo, se debe tener en cuenta que la calidad de las imágenes puede variar dependiendo de la calidad de la imagen original. En general, las opciones de personalización de la pantalla de bloqueo del iPhone en iOS 27 son más amplias y variadas que nunca.
-
-Por qué importa:
-La pantalla de bloqueo del iPhone es una parte importante del dispositivo que puede ser personalizada de varias maneras; En iOS 27, se han introducido varias opciones para hacer que la pantalla de bloqueo sea más personalizable y atractiva. Estas opciones incluyen wallpapers rotatorios, una reestilización del reloj y mejores imágenes de fondo; La función de AI también puede ser útil para mejorar la calidad de las imágenes; Sin embargo, es importante tener en cuenta que la calidad de las imágenes puede variar dependiendo de la calidad de la imagen original.</summary>
-    <published>2026-12-07T13:15:00+00:00</published>
+Krack dejó su cargo como Jefe de la pista después de que Aston Martin no pudiera mantener su ritmo en las siguientes temporadas.</summary>
+    <published>2026-12-08T12:18:25+00:00</published>
   </entry>
   <entry>
     <id>https://gizmodo.com/talks-to-merge-spacex-and-tesla-into-one-big-elon-musk-led-company-break-down-over-a-key-issue-money-2000849632</id>
     <title>[Tecnología] Un plan de fusión entre SpaceX y Tesla se derrumbó</title>
-    <updated>2026-12-07T13:49:53.272829+00:00</updated>
+    <updated>2026-12-08T13:19:28.629016+00:00</updated>
     <author>
       <name>Gizmodo</name>
     </author>
@@ -347,79 +277,79 @@ La fusión entre SpaceX y Tesla habría sido un acuerdo histórico. La empresa d
     <published>2026-12-07T13:28:34+00:00</published>
   </entry>
   <entry>
-    <id>https://css-tricks.com/css-text-overflow-strings/</id>
-    <title>[Programación] Strings in text-overflow: A Win for Truncated Text!</title>
-    <updated>2026-12-07T13:49:53.272785+00:00</updated>
+    <id>https://www.wired.com/story/best-laptop-backpacks/</id>
+    <title>[Tecnología] Los mejores mochilas de trabajo, viaje y más (2026)</title>
+    <updated>2026-12-08T13:19:28.628980+00:00</updated>
     <author>
-      <name>CSS-Tricks</name>
+      <name>Gear Latest</name>
     </author>
-    <link href="https://css-tricks.com/css-text-overflow-strings/"/>
-    <summary>Chrome 157 implementó text-overflow: &lt;string&gt; siguiendo a Firefox 9, que se lanzó en 2011; Safari 27.3 Beta también lo ha implementado. El texto-overflow: &lt;string&gt; agrega un punto de suspensión ( … ) al final de la línea, reemplazando el número de caracteres que ocupa. El texto-overflow: clip (el valor por defecto) agrega nada; El texto debe sobresalir de un contenedor de bloque en su dirección inline. El white-space: nowrap previene el encaje del texto, causando sobresalimiento cuando no hay espacio para el texto en la dirección inline; El overflow debe estar en cualquier cosa menos visible. El texto-overflow: "—" agrega un punto de interrupción ( — ) al final de la línea mientras se truncan los caracteres según sea necesario; El string puede ser vacío (text-overflow: ""). Esto truncará cualquier caracter sobrante sin reemplazarlo, a diferencia del texto-overflow: clip, que puede dejar caracteres fraccionarios atrás. El key es hacer evidente que el texto está truncado; El texto-overflow: "… " es similar al texto-overflow: ellipsis; El texto-overflow: "… " se utiliza para truncar citas y señalar que es una omisión editorial o decisión de diseño, no el final del texto. El texto-overflow: &lt;string&gt; se puede utilizar en más casos que se pensaba; Los caracteres ( ▾ ) y los chevrons ( ⌄ ) sugieren expandibilidad, pero el string del texto-overflow no es clickable. El texto-overflow: &lt;string&gt; puede hacer que el elemento responda a :hover; El texto-overflow: fade() y text-overflow: fade() permiten hacer que el texto se desvanezca. El texto-overflow: fade() y text-overflow: fade() permiten hacer que el texto se desvanezca; El texto-overflow: fade() y text-overflow: fade() permiten hacer que el texto se desvanezca.
+    <link href="https://www.wired.com/story/best-laptop-backpacks/"/>
+    <summary>El artículo presenta una selección de las mejores mochilas para diferentes necesidades, como el trabajo, el viaje y el deporte. Las mochilas presentadas tienen características como un diseño minimalista, un peso ligero y un compartimento para un laptop. Algunas de las mochilas destacadas incluyen el Ultrahauler, el Synik 26, el Peak Design Everyday Backpack y el Ekster Grid Backpack Pro. Estas mochilas ofrecen una gran variedad de opciones para aquellos que buscan una mochila práctica y cómoda. El Ultrahauler es una opción ideal para el trabajo, mientras que el Synik 26 es una excelente elección para el deporte. Las mochilas también tienen características como un diseño estructurado, un compartimento para un laptop y un peso ligero. Algunas de las mochilas presentadas tienen un diseño minimalista y son adecuadas para el trabajo, mientras que otras tienen un diseño estructurado y son adecuadas para el deporte. En general, las mochilas presentadas en el artículo ofrecen una gran variedad de opciones para aquellos que buscan una mochila práctica y cómoda.
 
 Por qué importa:
-El texto-overflow: &lt;string&gt; es una nueva propiedad que permite a los desarrolladores indicar por qué el texto se truncó. Esta propiedad es útil para proporcionar más información al usuario sobre el contenido del texto.</summary>
-    <published>2026-12-04T14:58:11+00:00</published>
+El artículo es útil para aquellos que buscan una mochila práctica y cómoda para diferentes necesidades. Las mochilas presentadas en el artículo ofrecen una gran variedad de opciones para aquellos que buscan una mochila ligera y cómoda.</summary>
+    <published>2026-12-08T11:45:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/9romit/how-to-delete-a-discord-server-on-pc-and-mobile-g8c</id>
-    <title>[Programación] Cómo eliminar un servidor de Discord en PC y móvil</title>
-    <updated>2026-12-07T13:49:53.272746+00:00</updated>
+    <id>https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts</id>
+    <title>[Tecnología] Instagram alertará a los padres cuando los adolescentes interactúan con posibles estafadores de sextorcion</title>
+    <updated>2026-12-08T13:19:28.628943+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>The Verge</name>
     </author>
-    <link href="https://dev.to/9romit/how-to-delete-a-discord-server-on-pc-and-mobile-g8c"/>
-    <summary>El propietario de un servidor de Discord es el único que puede eliminarlo, y la acción es irreversible. Antes de eliminar un servidor, es importante verificar si hay chat logs o archivos importantes que se deben guardar. También es recomendable verificar si hay servicios pagados asociados con el servidor, como bot de subscritores o boosts. Además, es importante considerar la posibilidad de transferir la propiedad del servidor a otro miembro antes de eliminarlo. El proceso de eliminación es el mismo en PC y móvil, y requiere que se confirme la propiedad del servidor y se eliminen cualquier integración externa. Es importante tener en cuenta que la eliminación de un servidor no elimina los registros de chat y archivos, y que se recomienda utilizar herramientas de terceros para exportar estos datos. La eliminación de un servidor es un proceso que debe ser tomado con seriedad, y es importante seguir los pasos correctos para evitar problemas. La eliminación de un servidor también puede tener implicaciones en la propiedad y la gestión del servidor, por lo que es importante considerar las consecuencias antes de tomar la decisión.
+    <link href="https://www.theverge.com/tech/1051801/instagram-meta-sextortion-scam-accounts-teens-parent-alerts"/>
+    <summary>Instagram ya advierte a los usuarios adolescentes cuando interactúan con cuentas que podrían pertenecer a estafadores de sextorcion, y ahora lo hará con los padres también. Los alertas están diseñados para informar a los padres de lo que ha sucedido, proporcionar recursos de apoyo y ayudar a los adolescentes a reconocer los signos de posibles estafadores. Los alertas se enviarán a los padres cuando un usuario adolescente reciba una notificación de seguridad relacionada con la sextorcion. También se enviarán alertas cuando una cuenta que un adolescente ha interactuado recientemente haya sido eliminada por sextorcion. Los alertas están disponibles ahora en Estados Unidos, Reino Unido, Canadá y Australia para los padres con controles de parental activados en Instagram. Meta espera "desarrollarlos más ampliamente pronto". La empresa busca "hacerlo lo más difícil posible" para que los estafadores de sextorcion operen, trabajando constantemente para fortalecer la detección y ayudar a los adolescentes a reconocer y evitar estas estafas.
 
 Por qué importa:
-La eliminación de un servidor de Discord es una acción importante que debe ser tomada con seriedad; Es importante considerar las consecuencias de la eliminación de un servidor, ya que no se pueden recuperar los datos y registros eliminados. La eliminación de un servidor también puede afectar la propiedad y la gestión del servidor, por lo que es importante seguir los pasos correctos para evitar problemas.</summary>
-    <published>2026-12-05T12:50:13+00:00</published>
+Estas alertas son importantes porque permiten a los padres tomar medidas para proteger a sus hijos y apoyarlos en caso de que se conviertan en víctimas de estafas de sextorcion.</summary>
+    <published>2026-12-08T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/syed_anzar/the-mechanics-of-model-versioning-why-your-ai-app-breaks-when-the-provider-updates-the-model-1nim</id>
-    <title>[Programación] La actualización de modelos de inteligencia artificial puede causar problemas en aplicaciones que dependen de estos modelos.</title>
-    <updated>2026-12-07T13:49:53.272710+00:00</updated>
+    <id>https://www.engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/</id>
+    <title>[Tecnología] Meta alertará a los padres si sus adolescentes interactúan con una cuenta de Instagram vinculada a estafas de secuestro de imágenes íntimas</title>
+    <updated>2026-12-08T13:19:28.628906+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>Engadget - Technology News &amp; Expert Reviews</name>
     </author>
-    <link href="https://dev.to/syed_anzar/the-mechanics-of-model-versioning-why-your-ai-app-breaks-when-the-provider-updates-the-model-1nim"/>
-    <summary>La actualización de modelos de inteligencia artificial por parte de los proveedores puede causar problemas en aplicaciones que dependen de estos modelos. Google y Together AI utilizan un esquema de versionamiento, mientras que otros proveedores no lo hacen. La falta de un estándar universal de versionamiento puede llevar a problemas en las aplicaciones. Es importante verificar la fecha de retiro de los modelos y utilizar herramientas de seguimiento para estar al tanto de los cambios. La actualización de modelos puede causar problemas en la evaluación de la precisión de las aplicaciones. La falta de deprecation headers significa que no hay una señal de error clara. Es importante testear las aplicaciones antes de que se expire la notificación de actualización. La actualización de modelos puede causar problemas en la precisión de las aplicaciones.
+    <link href="https://www.engadget.com/2338848/meta-will-alert-parents-if-their-teens-interact-with-an-instagram-account-tied-to-sextortion-scams/"/>
+    <summary>Meta está agregando un nuevo alerta a Instagram que notificará a los padres si sus adolescentes han interactuado con una cuenta que podría estar vinculada a estafas de secuestro de imágenes íntimas. El sistema de alertas permitirá a los padres recibir información detallada si detecta que su hijo ha seguido o intercambiado mensajes con una cuenta conocida como víctima de estas estafas. El objetivo es alentar a los padres a "revisar" con sus hijos, según un mensaje de pantalla compartido por Meta. El sistema de alertas se implementa en respuesta a varias demandas legales contra Meta, incluyendo algunas presentadas por familias de adolescentes que se suicidaron después de interactuar con supuestos estafadores. El nuevo sistema de alertas es parte de un esfuerzo más amplio de Meta para abordar estas estafas, que han sido citadas en varias demandas legales contra la empresa. En los últimos tres meses, Meta ha eliminado más de 1,8 millones de cuentas sospechosas de estar involucradas en estas estafas. Estas estafas pueden ser devastadoras para las víctimas y han llevado a resultados trágicos. Meta ha anunciado que ha aumentado sus esfuerzos para abordar la fuente subyacente de estas estafas, que a menudo están impulsadas por grupos de estafadores en África Occidental que dirigen cuentas en miles de cuentas.
 
 Por qué importa:
-La actualización de modelos de inteligencia artificial es un tema importante para las aplicaciones que dependen de estos modelos; La falta de un estándar universal de versionamiento puede llevar a problemas en las aplicaciones. Es importante verificar la fecha de retiro de los modelos y utilizar herramientas de seguimiento para estar al tanto de los cambios; La actualización de modelos puede causar problemas en la evaluación de la precisión de las aplicaciones; La falta de deprecation headers significa que no hay una señal de error clara.</summary>
-    <published>2026-12-05T12:51:02+00:00</published>
+La implementación de este nuevo sistema de alertas es una medida importante para proteger a los adolescentes de estas estafas, que pueden tener consecuencias devastadoras.</summary>
+    <published>2026-12-08T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/vinh_nguyen_stewie/the-peninsula-pattern-functional-architecture-in-imperfect-systems-40d0</id>
-    <title>[Programación] La técnica de la península en la arquitectura funcional de sistemas imperfectos</title>
-    <updated>2026-12-07T13:49:53.272667+00:00</updated>
+    <id>https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia</id>
+    <title>[Tecnología] Laptops in 2026 son todo sobre los que tienen y los que no tienen</title>
+    <updated>2026-12-08T13:19:28.628869+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>The Verge</name>
     </author>
-    <link href="https://dev.to/vinh_nguyen_stewie/the-peninsula-pattern-functional-architecture-in-imperfect-systems-40d0"/>
-    <summary>La empresa de tecnología decide implementar un sistema de pago que respete la integridad de los datos y la seguridad de los clientes. La empresa utiliza la técnica de Kintsugi para abordar los problemas de rendimiento y seguridad en su sistema de pago. Decide aislarse en 5% de sus operaciones para garantizar la integridad de los datos y la seguridad de los clientes. Utiliza un enfoque de "impure/pure/impure" para abordar los problemas de rendimiento y seguridad en su sistema de pago. Decide utilizar un sistema de pago que respete la integridad de los datos y la seguridad de los clientes, y que sea eficiente y eficaz. Utiliza un enfoque de "península" para abordar los problemas de rendimiento y seguridad en su sistema de pago. Los ingenieros y PMs razonan sobre un flujo de trabajo pensando en espacio, como forks en una carretera o destinos en un mapa. Un equipo paga un "impuesto oculto" cuando un PM o un líder de soporte le pide a un ingeniero qué sucedería si el card se declina o si el cliente termina 3D-Secure después de un 15-minute stock hold. La práctica de la "compasión arquitectónica" implica recordar que el código legado existe porque mantuvo una realidad empresarial. La empresa de tecnología utiliza un sistema de pago que respete la integridad de los datos y la seguridad de los clientes, y que sea eficiente y eficaz.
+    <link href="https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia"/>
+    <summary>En 2026, las laptops están divididas entre aquellos que tienen opciones excelentes y aquellos que no pueden pagar por ellas. La competencia entre los fabricantes y los fabricantes de chips es intensa, pero el costo de la RAM ha aumentado significativamente, lo que hace que las personas paguen más por menos o se les pricea por las actualizaciones. Apple lanzó el MacBook Neo en marzo, que se convirtió en un desafío para los fabricantes de PCs, pero la crisis de la RAM sigue siendo un problema. En el mercado de alto rendimiento, las laptops están reservadas para los entusiastas de la inteligencia artificial que están dispuestos a pagar entre $2,600 y $7,000. En el mercado de precios medios, las opciones son limitadas y no hay innovación ni emocionante. Googlebooks es una alternativa a Windows, pero su precio es alto y no hay opciones asequibles. Microsoft ha mejorado la gestión de la RAM en Windows 11, pero el problema de la RAM sigue siendo un problema.
 
 Por qué importa:
-La empresa de tecnología se enfrenta a la tarea de implementar un sistema de pago seguro y eficiente en su plataforma de comercio electrónico. La empresa decide utilizar la técnica de Kintsugi para abordar los problemas de rendimiento y seguridad en su sistema de pago, lo que le permite abordar los problemas de manera efectiva y eficiente; La práctica de la "compasión arquitectónica" es fundamental para entender el código legado y su importancia en la realidad empresarial.</summary>
-    <published>2026-12-07T13:30:00+00:00</published>
+La crisis de la RAM es un problema que afecta a todos los niveles de la industria de las laptops; La competencia entre los fabricantes y los fabricantes de chips es intensa, pero el costo de la RAM ha aumentado significativamente, lo que hace que las personas paguen más por menos o se les pricea por las actualizaciones. La industria de las laptops está dividida entre aquellos que tienen opciones excelentes y aquellos que no pueden pagar por ellas.</summary>
+    <published>2026-12-08T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/yash_sonawane25/why-localhost-fails-between-docker-compose-containers-5gdl</id>
-    <title>[Programación] Por qué el localhost falla entre contenedores de Docker Compose</title>
-    <updated>2026-12-07T13:49:53.272614+00:00</updated>
+    <id>https://gizmodo.com/gifts-for-the-home-cook-whos-read-too-many-studies-2000840574</id>
+    <title>[Tecnología] Un guía de regalos para la cocina saludable</title>
+    <updated>2026-12-08T13:19:28.628833+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>Gizmodo</name>
     </author>
-    <link href="https://dev.to/yash_sonawane25/why-localhost-fails-between-docker-compose-containers-5gdl"/>
-    <summary>El problema se produce cuando una aplicación se ejecuta en Docker Compose, pero su conexión a la base de datos falla. El problema se debe a que el localhost dentro de un contenedor se refiere a la propia red de nombres de contenedor, mientras que la base de datos se encuentra en un contenedor diferente. Para solucionar este problema, se debe utilizar el nombre de servicio de Compose como el hostname en lugar de localhost. El comando docker-compose up -d permite crear un servicio que se ejecuta en segundo plano y permite a un cliente host utilizar localhost:5433. Es importante verificar que ambos servicios compartan la misma red y que el servidor de base de datos esté listo para recibir conexiones. También se recomienda agregar un check de salud y lógica de retry para manejar situaciones en las que el servidor de base de datos no esté listo.
+    <link href="https://gizmodo.com/gifts-for-the-home-cook-whos-read-too-many-studies-2000840574"/>
+    <summary>El temporada de regalos está cerca y es una buena oportunidad para mejorar la cocina de tus seres queridos. En este artículo, se presentan algunas opciones de regalos que pueden ayudar a mejorar la salud y la seguridad en la cocina. Se recomienda un monitoreo de calidad del aire, un estove de inducción, un recipiente de cocina sin PFAS, un detergente de platos sin químicos y un purificador de agua. Estas opciones pueden ayudar a reducir el riesgo de enfermedades relacionadas con la cocina y mejorar la calidad de vida de tus seres queridos. Es importante considerar la seguridad y la salud al elegir regalos para la cocina. Los regalos adecuados pueden hacer una gran diferencia en la cocina de tus seres queridos. Es una buena idea considerar las necesidades y preferencias de cada persona al elegir un regalo. Los regalos saludables pueden ser una excelente opción para mejorar la cocina de tus seres queridos. Es importante elegir regalos que sean seguros y saludables para la cocina. Los regalos saludables pueden ayudar a mejorar la calidad de vida de tus seres queridos.
 
 Por qué importa:
-Este artículo se centra en explicar el problema de conexión de localhost entre contenedores de Docker Compose y ofrece soluciones para solucionar este problema. La explicación se basa en el uso de servicios de Compose y redes de nombres de contenedor para establecer conexiones entre aplicaciones y bases de datos.</summary>
-    <published>2026-12-07T13:30:00+00:00</published>
+El artículo destaca la importancia de considerar la seguridad y la salud al elegir regalos para la cocina; Se presentan varias opciones de regalos que pueden ayudar a mejorar la salud y la seguridad en la cocina, como un monitoreo de calidad del aire, un estove de inducción, un recipiente de cocina sin PFAS, un detergente de platos sin químicos y un purificador de agua. Estas opciones pueden ayudar a reducir el riesgo de enfermedades relacionadas con la cocina y mejorar la calidad de vida de tus seres queridos.</summary>
+    <published>2026-12-08T12:30:45+00:00</published>
   </entry>
   <entry>
     <id>https://dev.to/suraj_nandan/settlement-101-the-unsexy-concept-everything-depends-on-5acj</id>
     <title>[Programación] El gap entre la promesa y el pago es invisible para el usuario, pero es el fundamento que sostiene todo el sistema financiero.</title>
-    <updated>2026-12-07T13:49:53.272521+00:00</updated>
+    <updated>2026-12-08T13:19:28.628794+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -429,5 +359,75 @@ Este artículo se centra en explicar el problema de conexión de localhost entre
 Por qué importa:
 El pago atómico es crucial para la estabilidad financiera global, ya que puede reducir la incertidumbre y mejorar la eficiencia en las transacciones financieras. La implementación de este sistema puede tener un impacto significativo en la economía, ya que puede reducir los costos y mejorar la liquidez en el mercado.</summary>
     <published>2026-12-07T13:30:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://css-tricks.com/random-css-shapes/</id>
+    <title>[Programación] Se ha creado un triángulo con la función random() y se ha demostrado cómo controlar la randomness para obtener un resultado más agradable.</title>
+    <updated>2026-12-08T13:19:28.628753+00:00</updated>
+    <author>
+      <name>CSS-Tricks</name>
+    </author>
+    <link href="https://css-tricks.com/random-css-shapes/"/>
+    <summary>En este ejercicio, se ha creado un triángulo con la función random() y se ha demostrado cómo controlar la randomness para obtener un resultado más agradable. El autor ha utilizado la función random() para crear un triángulo con una inclinación ligeramente pronunciada. Además, se ha demostrado cómo compartir la misma configuración de random() en dos puntos y cómo utilizar el argumento step para evitar que dos puntos tengan la misma coordenada. El autor también ha creado un rectángulo con una inclinación ligeramente pronunciada utilizando la función random() y el argumento step. Además, se ha demostrado cómo crear una línea ondulada utilizando la función random() y la función shape(), y se ha proporcionado un código para generar diferentes versiones de la línea ondulada. El autor ha utilizado la función random() para crear un dibujo de zig-zag y se ha proporcionado un código para generar diferentes versiones del dibujo. El autor ha mejorado desde la creación de triángulos desordenados hasta la creación de formas complejas como bolas y divisores ondulantes.
+
+Por qué importa:
+La función random() es una herramienta útil para crear formas complejas en CSS; Al controlar la randomness, el autor puede obtener resultados más agradables y estéticamente atractivos. La capacidad de compartir la misma configuración de random() en diferentes puntos es especialmente útil para crear patrones y diseños repetidos.</summary>
+    <published>2026-12-07T15:08:32+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/paulhartness/stripe-decline-codes-which-to-retry-which-to-stop-36mc</id>
+    <title>[Programación] Códigos de declinación de Stripe: ¿Cuáles reintentar, cuáles detener?</title>
+    <updated>2026-12-08T13:19:28.628715+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/paulhartness/stripe-decline-codes-which-to-retry-which-to-stop-36mc"/>
+    <summary>Stripe utiliza códigos de declinación para explicar por qué un pago fue rechazado. Estos códigos tienen un significado específico y pueden indicar que el cliente debe reintentar el pago, detener el proceso o contactar a su emisor de tarjeta. Algunos códigos, como insufficient_funds y expired_card, indican que el cliente debe utilizar un método de pago alternativo. Otros códigos, como stolen_card y fraudulent, no deben ser mencionados en un correo electrónico. El sistema de retry de Stripe permite al cliente intentar de nuevo el pago o actualizar su tarjeta si no desea esperar. Los códigos de declinación también pueden indicar que el pago fue rechazado debido a un error del cliente, como un número incorrecto de tarjeta o una dirección postal incorrecta.
+
+Por qué importa:
+Es importante entender los códigos de declinación de Stripe para proporcionar una experiencia de pago eficiente y segura para los clientes. Al analizar estos códigos, los emisores de tarjeta y los procesadores de pagos pueden tomar medidas para evitar futuros rechazos y mejorar la experiencia del cliente.</summary>
+    <published>2026-12-08T12:47:15+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/hochenri/how-i-built-a-zero-signup-adjustable-speed-international-radio-player-with-astro-and-svelte-4f1k</id>
+    <title>[Programación] Un jugador de radio internacional con velocidad ajustable sin registro</title>
+    <updated>2026-12-08T13:19:28.628674+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/hochenri/how-i-built-a-zero-signup-adjustable-speed-international-radio-player-with-astro-and-svelte-4f1k"/>
+    <summary>El autor creó un jugador de radio internacional con velocidad ajustable sin registro, utilizando Astro y Svelte. El proyecto, llamado RadioLang, permite a los usuarios escuchar estaciones de radio en vivo y ajustar la velocidad de reproducción sin necesidad de descargar podcasts, instalar aplicaciones o crear cuentas. El autor eligió utilizar una arquitectura estática para evitar la necesidad de una base de datos, autenticación y servidor. El proyecto utiliza Astro para las páginas estáticas, Svelte para el jugador de audio, Tailwind CSS y daisyUI para el diseño, y Cloudflare Workers para alojar el build estático en la red. El jugador de audio puede ajustar la velocidad de reproducción en tiempo real, y los usuarios pueden guardar sus preferencias en la memoria local. El proyecto es una herramienta útil para aquellos que quieren practicar un idioma escuchando a los hablantes nativos. El autor ofrece la oportunidad de probar el proyecto sin necesidad de crear una cuenta. El proyecto es una demostración de cómo se puede crear una aplicación útil sin necesidad de una base de datos y autenticación.
+
+Por qué importa:
+RadioLang es una herramienta útil para aquellos que quieren practicar un idioma escuchando a los hablantes nativos. El proyecto permite a los usuarios ajustar la velocidad de reproducción en tiempo real, lo que ayuda a evitar la distorsión de la voz cuando se reduce la velocidad.</summary>
+    <published>2026-12-08T12:47:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/sneha_kumari_48c04b8f3b03/practical-realities-of-building-a-software-career-and-tech-ecosystem-in-kerala-2dp</id>
+    <title>[Programación] Prácticas reales de construir una carrera en software y ecosistema de tecnología en Kerala</title>
+    <updated>2026-12-08T13:19:28.628617+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/sneha_kumari_48c04b8f3b03/practical-realities-of-building-a-software-career-and-tech-ecosystem-in-kerala-2dp"/>
+    <summary>En Kerala, los ingenieros de software deben considerar factores como la comodidad del idioma, la confiabilidad de la red y la confianza en las recomendaciones de la palabra al elegir entre ofertas de trabajo remota y híbrida. La experiencia diaria depende de factores como el ritmo diario, la energía personal, los gastos de vivienda y transporte, el entorno de aprendizaje y la proximidad del equipo. La comunidad de Kerala es fundamental para entender las decisiones diarias de los ingenieros y constructores. Los ingenieros no dependen de una sola fuente al evaluar ofertas de trabajo, elegir herramientas o explorar discusiones de negocios y startups en Kerala. Los portales oficiales y la documentación técnica son la mejor fuente para las reglas estatutarias, notificaciones formales, criterios de elegibilidad y especificaciones técnicas precisas. La comparación de prácticas diarias entre distritos ayuda a los profesionales a identificar desequilibrios ocultos y a anclar sus decisiones en términos de empleo verificados. La comunidad de NRI Malayali compara notas prácticas con pares que han completado un retorno o viven y trabajan en diferentes distritos de Kerala. Los ingenieros deben adaptar la ayuda recibida a su presupuesto y restricciones locales. La experiencia de Rahul depende de factores que van más allá de las habilidades de software, como la preparación para la reubicación y la reconexión con la red profesional local.
+
+Por qué importa:
+La experiencia de los ingenieros de software en Kerala depende de factores que van más allá de las habilidades técnicas, como la preparación para la reubicación y la reconexión con la red profesional local. La comunidad de Kerala es fundamental para entender las decisiones diarias de los ingenieros y constructores, y cómo la perspectiva compartida de la comunidad apoya la investigación cuidadosa; La comparación de prácticas diarias entre distritos ayuda a los profesionales a identificar desequilibrios ocultos y a anclar sus decisiones en términos de empleo verificados.</summary>
+    <published>2026-12-08T12:49:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/mcxen/scriptboard-a-menu-bar-dashboard-from-tiny-scripts-now-on-windows-and-android-2mdp</id>
+    <title>[Programación] ScriptBoard: un menú de barra de dashboard de scripts pequeños — ahora disponible en Windows y Android</title>
+    <updated>2026-12-08T13:19:28.628518+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/mcxen/scriptboard-a-menu-bar-dashboard-from-tiny-scripts-now-on-windows-and-android-2mdp"/>
+    <summary>ScriptBoard es un menú de barra de dashboard que se ejecuta desde scripts pequeños y ahora se ejecuta en Windows y Android. El autor lo creó porque siempre revisaba los mismos pocos números al día — salud de los servidores, cuota de API, unos pocos precios, el tiempo — y cada uno vivía en una pestaña o una aplicación separada. ScriptBoard los pone en un lugar que ya reviso: el menú de barra. Se puede escribir un pequeño widget .bar (un archivo XML declarativo o un módulo de JavaScript plano) y se renderiza en tres lugares al mismo tiempo: una barra flotante en la barra de tareas del escritorio, sin Electron. Es ligero y se inicia rápido, gracias a Go + MyGo + un runtime de JavaScript embutido; ScriptBoard era solo para macOS; Ahora ofrece ediciones nativas para: el mismo widget .bar funciona en todos ellos; Se escribe una vez, se ejecuta en todas partes. Se pueden mostrar datos y números, o gráficos: salud de los servidores, CPU y memoria, tiempo de inactividad, fecha de vencimiento de SSL, estrellas de GitHub, estado de CI, precios de criptomonedas y acciones, tiempo y AQI, uso de inteligencia artificial, estadísticas de YouTube y Twitch. Hay más de 18 componentes visuales construidos — gráficos de línea, área y candelabro, medidores, anillos de progreso, mapas de calor, tablas, contadores de tiempo, relojes del mundo. Hay un servidor MCP incorporado, por lo que Claude Code, Cursor o Codex pueden autor, probar y capturar widgets para ustedes, incluyendo una versión de previsualización de la barra ligera/dark. ScriptBoard está licenciado bajo la MIT; El mercado de la comunidad es una repostería de GitHub plano — no se requiere registro, ni peticiones de revisión, publicar directamente desde la aplicación. El repositorio: https://github.com/mcxen/ScriptBoard.
+
+Por qué importa:
+ScriptBoard es una herramienta útil para aquellos que buscan tener una visión general de sus métricas en un solo lugar, en lugar de tener que revisarlos en diferentes pestañas o aplicaciones. Su capacidad para mostrar datos y números, o gráficos, en un menú de barra de dashboard hace que sea una herramienta muy práctica para aquellos que buscan mejorar su productividad.</summary>
+    <published>2026-12-08T12:50:37+00:00</published>
   </entry>
 </feed>
