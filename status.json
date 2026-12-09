@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T13:18:05.637001+00:00",
+  "generated_at": "2026-12-09T13:18:09.546050+00:00",
   "site_url": "https://perfect-feed.kawashiro.dev",
   "run": {
     "id": 207,
     "started_at": "2026-12-09T13:00:03.907550+00:00",
-    "finished_at": null,
-    "status": "running",
-    "article_count": 0,
-    "detail": null
+    "finished_at": "2026-12-09T13:18:09.532729+00:00",
+    "status": "success",
+    "article_count": 20,
+    "detail": "Desplegado en 1085.6s"
   },
   "sources": [
     {
