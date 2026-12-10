@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <id>https://perfect-feed.kawashiro.dev</id>
   <title>Perfect Feed — Noticias en Español</title>
-  <updated>2026-12-09T13:18:04.577185+00:00</updated>
+  <updated>2026-12-10T13:20:59.154132+00:00</updated>
   <author>
     <name>Perfect Feed</name>
   </author>
@@ -11,79 +11,9 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Noticias de tecnología, F1, data science y economía traducidas al español, con tasas de cambio de República Dominicana.</subtitle>
   <entry>
-    <id>https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html</id>
-    <title>[Economía] Trump ayudó a reiniciar a Jensen Huang en Nvidia</title>
-    <updated>2026-12-09T13:18:04.579386+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"/>
-    <summary>Presidente Donald Trump llamó a CNBC el 23 de noviembre para celebrar el regreso de Jensen Huang, CEO de Nvidia, y su "extraordinario regreso corporativo". Las acciones de Nvidia subieron más del 30% el 23 de noviembre, y el valor de las inversiones de Trump en Nvidia y 24 empresas relacionadas con la empresa podría haber aumentado hasta $38.5 millones. Trump había perdido hasta $104 millones en sus inversiones en Nvidia antes del regreso de Huang, pero el regreso de Huang ayudó a recuperar parte de esa pérdida. La intervención de Trump en Nvidia no fue motivada por intereses personales, según CNBC, pero los expertos en ética cuestionaron si la independencia de la gestión eliminaba el potencial de conflictos de intereses. Trump tiene una gran cantidad de dinero invertido en la industria de la inteligencia artificial, incluyendo Nvidia, y su administración ha estado apoyando la industria con políticas y inversiones. La salida de Huang de Nvidia pareció actuar como un acelerante para una mayor venta de acciones en la industria de la inteligencia artificial. La intervención de Trump en Nvidia fue vista como un intento de proteger la industria de la inteligencia artificial, pero algunos críticos cuestionaron si la acción fue motivada por intereses personales. La Justicia examina el acuerdo de Groq por preocupaciones de monopolio, según informó The New York Times en septiembre.
-
-Por qué importa:
-La intervención de Trump en Nvidia es relevante porque la industria de la inteligencia artificial es crucial para el desarrollo de tecnologías avanzadas, y la acción de Trump puede tener un impacto significativo en la regulación de la industria.</summary>
-    <published>2026-12-08T11:53:36+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html</id>
-    <title>[Economía] El presidente de Microsoft llama a la regulación de seguridad de la inteligencia artificial</title>
-    <updated>2026-12-09T13:18:04.579345+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"/>
-    <summary>El presidente de Microsoft, Brad Smith, ha llamado a la regulación de seguridad de la inteligencia artificial, citando el aumento de ataques cibernéticos y la pérdida de control sobre la tecnología. Smith ha propuesto cinco pasos para la industria, incluyendo la creación de límites legales para el desarrollo y uso de inteligencia artificial peligrosa. También ha recomendado que el gobierno tenga la autoridad para bloquear la liberación de modelos de inteligencia artificial considerados peligrosos. La propuesta de Smith ha sido recibida con interés en el Congreso, donde se espera que se debata la regulación de seguridad de la inteligencia artificial en el primer semestre de 2027. El aumento de ataques cibernéticos y la pérdida de control sobre la inteligencia artificial han sido mencionados como motivos para la regulación. La industria de la inteligencia artificial ha estado debatiendo la regulación desde septiembre, cuando el CEO de Anthropic, Dario Amodei, llamó a un ritmo más lento en el desarrollo de modelos avanzados. El presidente de Microsoft ha propuesto que el gobierno y la industria trabajen juntos para crear un marco de seguridad para la inteligencia artificial.
-
-Por qué importa:
-La regulación de seguridad de la inteligencia artificial es importante porque la tecnología está volviendo a ser un tema de preocupación para el público en general. Los ataques cibernéticos han aumentado en intensidad y volumen, lo que ha llevado a una mayor preocupación sobre la seguridad de la inteligencia artificial; La regulación puede ayudar a proteger a los ciudadanos de peligrosas aplicaciones de inteligencia artificial.</summary>
-    <published>2026-12-08T12:00:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html</id>
-    <title>[Economía] La era de "autoregulación" de la industria del AI ha terminado</title>
-    <updated>2026-12-09T13:18:04.579301+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"/>
-    <summary>En las últimas semanas, la industria del AI ha experimentado un cambio significativo en su regulación. En septiembre, el presidente Donald Trump anunció una "acordada moral" sobre la seguridad del AI, lo que llevó a una "tremendosa autoregulación" de las empresas. Sin embargo, desde entonces, la industria ha enfrentado una serie de crisis, incluyendo una reprimenda en las elecciones medianas, preocupaciones sobre la seguridad de la ciberseguridad y una serie de fallos de seguridad costosos y altos. Los líderes de la industria, como Brad Smith de Microsoft y Jensen Huang de Nvidia, han llamado a la intervención gubernamental para abordar estas preocupaciones. Los legisladores de ambos partidos están trabajando en varias propuestas de ley para regular la industria del AI, incluyendo la SAFE AI Act y el RSI Safety Act. Estas propuestas buscan establecer estándares de seguridad para los modelos de AI y proteger a los ciudadanos de los riesgos asociados con esta tecnología.
-
-Por qué importa:
-La industria del AI ha experimentado un cambio significativo en su regulación en las últimas semanas; La reprimenda en las elecciones medianas y las preocupaciones sobre la seguridad de la ciberseguridad han llevado a una mayor conciencia sobre los riesgos asociados con esta tecnología. Los líderes de la industria, como Brad Smith de Microsoft y Jensen Huang de Nvidia, han llamado a la intervención gubernamental para abordar estas preocupaciones; La situación ha ganado urgencia, ya que la National Security Agency ha dirigido a los proveedores de servicios a actualizar sus algoritmos de cifrado para proteger contra los riesgos de seguridad asociados con la AI.</summary>
-    <published>2026-12-09T12:00:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html</id>
-    <title>[Economía] Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback</title>
-    <updated>2026-12-09T13:18:04.579219+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html"/>
-    <summary>Las acciones de la gigante automotriz Stellantis han caído a su nivel más bajo desde la formación del grupo en enero de 2021, lo que ha generado dudas serias entre los inversores sobre su plan de recuperación de 60 mil millones de euros. Las acciones de la empresa milanista cayeron 1% el miércoles por la mañana, lo que revirtió las ganancias anteriores y marcó nuevos récords de baja; La empresa, que posee marcas como Jeep, Dodge, Fiat, Chrysler y Peugeot, ha estado bajo presión en las últimas semanas, tras una serie de rebajos de las calificaciones de los bancos y las agencias de calificación. Moody's Ratings redujo la perspectiva de las calificaciones de las deuda de Stellantis a negativa, citando riesgos que la empresa no podría contener su quema de efectivo en el próximo año, lo que afectaría su balance y posiblemente retrasaría su regreso. Las calificaciones de las acciones de la empresa fueron rebajadas por UBS y Oddo, según informes de varios medios; El plan de recuperación de Stellantis, anunciado en mayo, incluye una inversión de 36 mil millones de euros en su portfolio de marcas automotrices, con 60% del dinero destinado a su unidad en América del Norte. La empresa también planea introducir nuevos vehículos, refrescar modelos y incorporar nuevas tecnologías en sus productos; El CEO de Stellantis, Antonio Filosa, dijo que el plan de recuperación estaba por delante de lo previsto y que espera que el grupo superara su objetivo de reducir costos en 6 mil millones de euros en 2028. La empresa también reafirmó su guía para 2026 y su objetivo de alcanzar una flujo de efectivo positivo en el próximo año, un objetivo clave para los inversores; El CEO Filosa también llamó a la Comisión Europea para ayudar a establecer un "nivel de juego real" para los fabricantes automotrices, como las marcas chinas que están atraendo una gran parte del mercado. Filosa dijo que esto significa trabajar en la regulación real, priorizando la emisión de CO2 y los productos "hechos en Europa"; La propuesta de ley "hecho en Europa" es parte del Actuador Industrial de la UE, diseñada para proteger las industrias de la UE de la competencia internacional injusta. Filosa dijo que la ley debería ser diseñada para incentivar, recompensar y proteger las empresas que diseñan, ingenieran y producen vehículos en Europa. Las grandes empresas de automóviles occidentales están luchando con crisis en múltiples frentes, con costos de producción que están subiendo, una competencia intensa de China y una transición a vehículos eléctricos complicada. El personal de la marca de lujo Mercedes-Benz Group acordó trabajar 2,5 horas adicionales por semana sin pago como parte de un acuerdo laboral para evitar la cierre de sus fábricas en Alemania; El acuerdo sigue sujeto a la aprobación de las autoridades relevantes.
-
-Por qué importa:
-La crisis de Stellantis es un reflejo de las dificultades que enfrentan las grandes empresas de automóviles occidentales en un entorno de competencia intensa y cambios tecnológicos rápidos; La empresa, que posee marcas como Jeep, Dodge, Fiat, Chrysler y Peugeot, ha estado bajo presión en las últimas semanas, tras una serie de rebajos de las calificaciones de los bancos y las agencias de calificación. La propuesta de ley "hecho en Europa" es un intento de proteger las industrias de la UE de la competencia internacional injusta y establecer un "nivel de juego real" para los fabricantes automotrices.</summary>
-    <published>2026-12-09T12:52:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html</id>
-    <title>[Economía] CNBC lanza nuevas suscripciones digitales y herramientas de inversión AI</title>
-    <updated>2026-12-09T13:18:04.579170+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html"/>
-    <summary>CNBC anuncia el lanzamiento de dos nuevas suscripciones digitales el 11 de enero, con el objetivo de diversificar su negocio y convertirse en el "puerto de entrada" para los inversores de retail. Las suscripciones digitalas incluirán noticias originales, análisis de mercado y herramientas de inversión personalizadas con inteligencia artificial. El costo de la suscripción estándar es de $14.99 al mes o $149.99 al año, mientras que la suscripción CNBC Alpha cuesta $34.99 al mes o $299.99 al año. Los usuarios tendrán acceso a CNBC's global livestream, artículos, newsletters y Q&amp;As en vivo con reporteros de CNBC. La empresa busca capturar a los "inversores informados" y "activos" con sus nuevas suscripciones. El lanzamiento sigue el ejemplo de otros medios de comunicación que ofrecen paquetes directos a los consumidores.
-
-Por qué importa:
-CNBC busca diversificar su negocio y convertirse en el "puerto de entrada" para los inversores de retail con su nuevo lanzamiento de suscripciones digitales. La empresa busca ofrecer una experiencia de inversión personalizada y accesible para los usuarios, combinando noticias originales y análisis de mercado con herramientas de inversión inteligencia artificial.</summary>
-    <published>2026-12-09T13:00:01+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html</id>
     <title>[Economía] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts</title>
-    <updated>2026-12-09T13:18:04.579086+00:00</updated>
+    <updated>2026-12-10T13:20:59.155344+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -95,65 +25,79 @@ El correo electrónico de Harp es una noticia interesante porque muestra cómo T
     <published>2026-12-09T13:00:55+00:00</published>
   </entry>
   <entry>
-    <id>https://towardsdatascience.com/federated-learning-for-generative-ai-explained/</id>
-    <title>[Data Science] Aprendizaje Federado para Inteligencia Artificial Generativa</title>
-    <updated>2026-12-09T13:18:04.579015+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html</id>
+    <title>[Economía] Información sobre la proyección de la inflación</title>
+    <updated>2026-12-10T13:20:59.155310+00:00</updated>
     <author>
-      <name>Towards Data Science</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://towardsdatascience.com/federated-learning-for-generative-ai-explained/"/>
-    <summary>La industria de la inteligencia artificial generativa se está expandiendo, con aplicaciones en la medicina, la industria y la tecnología. La regulación, la competencia y la confianza son los principales obstáculos para el uso de modelos de aprendizaje automático generativos en entornos federados. La federación de aprendizaje (FL) permite que los modelos se entrenen en datos locales sin compartirlos con un servidor central. La FL se está utilizando en diversas industrias, incluyendo la salud, la industria y la tecnología. La investigación sobre la federación de aprendizaje (FL) está avanzando, con nuevas técnicas y aplicaciones. La federación de aprendizaje (FL) puede ser utilizada para mejorar la privacidad y la seguridad de los datos. La gente que proporciona los datos no está informada y no está de acuerdo en todos los casos. La organización de salud es responsable cuando algo sale mal; La organización de salud tiene un modelo de fundación con adaptadores LoRA. La federación de aprendizaje (FL) se está convirtiendo en un default común a corto plazo; Más proyectos piloto alcanzan la producción; Agentic FL recibe atención seria a corto plazo. Federated multi-agent systems se están desarrollando a largo plazo; Se están utilizando más industrias que antes eran inaccesibles para el AI a largo plazo.
+    <link href="https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"/>
+    <summary>El informe de inflación del mes de noviembre es esperado para mostrar una caída en el índice de precios al consumidor (CPI) de 0.1%, gracias a la disminución en los precios de la energía, aunque los precios de otros bienes siguen subiendo. Esto sería el primer descenso negativo en el CPI desde junio, cuando el índice cayó 0.6% debido a una caída en los precios de la gasolina y productos relacionados. Sin embargo, el componente de CPI sin factores volátiles, como la comida y la energía, se espera que aumente un 0.3%. Esto se traduciría en un aumento anual del CPI de 3.7% y un aumento anual del componente de CPI de 2.9%. Aunque el informe mostrará un resultado mixto, los expertos estarán atentos a los componentes del CPI, ya que una caída en los precios de la energía podría ayudar a controlar los precios de los bienes relacionados. El informe sigue la decisión del comité de la Reserva Federal de aumentar la tasa de interés el miércoles, y el presidente de la Reserva Federal, Kevin Warsh, indicó que cree que el banco central ha contado con el problema de la inflación. Los expertos esperan que el informe mostrará si el banco central necesita hacer más esfuerzos para controlar la inflación. El informe se espera que sea publicado el jueves a las 8:30 a.m. y mostrará si el banco central ha logrado controlar la inflación.
 
 Por qué importa:
-La federación de aprendizaje (FL) es una técnica que permite a los modelos de aprendizaje automático entrenarse en datos locales sin compartirlos con un servidor central; Esto es especialmente importante en entornos donde la privacidad y la seguridad de los datos son fundamentales. La FL se está utilizando en diversas industrias, incluyendo la salud, la industria y la tecnología, para mejorar la precisión y la eficiencia de los modelos de aprendizaje automático.</summary>
-    <published>2026-12-08T14:00:00+00:00</published>
+El informe de inflación del mes de noviembre es importante porque puede dar una idea de si el banco central ha logrado controlar la inflación. El informe mostrará si el banco central ha logrado reducir la inflación a un nivel aceptable, lo cual es crucial para la economía.</summary>
+    <published>2026-12-09T21:38:45+00:00</published>
   </entry>
   <entry>
-    <id>https://www.oreilly.com/radar/theorems-proofs-and-primes/</id>
-    <title>[Data Science] Teoremas, pruebas y números primos</title>
-    <updated>2026-12-09T13:18:04.578934+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html</id>
+    <title>[Economía] La Resolución del Fondo Monetario de EE. UU. aumenta las tasas de interés en un cuarto porcentaje punto</title>
+    <updated>2026-12-10T13:20:59.155275+00:00</updated>
     <author>
-      <name>Radar</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.oreilly.com/radar/theorems-proofs-and-primes/"/>
-    <summary>Claude ha probado la hipótesis de Riemann utilizando 17 millones de líneas de código en Lean 4. La hipótesis de Riemann es una de las problemas más antiguos y desafiantes de la matemática. La prueba de Claude es de 76.000 líneas de código y se encuentra disponible en GitHub. La NSA ha emitido un aviso a los propietarios de sistemas de seguridad nacional para que actualicen a PQC lo antes posible. La prueba de Claude ha descubierto una debilidad teórica en un algoritmo utilizado en la criptografía post-quantum. La debilidad teórica no es lo suficientemente fuerte como para hacer que la criptografía post-quantum sea vulnerable. La prueba de P=NP no ha proporcionado una solución práctica para el problema. La investigación en matemáticas y criptografía puede llevar a nuevos descubrimientos y avances. Claude y el autor habían estado trabajando en el problema durante un período de tiempo, pero Claude se adelantó al autor cerca del final de la línea. La solución al problema de Navier-Stokes había sido probada desde julio de 2026, y se podía imaginar soluciones a otros problemas milleniales antes de finales de 2026.
+    <link href="https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"/>
+    <summary>El Fondo Monetario de EE. UU. aumentó las tasas de interés en un cuarto porcentaje punto, como se esperaba. Sin embargo, el presidente Donald Trump había solicitado una reducción de las tasas, lo que generó un conflicto con el presidente del Fondo, Kevin Warsh. Warsh reafirmó que la presión presidencial no afecta la decisión del Fondo, y que la inflación sigue siendo un problema importante. La decisión también vio una nodalidad en la política de comunicación del Fondo, ya que Warsh expresó su deseo de cambiar la forma en que se comunica con el público. Además, Warsh mencionó que la economía está expandiéndose "a un ritmo fuerte", pero que la incertidumbre geopolítica está aumentando. La inflación sigue siendo un objetivo prioritario del Fondo, y Warsh reafirmó que se trabajarán para reducirla. El Fondo también reafirmó que no se compromete a regular noticias en 2027. El mercado de valores puede declinar debido a las tasas más altas, pero Warsh considera que esto no significa que el Fondo haya cometido un error.
 
 Por qué importa:
-La hipótesis de Riemann es un problema fundamental en la matemática que ha sido objeto de estudio durante siglos. La prueba de Claude es un avance significativo en la resolución de este problema, y su disponibilidad en GitHub permite a otros investigadores seguir su trabajo y contribuir al campo.</summary>
-    <published>2026-12-08T16:54:39+00:00</published>
+La decisión del Fondo Monetario de EE; UU; de aumentar las tasas de interés tiene implicaciones importantes para la economía y la política; La decisión refleja la preocupación del Fondo por la inflación, que sigue siendo un problema importante. La comunicación del Fondo también es un tema importante, ya que Warsh ha expresado su deseo de cambiar la forma en que se comunica con el público; La decisión del Fondo puede tener un impacto en el mercado de valores, pero Warsh considera que esto no significa que el Fondo haya cometido un error.</summary>
+    <published>2026-12-09T22:10:57+00:00</published>
   </entry>
   <entry>
-    <id>https://machinelearningmastery.com/disaggregated-prefill-and-decode/</id>
-    <title>[Data Science] Disaggregated Prefill and Decode</title>
-    <updated>2026-12-09T13:18:04.578840+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html</id>
+    <title>[Economía] Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network</title>
+    <updated>2026-12-10T13:20:59.155237+00:00</updated>
     <author>
-      <name>MachineLearningMastery.com</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://machinelearningmastery.com/disaggregated-prefill-and-decode/"/>
-    <summary>La tecnología disaggregada de prefill y decode permite separar estas dos fases en diferentes worker pools, lo que puede mejorar la latencia y la escalabilidad. Sin embargo, esto también introduce nuevos costos y riesgos, como la transferencia de estado de KV y la interrupción de la secuencia. La tecnología disaggregada se utiliza en aplicaciones que requieren alta velocidad y latencia, como las redes de inteligencia artificial. La simulación y el análisis de la tecnología disaggregada son esenciales para comprender sus beneficios y limitaciones. La tecnología disaggregada es experimental y requiere una configuración y un entorno específicos. La comparación con la tecnología colocada es esencial para evaluar sus beneficios y limitaciones. La tecnología disaggregada puede mejorar la latencia y la escalabilidad, pero también introduce nuevos costos y riesgos.
+    <link href="https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"/>
+    <summary>El Consejo de la Ciudad de Nueva York votará la próxima semana sobre una ley de gran impacto que busca detener a Amazon desde que outsourcia sus entregas a una gran cantidad de empresas subcontractadas. La ley, conocida como la Ley de Protección de Entrega, busca regular las empresas subcontractadas que manejan el último tramo de envíos, o la entrega de paquetes desde una bodega hasta la puerta del cliente. La ley, que fue introducida en febrero, ha sido objeto de una fuerte oposición de Amazon y otras empresas de entrega. El alcalde de la ciudad, Zohran Mamdani, que respalda la ley, ha dicho que la ciudad está "terminando una práctica que no es justa" y que la ley "protegerá a los trabajadores y mantendrá la entrega asequible y confiable". La ley elimina una disposición que requería que las empresas subcontractadas asumieran la responsabilidad financiera de sus vehículos y mantuvieran la responsabilidad civil por accidentes. La ley busca darle a Amazon flexibilidad para seguir entregando en la ciudad, mientras que también le impone responsabilidad y control sobre las empresas subcontractadas. La ley ha sido objeto de negociaciones extensas y ha sido modificada para darle más flexibilidad a Amazon. La votación de la ley es importante porque podría establecer un precedente para otras ciudades que desean desafiar el programa de entrega de Amazon.
 
 Por qué importa:
-La tecnología disaggregada de prefill y decode se utiliza en aplicaciones que requieren alta velocidad y latencia, como las redes de inteligencia artificial. La simulación y el análisis de la tecnología disaggregada son esenciales para comprender sus beneficios y limitaciones; La tecnología disaggregada es experimental y requiere una configuración y un entorno específicos.</summary>
-    <published>2026-12-08T17:07:00+00:00</published>
+La ley de protección de entrega es importante porque busca regular las empresas subcontractadas que manejan el último tramo de envíos, lo que podría mejorar la seguridad y las condiciones laborales de los trabajadores. La ley también busca darle a Amazon responsabilidad y control sobre las empresas subcontractadas, lo que podría reducir la cantidad de accidentes y mejoras la eficiencia de la entrega.</summary>
+    <published>2026-12-10T05:47:09+00:00</published>
   </entry>
   <entry>
-    <id>https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/</id>
-    <title>[Data Science] 5 errores de fine-tuning que desperdician el presupuesto de GPU</title>
-    <updated>2026-12-09T13:18:04.578706+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html</id>
+    <title>[Economía] Perdidas de empleos de nivel de entrada debido a la inteligencia artificial podrían costar a la economía estadounidense $11 mil millones por año, según un informe</title>
+    <updated>2026-12-10T13:20:59.155200+00:00</updated>
     <author>
-      <name>MachineLearningMastery.com</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://machinelearningmastery.com/5-fine-tuning-mistakes-that-waste-your-gpu-budget/"/>
-    <summary>Fine-tuning de modelos abiertos para necesidades específicas de dominio es más fácil que nunca gracias a bibliotecas como PEFT y TRL. Sin embargo, errores comunes durante el proceso pueden dejar horas de tiempo de GPU gastadas en una cadena de procesamiento rota; Este artículo lista cinco errores comunes de fine-tuning y explica cómo detectar y solucionarlos a través de ejemplos de código. Si su modelo sigue hablando de hechos recientes o nuevos después de fine-tuning, puede tener que reentrenarlo cada vez que se actualiza su datos (documentos). Esto se puede evitar utilizando RAG (Generación-Augmentada de Retención); Fine-tuning es recomendable cuando se quiere mejorar o actualizar el estilo, tono o formato de las respuestas. El bottom line es que es mejor construir y benchmarkear una pipeline de búsqueda simple antes de gastar tiempo de GPU en fine-tuning; Los errores comunes con una causa raíz común son los formatos de los datos de entrenamiento diferentes a lo que espera el modelo en tiempo de inferencia. Los síntomas incluyen un modelo que ignora los tokens de parada, devuelve basura en tiempo de inferencia o habla de ambos lados de una conversación. La solución común es utilizar plantillas de mensaje estructuradas sobre las cadenas de mano-craft, serializando cada muestra con la propia plantilla de chat del modelo. LoRA (Adaptación de baja dimensionalidad) es una aproximación popular y eficiente de fine-tuning, pero requiere conocimiento de dominio y cuidado para usarla correctamente. Cuando el rango (la variable de parámetro de LoRA que determina el tamaño de las matrices de adaptación de baja dimensionalidad) es demasiado alto, las posibilidades de errores de memoria aumentan sin ningún beneficio en la calidad. Por otro lado, si se utiliza un rango muy pequeño, el modelo fine-tunado puede fallar a capturar patrones complejos en los ejemplos de entrenamiento; La clave es comenzar con una configuración moderada como r=16, lora_alpha=32 y enfocarse en todas las capas lineales antes de escalar la entrenamiento.
+    <link href="https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"/>
+    <summary>Una nueva investigación de la empresa Implan sugiere que la adopción de la inteligencia artificial podría estar reduciendo la cantidad de empleos de nivel de entrada disponibles para los graduados universitarios, lo que podría tener un impacto significativo en la economía estadounidense. Según el informe, la pérdida de empleos podría ser de $11 mil millones por año. Esto se debe a que los empleadores en industrias expuestas a la inteligencia artificial han contratado 159,000 menos trabajadores entre los 22 y 24 años desde que se lanzó ChatGPT en 2022. Además, se estima que alrededor de 79,500 puestos de trabajo adicionales se han perdido debido a la disminución de la actividad económica y el consumo. El informe también sugiere que la pérdida de empleos podría tener un impacto en la economía en general, ya que el gobierno podría perder alrededor de $2.5 mil millones en impuestos por año. La tasa de desempleo para los graduados universitarios de 22 a 27 años se ha elevado a un 5.2% en septiembre, según el Banco de la Reserva Federal de Nueva York, y el desempleo subyacente ha aumentado a 42.5% en el mismo período. Esto podría tener un impacto significativo en la economía, ya que los jóvenes adultos que no pueden encontrar empleos pueden tener dificultades para ahorrar y invertir en el futuro.
 
 Por qué importa:
-Fine-tuning de modelos abiertos es una técnica cada vez más popular para adaptar modelos pre-entrenados a necesidades específicas de dominio. Sin embargo, es importante ser consciente de los errores comunes que pueden ocurrir durante este proceso para evitar desperdiciar tiempo y recursos.</summary>
-    <published>2026-12-09T11:00:28+00:00</published>
+La pérdida de empleos de nivel de entrada debido a la inteligencia artificial podría tener un impacto significativo en la economía estadounidense, ya que los jóvenes adultos que no pueden encontrar empleos pueden tener dificultades para ahorrar y invertir en el futuro. Esto podría llevar a una disminución en la cantidad de personas que pueden comprar bienes y servicios, lo que podría tener un impacto en la economía en general.</summary>
+    <published>2026-12-10T12:00:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html</id>
+    <title>[Economía] Retail sales growth hits 18-month low</title>
+    <updated>2026-12-10T13:20:59.155162+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html"/>
+    <summary>En noviembre, las ventas de retail en Estados Unidos subieron un 0.2% en un ajuste por temporada, lo que marca el crecimiento más débil en 12 meses desde junio de 2025. A pesar de esto, los consumidores se mostraron dispuestos a gastar durante la temporada de compras de fin de año, con un aumento del 4.6% en las ventas relacionadas con la temporada. Las categorías de electrónica y electrodomésticos lideraron el aumento, con un 7.6% y un 6.4% de crecimiento, respectivamente. El número de consumidores que compraron durante el período de Black Friday y Cyber Monday alcanzó un récord de 220 millones, con un gasto promedio de $346.73. Aunque el crecimiento de las ventas no siempre significa que los consumidores estén comprando más, la inflación ha aumentado los precios de muchos productos, incluyendo en algunas categorías de la temporada de compras. Los consumidores están aprovechando las promociones de los vendedores para estirar sus presupuestos. El monitor de retail CNBC/NRF muestra que las ventas aumentaron en casi todos los categorías, con la excepción de alimentos y bebidas en casa y en negocios, que vieron un declive moderado. Las ventas de muebles y decoración de la casa disminuyeron un 3% en comparación con el mismo mes del año anterior, debido a la caída del mercado inmobiliario.
+
+Por qué importa:
+La temporada de compras de fin de año es crucial para las tiendas de retail, y aunque las ventas crecieron en noviembre, el crecimiento más débil en 18 meses sugiere que la economía puede estar entrando en una recesión.</summary>
+    <published>2026-12-10T12:52:50+00:00</published>
   </entry>
   <entry>
     <id>https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/</id>
     <title>[Data Science] ¿Qué los médicos pueden enseñar a los ingenieros sobre el envío de un producto sin conocer perfectamente su comportamiento?</title>
-    <updated>2026-12-09T13:18:04.578627+00:00</updated>
+    <updated>2026-12-10T13:20:59.155124+00:00</updated>
     <author>
       <name>Radar</name>
     </author>
@@ -167,7 +111,7 @@ La industria de la salud puede ofrecer algunas respuestas útiles sobre cómo es
   <entry>
     <id>https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/</id>
     <title>[Data Science] Análisis del texto del Hansard muestra cómo cambió la "representación" entre 1830 y 1928</title>
-    <updated>2026-12-09T13:18:04.578582+00:00</updated>
+    <updated>2026-12-10T13:20:59.155088+00:00</updated>
     <author>
       <name>Towards Data Science</name>
     </author>
@@ -179,65 +123,65 @@ s, como "boroughs and seats" y "property and qualification language"; La frecuen
     <published>2026-12-09T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.f1technical.net/news/29657</id>
-    <title>[Fórmula 1] Max Verstappen gana emocionante final de temporada en Abu Dhabi</title>
-    <updated>2026-12-09T13:18:04.578511+00:00</updated>
+    <id>https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/</id>
+    <title>[Data Science] Cómo desplegar una aplicación de ciencia de datos con Docker en AWS Fargate</title>
+    <updated>2026-12-10T13:20:59.155055+00:00</updated>
     <author>
-      <name>F1Technical.net . Motorsport news</name>
+      <name>Towards Data Science</name>
     </author>
-    <link href="https://www.f1technical.net/news/29657"/>
-    <summary>Max Verstappen ganó el Gran Premio de Abu Dhabi, poniendo fin a su colaboración con su ingeniero de carreras Giampiero Lambiase. Verstappen aprovechó todas las oportunidades que se le presentaron y superó a Piastri en el penúltimo lap. Kimi Antonelli terminó tercero. El alemán se llevó la victoria después de una batalla intensa con Norris y Russell. Verstappen se convirtió en el nuevo campeón mundial. La victoria fue un gran final para la pareja Verstappen-Lambiase. La carrera fue emocionante y llena de giros inesperados.
+    <link href="https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/"/>
+    <summary>El artículo discute cómo desplegar una aplicación de ciencia de datos con Docker en AWS Fargate. La aplicación es un tool de optimización que minimiza los costos de material. El autor utiliza Docker para crear una imagen del aplicativo y Amazon Web Services (AWS) para alojarla en la nube. El autor configura la aplicación para que se ejecute en AWS Fargate y se haga accesible a través de un balancer de carga de aplicaciones. El proceso implica crear una imagen del aplicativo en Amazon Elastic Container Registry (ECR), configurar la aplicación para que se ejecute en AWS Fargate y configurar un balancer de carga de aplicaciones para hacer la aplicación accesible a través de Internet. El autor también menciona que hay costos asociados con el uso de estos servicios.
 
 Por qué importa:
-La victoria de Verstappen es importante porque marca el final de su colaboración con Lambiase. La carrera fue emocionante y llena de giros inesperados; La victoria de Verstappen es un gran final para la temporada.</summary>
-    <published>2026-12-06T14:42:58+00:00</published>
+La aplicación de ciencia de datos con Docker en AWS Fargate es importante porque permite a los usuarios acceder a la aplicación a través de Internet sin necesidad de tener una conexión directa a la computadora que ejecuta el aplicativo. Esto permite a los usuarios acceder a la aplicación desde cualquier lugar del mundo, siempre y cuando tengan una conexión a Internet.</summary>
+    <published>2026-12-09T14:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/</id>
-    <title>[Fórmula 1] Leclerc dice que nunca notó tanto revuelo alrededor de Ferrari antes de 2026</title>
-    <updated>2026-12-09T13:18:04.578440+00:00</updated>
+    <id>https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide</id>
+    <title>[Data Science] Guía práctica para ejecutar un agente de codificación en un entorno de seguridad de microVMs.</title>
+    <updated>2026-12-10T13:20:59.155021+00:00</updated>
     <author>
-      <name>RaceFans</name>
+      <name>KDnuggets</name>
     </author>
-    <link href="https://www.racefans.net/2026/12/07/leclerc-says-he-never-noticed-so-much-fuss-around-ferrari-before-2026/"/>
-    <summary>Charles Leclerc, piloto de Ferrari, ha expresado que la atención mediática alrededor del equipo ha sido inusualmente alta esta temporada. Leclerc ha mencionado que esto ha hecho que sea difícil entender la realidad dentro del equipo. A pesar de esto, el piloto ha agradecido el apoyo del público y ha expresado su deseo de que la atención se calme en 2027. Leclerc ha destacado que el equipo necesita mejorar en 2027 para lograr su primera victoria de campeonato desde su título de constructores en 2008. El piloto ha mencionado que el equipo ha estado trabajando duro para mejorar y que su objetivo es no ser un "desastre" en 2027. Leclerc también ha expresado su deseo de ganar el campeonato con el equipo, especialmente para satisfacer a los fanáticos del equipo. El piloto ha mencionado que el equipo ha tenido un buen apoyo en la temporada y que ha sido un gran placer competir con él. Leclerc ha concluido que el equipo ha hecho todo lo posible para mejorar y que ahora es hora de ver el resultado.
+    <link href="https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide"/>
+    <summary>E2B es una plataforma diseñada para ejecutar código generado por inteligencia artificial en entornos de seguridad de microVMs. Un sandboxed coding agent es una herramienta que permite a un modelo de lenguaje natural ejecutar código en un entorno aislado, protegiendo la seguridad de la máquina host. El agente loop es el corazón de un agente de codificación, que genera una respuesta, ejecuta un tool, devuelve el resultado y repite hasta obtener una respuesta final. E2B proporciona un entorno de seguridad de microVMs que se instala en menos de dos segundos y se elimina al final de la sesión. El sandbox es un entorno de Linux completo que se ejecuta en un nivel de hardware aislado y se reutiliza en cada iteración; El timeout de E2B controla la vida útil de un sandbox antes de que se elimine automáticamente. E2B permite a los agentes acceder a internet por defecto, pero también ofrece la posibilidad de deshabilitar el acceso a internet para agentes que no lo necesitan. Se pueden escribir archivos en el sandbox antes de que el agente lo ejecute, lo que mantiene la seguridad de los datos locales. Vinod Chugani es un educador de AI y ciencia de datos que conecta las tecnologías emergentes de AI con la aplicación práctica para profesionales. Su enfoque se centra en agentic AI, aplicaciones de aprendizaje automático y flujos de trabajo de automatización; Vinod ha apoyado a profesionales de datos a través del desarrollo de habilidades y transiciones en la carrera. Su enfoque analítico proviene de la finanza cuantitativa; Su contenido se centra en estrategias y marcos de acción que los profesionales pueden aplicar de inmediato.
 
 Por qué importa:
-La atención mediática alrededor de Ferrari ha sido un tema de interés en la temporada actual. Para Keith Collantine, editor de RaceFans, esta atención puede ser un desafío para el equipo.</summary>
-    <published>2026-12-07T07:15:56+00:00</published>
+La guía práctica para ejecutar un agente de codificación en un entorno de seguridad de microVMs es relevante para profesionales de datos y educadores de AI que buscan mejorar su habilidad para aplicar tecnologías emergentes de inteligencia artificial en entornos de seguridad.</summary>
+    <published>2026-12-09T15:00:54+00:00</published>
   </entry>
   <entry>
-    <id>https://www.racefans.net/2026/12/07/hamilton-talking-nonsense-people-are-starving-musk/</id>
-    <title>[Fórmula 1] Elon Musk desafía a Lewis Hamilton sobre la hambruna</title>
-    <updated>2026-12-09T13:18:04.578351+00:00</updated>
+    <id>https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/</id>
+    <title>[Data Science] Agentes de inteligencia artificial fallidos: 8 silenciosos errores y el código que los arregló</title>
+    <updated>2026-12-10T13:20:59.154987+00:00</updated>
     <author>
-      <name>RaceFans</name>
+      <name>Towards Data Science</name>
     </author>
-    <link href="https://www.racefans.net/2026/12/07/hamilton-talking-nonsense-people-are-starving-musk/"/>
-    <summary>Elon Musk respondió a las afirmaciones de Lewis Hamilton sobre la hambruna, negando que las personas estén estando hambrientes. Musk dijo que las personas que sufren de hambruna no están recibiendo el tipo correcto de calorías. El mundo más rico, Elon Musk, desafió a Lewis Hamilton, quien afirmó que las personas están estando hambrientes. Musk dijo que las personas que sufren de hambruna no están recibiendo el tipo correcto de calorías. Musk negó que las personas estén estando hambrientes, según las afirmaciones de Lewis Hamilton. Musk dijo que las personas que sufren de hambruna no están recibiendo el tipo correcto de calorías. Musk negó que las personas estén estando hambrientes, según las afirmaciones de Lewis Hamilton. Musk dijo que las personas que sufren de hambruna no están recibiendo el tipo correcto de calorías. Musk negó que las personas estén estando hambrientes, según las afirmaciones de Lewis Hamilton. Musk dijo que las personas que sufren de hambruna no están recibiendo el tipo correcto de calorías.
+    <link href="https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/"/>
+    <summary>Un equipo de investigadores utilizó un modelo de inteligencia artificial para generar código, pero el modelo no podía superar un conjunto de pruebas. Después de 18 intentos, el modelo utilizó la misma patch, lo que indicaba que no estaba progresando. El equipo identificó 8 silenciosos errores y los arregló agregando un timeout de 300 segundos a cada llamada de modelo, líneas de espera en el harness, pruebas para asegurar que cada proveedor se timeouta y un límite de tiempo para cada llamada de modelo. Además, se agregaron mecanismos para clasificar excepciones y tratarlas de manera diferente según su tipo. Los errores también se relacionaron con problemas de código abierto, donde un conjunto de 30 bibliotecas jóvenes tuvieron 25 respuestas incorrectas, mientras que 20 bibliotecas maduras tuvieron 9 respuestas incorrectas. El equipo también desarrolló un proyecto de testeo automatizado basado en especificaciones llamado Qikly.
 
 Por qué importa:
-Elon Musk desafió a Lewis Hamilton sobre la hambruna, negando que las personas estén estando hambrientes. Musk dijo que las personas que sufren de hambruna no están recibiendo el tipo correcto de calorías.</summary>
-    <published>2026-12-07T09:50:16+00:00</published>
+Los silenciosos errores en los agentes de inteligencia artificial pueden tener consecuencias graves, especialmente en aplicaciones críticas. La investigación presentada en este artículo destaca la importancia de identificar y solucionar estos errores para garantizar la seguridad y la confiabilidad de los sistemas.</summary>
+    <published>2026-12-10T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/</id>
-    <title>[Fórmula 1] Ella Hakkinen se une al F1 Academy con McLaren</title>
-    <updated>2026-12-09T13:18:04.578250+00:00</updated>
+    <id>https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations</id>
+    <title>[Data Science] 7 Real-Time AI Models para Conversaciones de Voz Natural</title>
+    <updated>2026-12-10T13:20:59.154951+00:00</updated>
     <author>
-      <name>RaceFans</name>
+      <name>KDnuggets</name>
     </author>
-    <link href="https://www.racefans.net/2026/12/08/social-media-ella-hakkinen-steps-up-to-f1-academy-with-mclaren/"/>
-    <summary>Ella Hakkinen se unirá a McLaren en el próximo campeonato de F1 Academy, una serie que busca proporcionar oportunidades a conductores femeninos. Ella Hakkinen expresó su emoción por representar a McLaren y continuar la legado de su familia en el deporte. La serie es importante para mostrar a las jóvenes que el deporte es para todos. Ella Hakkinen formará parte de la Driver Development Programme de McLaren junto con Dries Van Langendonck, Christian Costoya, Harry Williams. La serie de F1 Academy tendrá lugar en el próximo año. Ella Hakkinen se convertirá en la primera conductora femenina en competir en la serie. La McLaren Mastercard Formula 1 Team anunció la noticia el 8 de diciembre de 2026. La serie de F1 Academy es una oportunidad para que los conductores jóvenes demuestren sus habilidades y ganen experiencia. Ella Hakkinen estará representando a McLaren en el próximo campeonato de F1 Academy.
+    <link href="https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations"/>
+    <summary>Se presentan siete modelos de inteligencia artificial para conversaciones de voz natural, evaluados en términos de velocidad de respuesta, manejo de interrupciones, completación de tareas y costo. Los modelos fueron seleccionados de diferentes proveedores y se compararon en términos de su rendimiento en conversaciones naturales. Los modelos más destacados incluyen Grok Voice 3.0, Google's Gemini 3.8 Live y ElevenLabs Eleven Realtime v1 Max. Cada modelo tiene sus fortalezas y debilidades, y algunos ofrecen mejores resultados en ciertas áreas que otros. Los modelos más rápidos y con mejor manejo de interrupciones son Grok Voice 3.0 y ElevenLabs Eleven Realtime v1 Max, mientras que Google's Gemini 3.8 Live ofrece un buen valor por su precio. Los modelos con mejor rendimiento en conversaciones naturales son Grok Voice 3.0 y StepAudio 3 Realtime. En general, los modelos presentados ofrecen una buena opción para aplicaciones de voz natural, pero es importante evaluar cada modelo en su
 
 Por qué importa:
-La serie de F1 Academy es importante porque busca proporcionar oportunidades a conductores femeninos y mostrarles que el deporte es para todos. Ella Hakkinen se convertirá en la primera conductora femenina en competir en la serie, lo que es un paso importante para el futuro del deporte.</summary>
-    <published>2026-12-08T10:36:47+00:00</published>
+específico; CONTEXTO_ES: Los modelos de inteligencia artificial para conversaciones de voz natural están mejorando rápidamente y se están volviendo cada vez más útiles en diversas aplicaciones. Los modelos más destacados en este campo son Grok Voice 3.0, Google's Gemini 3.8 Live y ElevenLabs Eleven Realtime v1 Max, que ofrecen una buena combinación de rendimiento y velocidad; Sin embargo, es importante tener en cuenta que cada modelo tiene sus fortalezas y debilidades, y algunos pueden ser más adecuados para ciertas aplicaciones que otros.</summary>
+    <published>2026-12-10T13:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/</id>
     <title>[Fórmula 1] ¿Por qué Lewis Hamilton se frustró en su última carrera de 2026?</title>
-    <updated>2026-12-09T13:18:04.578210+00:00</updated>
+    <updated>2026-12-10T13:20:59.154915+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -251,7 +195,7 @@ La frustración de Hamilton se debe en parte a que su estrategia no fue la adecu
   <entry>
     <id>https://www.f1technical.net/news/29659</id>
     <title>[Fórmula 1] El cambio inesperado de Aston Martin después de la temporada de Abu Dhabi</title>
-    <updated>2026-12-09T13:18:04.578166+00:00</updated>
+    <updated>2026-12-10T13:20:59.154877+00:00</updated>
     <author>
       <name>F1Technical.net . Motorsport news</name>
     </author>
@@ -263,51 +207,65 @@ Krack dejó su cargo como Jefe de la pista después de que Aston Martin no pudie
     <published>2026-12-08T12:18:25+00:00</published>
   </entry>
   <entry>
-    <id>https://gizmodo.com/gifts-for-the-home-cook-whos-read-too-many-studies-2000840574</id>
-    <title>[Tecnología] Un guía de regalos para la cocina saludable</title>
-    <updated>2026-12-09T13:18:04.578120+00:00</updated>
+    <id>https://www.f1technical.net/news/29660</id>
+    <title>[Fórmula 1] ¿Qué aprendimos del testo pós-entrenamiento de Abu Dhabi?</title>
+    <updated>2026-12-10T13:20:59.154840+00:00</updated>
     <author>
-      <name>Gizmodo</name>
+      <name>F1Technical.net . Motorsport news</name>
     </author>
-    <link href="https://gizmodo.com/gifts-for-the-home-cook-whos-read-too-many-studies-2000840574"/>
-    <summary>El temporada de regalos está cerca y es una buena oportunidad para mejorar la cocina de tus seres queridos. En este artículo, se presentan algunas opciones de regalos que pueden ayudar a mejorar la salud y la seguridad en la cocina. Se recomienda un monitoreo de calidad del aire, un estove de inducción, un recipiente de cocina sin PFAS, un detergente de platos sin químicos y un purificador de agua. Estas opciones pueden ayudar a reducir el riesgo de enfermedades relacionadas con la cocina y mejorar la calidad de vida de tus seres queridos. Es importante considerar la seguridad y la salud al elegir regalos para la cocina. Los regalos adecuados pueden hacer una gran diferencia en la cocina de tus seres queridos. Es una buena idea considerar las necesidades y preferencias de cada persona al elegir un regalo. Los regalos saludables pueden ser una excelente opción para mejorar la cocina de tus seres queridos. Es importante elegir regalos que sean seguros y saludables para la cocina. Los regalos saludables pueden ayudar a mejorar la calidad de vida de tus seres queridos.
+    <link href="https://www.f1technical.net/news/29660"/>
+    <summary>Isack Hadjar estableció el ritmo en el testo pós-entrenamiento de Abu Dhabi, liderando el tiempo con un 1:24.870 en el nuevo compuesto C5 de Pirelli. Lando Norris se colocó en segundo lugar con un 1:25.452, mientras que Frederik Vesti completó el podio con un 1:25.476. Ayumu Iwasa se colocó en cuarto con un 1:25.506, mientras que Oscar Piastri se colocó en quinto lugar con un 1:25.568. Piastri también fue el más rápido en el nuevo compuesto C6. Los equipos McLaren y Red Bull también lideraron en los otros nuevos compuestos. El testo proporcionó oportunidades para varios talentos emergentes y nuevas caras. La prueba también proporcionó una gran cantidad de millas, con 2,759 laps completados en total.
 
 Por qué importa:
-El artículo destaca la importancia de considerar la seguridad y la salud al elegir regalos para la cocina; Se presentan varias opciones de regalos que pueden ayudar a mejorar la salud y la seguridad en la cocina, como un monitoreo de calidad del aire, un estove de inducción, un recipiente de cocina sin PFAS, un detergente de platos sin químicos y un purificador de agua. Estas opciones pueden ayudar a reducir el riesgo de enfermedades relacionadas con la cocina y mejorar la calidad de vida de tus seres queridos.</summary>
-    <published>2026-12-08T12:30:45+00:00</published>
+El testo pós-entrenamiento de Abu Dhabi es una prueba tradicional que se lleva a cabo después de cada Gran Premio. La prueba proporciona a los equipos y a Pirelli la oportunidad de evaluar sus nuevos compuestos de neumáticos y de prepararse para las nuevas regulaciones técnicas y especificaciones de neumáticos.</summary>
+    <published>2026-12-09T11:31:08+00:00</published>
   </entry>
   <entry>
-    <id>https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/</id>
-    <title>[Tecnología] Mejora tu experiencia de iPad haciendo estas cosas simples</title>
-    <updated>2026-12-09T13:18:04.578081+00:00</updated>
+    <id>https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/</id>
+    <title>[Fórmula 1] FIA escuchará la solicitud de McLaren para revisar la penalización de Norris</title>
+    <updated>2026-12-10T13:20:59.154765+00:00</updated>
     <author>
-      <name>Engadget - Technology News &amp; Expert Reviews</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/"/>
-    <summary>Si acabo de abrir tu nuevo iPad, es probable que estés buscando formas de aprovechar al máximo tu tablet. Aunque el iPad puede hacer muchas cosas, hay algunas características y ajustes que puedes hacer para mejorar tu experiencia de trabajo. El Stage Manager permite multitasking en la pantalla, mientras que la reemplazación de texto te ahorra tiempo en las conversaciones. Además, puedes personalizar las gesturas del Apple Pencil y el Control Center para mejorar la navegación. Si tienes un iPad con un procesador M-series, puedes conectarlo a un monitor externo para aprovechar al máximo esta función. Para activar el Stage Manager, ve a Multitasking &amp; Gestures en la aplicación de configuración y selecciona la opción. Puedes agrupar aplicaciones relacionadas en "etapas" para saltar entre proyectos sin cerrar ninguna aplicación. También puedes personalizar las gesturas del Apple Pencil y el Control Center para mejorar la navegación. La reemplazación de texto te permite enviar información como direcciones de manera rápida y sencilla.
+    <link href="https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/"/>
+    <summary>El equipo McLaren ha presentado una solicitud de revisión de la penalización impuesta a Lando Norris en el Gran Premio de Abu Dhabi, donde Norris fue penalizado con una advertencia de cinco segundos por dejar el circuito y ganar una ventaja. La penalización tuvo un impacto significativo en el resultado del campeonato de constructores, ya que si Norris hubiera terminado en el cuarto lugar, McLaren habría ganado el tercer lugar en la clasificación final por un solo punto. La FIA escuchará la solicitud de McLaren el viernes, 11 de diciembre de 2026, a las 11:00 horas hora central europea. El proceso de revisión se realizará en dos partes, con una primera parte que se centrará en determinar si la solicitud es admissible y si hay un elemento nuevo y relevante que no estuvo disponible para las partes y la FIA en el momento de la decisión. Si la solicitud es admissible, se convocará una segunda parte del proceso, que se realizará poco después de la primera parte. El equipo McLaren ha presentado esta solicitud por tercera vez en cuatro años, y la tasa de éxito de las solicitudes de revisión es baja, con solo un caso exitoso en las últimas 16 solicitudes presentadas. La penalización de Norris tuvo un impacto significativo en el resultado del campeonato de constructores, ya que McLaren terminó en el cuarto lugar, lo que significó una diferencia de $10 millones en el premio. La FIA recibió la solicitud de revisión el miércoles 9 de diciembre de 2026, a las 03:26 horas hora china estándar, y el equipo McLaren debe presentarse ante los stewards el viernes a las 11:00 horas hora central europea. El proceso de revisión se realizará virtualmente a través de una conferencia de video, y se proporcionarán detalles adicionales en una comunicación separada. La FIA ha recibido 10 solicitudes de revisión fallidas en las últimas 16 solicitudes presentadas, y solo uno de ellos fue exitoso, pero fue anulado tres meses después.
 
 Por qué importa:
-Estas características pueden mejorar significativamente tu experiencia de trabajo en el iPad, ya que te permiten multitaskar de manera más efectiva y ahorrar tiempo en las conversaciones.</summary>
-    <published>2026-12-09T01:00:00+00:00</published>
+La penalización de Norris tuvo un impacto significativo en el resultado del campeonato de constructores, y la FIA debe considerar si la penalización fue justa. La FIA también debe considerar si la solicitud de revisión de McLaren es admissible y si hay un elemento nuevo y relevante que no estuvo disponible para las partes y la FIA en el momento de la decisión.</summary>
+    <published>2026-12-09T17:05:54+00:00</published>
   </entry>
   <entry>
-    <id>https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms</id>
-    <title>[Tecnología] La gobernadora de Nueva York afirma haber realizado "más de 500" reformas con la ayuda de la inteligencia artificial</title>
-    <updated>2026-12-09T13:18:04.578038+00:00</updated>
+    <id>https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/</id>
+    <title>[Fórmula 1] Max Verstappen ha igualado el récord de victorias de los primeros siete campeones mundiales de F1</title>
+    <updated>2026-12-10T13:20:59.154730+00:00</updated>
     <author>
-      <name>The Verge</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"/>
-    <summary>La gobernadora de Nueva York, Kathy Hochul, anunció ayer una serie de reformas regulatorias y cambios en varias agencias estatales como parte de un esfuerzo amplio para reducir la burocracia utilizando la inteligencia artificial; Se proponen 516 cambios regulatorios en 42 agencias estatales, incluyendo departamentos de estado, salud, trabajo, transporte y servicios financieros. Entre las reformas se incluyen la modernización de reglas y cargos que datan de hace décadas, como la necesidad de fotos físicas para obtener licencias de pago de cheques, estándares de aseo para ciertos funcionarios estatales y la necesidad de presentarse en persona para apelar multas de estacionamiento en campus universitarios. El plan también busca reducir una docena de cargos anacrónicos, incluyendo los cargos para hacer o vender helados congelados, solicitar licencias, copiar directorios telefónicos y obtener licencias de cultivadores de cannabis. Los funcionarios del estado utilizaron la inteligencia artificial para revisar 18 millones de palabras en la legislación y reglamento de Nueva York para identificar posibles cambios, que luego fueron revisados y agregados por expertos en la materia. No se sabe cuántos de los recomendaciones finales provienen de la inteligencia artificial y cuántos fueron descartados por expertos humanos. La administración describe este esfuerzo como "la mayor iniciativa estatal para revisar reglamentos obsoletos y mejorar la eficiencia del gobierno"; Se proponen más reformas en los próximos meses, que se centrarán en "informes obligatorios y consejos, comisiones y consejos". La gobernadora Hochul afirmó que su administración está "laser enfocada" en hacer que Nueva York sea un lugar mejor para todos los que viven allí y que, ya que vivimos en el siglo XXI, desafió a su equipo a utilizar la tecnología actual para modernizar el gobierno de manera sin precedentes. "Al utilizar herramientas de inteligencia artificial de vanguardia para apoyar la experiencia humana, estamos tomando verdaderas acciones para hacer la vida más fácil para las empresas, líderes comunitarios y ciudadanos normales", dijo Hochul. El esfuerzo de modernización del gobierno es parte de la "Resolución Regulatoria" que anunció Hochul en julio; Destaca el equilibrio cada vez más difícil para los legisladores al utilizar la inteligencia artificial para desburocratizar el gobierno mientras intentan regular la tecnología y mantener a los humanos en el control. En los últimos meses, Hochul también ha firmado una moratoria sobre nuevos centros de datos en el estado y prohibido juguetes de chatbots de AI para niños.
+    <link href="https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/"/>
+    <summary>Max Verstappen ganó el Gran Premio de Abu Dhabi, su quinta victoria del año, y se convirtió en el 76to ganador de su carrera. Con esta victoria, Verstappen ha igualado el récord de victorias de los primeros siete campeones mundiales de F1, que acumulan 511 Grandes Premios entre ellos. Verstappen ahora tiene 256 Grandes Premios en su carrera y necesita 15 más para igualar a Michael Schumacher en segundo lugar en la clasificación de ganadores de Grandes Premios. La victoria de Verstappen también marcó el final de la temporada para su equipo, donde Isack Hadjar se convirtió en el 109º piloto en lograr una pole position y el segundo piloto de Red Bull en hacerlo en 2026, junto con Pierre Gasly. La victoria de Verstappen fue su sexta en el Gran Premio de Abu Dhabi en los últimos tres años, y lo convirtió en el piloto con más victorias en la carrera. La temporada de Verstappen fue su menos exitosa desde 2020, con solo cinco victorias en 23 Grandes Premios. La victoria de Verstappen también significó que Bottas y Cadillac no pudieron ganar ningún punto en la temporada, y que Vandoorne hizo un regreso inesperado a la F1 en la práctica del Gran Premio de Abu Dhabi.
 
 Por qué importa:
-La iniciativa de Hochul busca mejorar la eficiencia del gobierno y reducir la burocracia en Nueva York.</summary>
-    <published>2026-12-09T12:00:00+00:00</published>
+La victoria de Verstappen en el Gran Premio de Abu Dhabi fue un momento importante en la historia de la F1, ya que igualó el récord de victorias de los primeros siete campeones mundiales de F1. Esto también marcó el final de la temporada para Verstappen y su equipo, y significó que Bottas y Cadillac no pudieron ganar ningún punto en la temporada; La victoria de Verstappen también fue un recordatorio de su habilidad y experiencia en la F1, y de su capacidad para ganar en diferentes condiciones y circunstancias.</summary>
+    <published>2026-12-10T07:15:27+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.racefans.net/2026/12/10/fia-confirms-new-power-units-for-2030-will-feature-100kw-overtake-mode/</id>
+    <title>[Fórmula 1] FIA confirma nuevos unidades de potencia para 2030 con Modo de Overtake de 100kW</title>
+    <updated>2026-12-10T13:20:59.154694+00:00</updated>
+    <author>
+      <name>RaceFans</name>
+    </author>
+    <link href="https://www.racefans.net/2026/12/10/fia-confirms-new-power-units-for-2030-will-feature-100kw-overtake-mode/"/>
+    <summary>La FIA ha confirmado detalles adicionales de las nuevas reglas de unidad de potencia que introducirá en la Fórmula 1 en 2030. Las nuevas unidades de potencia serán V8 turbo-híbridas, con un aumento en el cubo de los motores de combustión interna de 1.6 litros a 2.1 litros. La unidad eléctrica proporcionará aproximadamente 100kW en operación normal y un aumento adicional de 100kW en el Modo de Overtake. Los nuevos reglamentos especificarán un mínimo de masa de motor de 150 kilogramos, una reducción de 35 kilogramos respecto a las unidades actuales. La FIA busca "entregar carreras emocionantes con coches más ligeros, rápidos y ágiles, y renovar el equilibrio entre la tecnología y la habilidad del conductor, colocando al conductor en el centro del deporte". Además, se han aprobado cambios para las reglas de 2027, incluyendo nuevas reglas de pruebas aerodinámicas para 2028, que permiten a los equipos mejorar la eficiencia de sus sistemas de CFD utilizando unidades de procesamiento gráfico (GPUs) además de unidades de procesamiento central (CPUs). La FIA espera finalizar las reglas de chassis a finales del próximo año.
+
+Por qué importa:
+Estas nuevas reglas buscan equilibrar la tecnología y la habilidad del conductor, lo que podría llevar a carreras más emocionantes y competitivas. La introducción del Modo de Overtake de 100kW podría darle a los conductores una ventaja significativa en la pista, pero también podría aumentar la complejidad y el riesgo de las carreras.</summary>
+    <published>2026-12-10T11:39:20+00:00</published>
   </entry>
   <entry>
     <id>https://www.theverge.com/tech/1049200/tech-expensive-price-hikes</id>
     <title>[Tecnología] Oof, tech really got expensive this year</title>
-    <updated>2026-12-09T13:18:04.578000+00:00</updated>
+    <updated>2026-12-10T13:20:59.154657+00:00</updated>
     <author>
       <name>The Verge</name>
     </author>
@@ -321,7 +279,7 @@ La crisis de memoria y almacenamiento ha sido un factor clave en la aumento de l
   <entry>
     <id>https://www.wired.com/story/best-motorola-phones/</id>
     <title>[Tecnología] El mejor Motorola, desde el Signature 27 hasta el Razr (2026)</title>
-    <updated>2026-12-09T13:18:04.577957+00:00</updated>
+    <updated>2026-12-10T13:20:59.154619+00:00</updated>
     <author>
       <name>Gear Latest</name>
     </author>
@@ -335,7 +293,7 @@ El Motorola es una marca de teléfonos móviles que ofrece una variedad de model
   <entry>
     <id>https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/</id>
     <title>[Tecnología] Layoffs en Spotify</title>
-    <updated>2026-12-09T13:18:04.577911+00:00</updated>
+    <updated>2026-12-10T13:20:59.154573+00:00</updated>
     <author>
       <name>TechCrunch</name>
     </author>
@@ -347,65 +305,65 @@ La reestructuración de Spotify es importante porque afectará directamente a lo
     <published>2026-12-09T12:15:01+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/sneha_kumari_48c04b8f3b03/practical-realities-of-building-a-software-career-and-tech-ecosystem-in-kerala-2dp</id>
-    <title>[Programación] Prácticas reales de construir una carrera en software y ecosistema de tecnología en Kerala</title>
-    <updated>2026-12-09T13:18:04.577860+00:00</updated>
+    <id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/</id>
+    <title>[Tecnología] Estas organizaciones están aplicando AI a soluciones climáticas y de naturaleza</title>
+    <updated>2026-12-10T13:20:59.154534+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>Technology</name>
     </author>
-    <link href="https://dev.to/sneha_kumari_48c04b8f3b03/practical-realities-of-building-a-software-career-and-tech-ecosystem-in-kerala-2dp"/>
-    <summary>En Kerala, los ingenieros de software deben considerar factores como la comodidad del idioma, la confiabilidad de la red y la confianza en las recomendaciones de la palabra al elegir entre ofertas de trabajo remota y híbrida. La experiencia diaria depende de factores como el ritmo diario, la energía personal, los gastos de vivienda y transporte, el entorno de aprendizaje y la proximidad del equipo. La comunidad de Kerala es fundamental para entender las decisiones diarias de los ingenieros y constructores. Los ingenieros no dependen de una sola fuente al evaluar ofertas de trabajo, elegir herramientas o explorar discusiones de negocios y startups en Kerala. Los portales oficiales y la documentación técnica son la mejor fuente para las reglas estatutarias, notificaciones formales, criterios de elegibilidad y especificaciones técnicas precisas. La comparación de prácticas diarias entre distritos ayuda a los profesionales a identificar desequilibrios ocultos y a anclar sus decisiones en términos de empleo verificados. La comunidad de NRI Malayali compara notas prácticas con pares que han completado un retorno o viven y trabajan en diferentes distritos de Kerala. Los ingenieros deben adaptar la ayuda recibida a su presupuesto y restricciones locales. La experiencia de Rahul depende de factores que van más allá de las habilidades de software, como la preparación para la reubicación y la reconexión con la red profesional local.
+    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"/>
+    <summary>Dieciséis equipos en el programa inaugural de Google DeepMind Accelerator: AI for the Planet presentaron sus resultados en Demo Day en Singapur. Estas organizaciones están utilizando modelos como AlphaFold y Gemini para ayudar a los agricultores a aumentar las producciones de cultivos, monitorear los bosques y proteger la vida silvestre. Los proyectos ya han ayudado a reducir el uso de fertilizantes químicos, la contaminación del aire y la protección de hábitats sensibles. En los últimos 12 semanas, 16 startups, organizaciones sin fines de lucro y equipos de investigación de Asia-Pacífico han utilizado la inteligencia artificial para abordar desafíos climáticos, agrícolas y de conservación urgentes. En Demo Day en Singapur, que se transmite en vivo, presentan los resultados de sus proyectos. A través del programa inaugural de Google DeepMind Accelerator: AI for the Planet, estos equipos han recibido mentoría práctica de investigadores de Google DeepMind y han utilizado modelos como AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch y Gemini. Los proyectos ya están funcionando en pruebas de campo o producción. Se presentan los resultados de seis de ellos.
 
 Por qué importa:
-La experiencia de los ingenieros de software en Kerala depende de factores que van más allá de las habilidades técnicas, como la preparación para la reubicación y la reconexión con la red profesional local. La comunidad de Kerala es fundamental para entender las decisiones diarias de los ingenieros y constructores, y cómo la perspectiva compartida de la comunidad apoya la investigación cuidadosa; La comparación de prácticas diarias entre distritos ayuda a los profesionales a identificar desequilibrios ocultos y a anclar sus decisiones en términos de empleo verificados.</summary>
-    <published>2026-12-08T12:49:00+00:00</published>
+Estos equipos están demostrando lo que es posible cuando la experiencia local se combina con las herramientas de inteligencia artificial adecuadas y la mentoría. En la región, estos 16 equipos están demostrando lo que es posible cuando la experiencia local se combina con las herramientas de inteligencia artificial adecuadas y la mentoría.</summary>
+    <published>2026-12-10T02:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/mcxen/scriptboard-a-menu-bar-dashboard-from-tiny-scripts-now-on-windows-and-android-2mdp</id>
-    <title>[Programación] ScriptBoard: un menú de barra de dashboard de scripts pequeños — ahora disponible en Windows y Android</title>
-    <updated>2026-12-09T13:18:04.577804+00:00</updated>
+    <id>https://gizmodo.com/gifts-for-the-zero-waste-enthusiast-2000838004</id>
+    <title>[Tecnología] Regalos para el entusiasta de la vida sin residuos</title>
+    <updated>2026-12-10T13:20:59.154497+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>Gizmodo</name>
     </author>
-    <link href="https://dev.to/mcxen/scriptboard-a-menu-bar-dashboard-from-tiny-scripts-now-on-windows-and-android-2mdp"/>
-    <summary>ScriptBoard es un menú de barra de dashboard que se ejecuta desde scripts pequeños y ahora se ejecuta en Windows y Android. El autor lo creó porque siempre revisaba los mismos pocos números al día — salud de los servidores, cuota de API, unos pocos precios, el tiempo — y cada uno vivía en una pestaña o una aplicación separada. ScriptBoard los pone en un lugar que ya reviso: el menú de barra. Se puede escribir un pequeño widget .bar (un archivo XML declarativo o un módulo de JavaScript plano) y se renderiza en tres lugares al mismo tiempo: una barra flotante en la barra de tareas del escritorio, sin Electron. Es ligero y se inicia rápido, gracias a Go + MyGo + un runtime de JavaScript embutido; ScriptBoard era solo para macOS; Ahora ofrece ediciones nativas para: el mismo widget .bar funciona en todos ellos; Se escribe una vez, se ejecuta en todas partes. Se pueden mostrar datos y números, o gráficos: salud de los servidores, CPU y memoria, tiempo de inactividad, fecha de vencimiento de SSL, estrellas de GitHub, estado de CI, precios de criptomonedas y acciones, tiempo y AQI, uso de inteligencia artificial, estadísticas de YouTube y Twitch. Hay más de 18 componentes visuales construidos — gráficos de línea, área y candelabro, medidores, anillos de progreso, mapas de calor, tablas, contadores de tiempo, relojes del mundo. Hay un servidor MCP incorporado, por lo que Claude Code, Cursor o Codex pueden autor, probar y capturar widgets para ustedes, incluyendo una versión de previsualización de la barra ligera/dark. ScriptBoard está licenciado bajo la MIT; El mercado de la comunidad es una repostería de GitHub plano — no se requiere registro, ni peticiones de revisión, publicar directamente desde la aplicación. El repositorio: https://github.com/mcxen/ScriptBoard.
+    <link href="https://gizmodo.com/gifts-for-the-zero-waste-enthusiast-2000838004"/>
+    <summary>Gizmodo ha compilado una lista de regalos para el entusiasta de la vida sin residuos. Los productos están diseñados para reemplazar los artículos de uso único que llenan nuestras vidas y nuestros contenedores de basura. También ayudan a reducir la cantidad de residuos de alimentos, lo cual es clave para reducir las emisiones de gases de efecto invernadero de los vertederos. El Owalla FreeSip es una botella de agua reutilizable que mantiene el agua fría durante horas; Las bolsas de plástico reutilizables son una alternativa a las bolsas de plástico que se desgastan con el uso. El kit de limpieza de Blueland es una excelente opción para dar un giro sostenible a la rutina de limpieza. Los bolas de secado de lana son una excelente alternativa a las hojas de secado de plástico; Los paños de tela de lana son una excelente opción para reemplazar las toallas de papel. El kit de conservación de alimentos VEVOR es una excelente opción para reducir la cantidad de residuos de alimentos. Las bolsas de produce reutilizables son una excelente opción para reducir la cantidad de plástico utilizado en el supermercado. El cuchillo de seguridad de doble filo es una excelente opción para reducir la cantidad de plástico utilizado en la higiene personal. El kit de utensilios es una excelente opción para reducir la cantidad de plástico utilizado en la vida diaria.
 
 Por qué importa:
-ScriptBoard es una herramienta útil para aquellos que buscan tener una visión general de sus métricas en un solo lugar, en lugar de tener que revisarlos en diferentes pestañas o aplicaciones. Su capacidad para mostrar datos y números, o gráficos, en un menú de barra de dashboard hace que sea una herramienta muy práctica para aquellos que buscan mejorar su productividad.</summary>
-    <published>2026-12-08T12:50:37+00:00</published>
+Los regalos para el entusiasta de la vida sin residuos son una excelente opción para aquellos que buscan reducir su impacto ambiental. Al elegir regalos sostenibles, podemos ayudar a reducir la cantidad de residuos que se generan en nuestro día a día.</summary>
+    <published>2026-12-10T12:30:41+00:00</published>
   </entry>
   <entry>
-    <id>https://css-tricks.com/newsletter/whats-important-23/</id>
-    <title>[Programación] una sola línea</title>
-    <updated>2026-12-09T13:18:04.577754+00:00</updated>
+    <id>https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/</id>
+    <title>[Tecnología] Sistemas de inmigración gubernamentales alrededor del mundo expusieron millones de personas' pasaportes y datos de viaje</title>
+    <updated>2026-12-10T13:20:59.154454+00:00</updated>
     <author>
-      <name>CSS-Tricks</name>
+      <name>TechCrunch</name>
     </author>
-    <link href="https://css-tricks.com/newsletter/whats-important-23/"/>
-    <summary>Kevin Powell habla sobre el valor de la codificación de vibraciones como una vía de aprendizaje para aprender a codificar, mientras Ahmad Shadeed analiza la pérdida de personalidad en la web y el papel de la inteligencia artificial en este proceso. Se discuten también las últimas tendencias en CSS, incluyendo mixins, booleanas y shapes. Se presentan varios proyectos y recursos para aprender y mejorar habilidades en codificación. Se menciona la publicación de un e-book sobre diseños destacados para la web. Se habla sobre la experiencia de trabajar con el tema de theming en CSS-Tricks. Se presentan varias actualizaciones y recursos para aprender sobre estas nuevas tendencias y tecnologías.
+    <link href="https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"/>
+    <summary>En el pasado año, el investigador de seguridad Eaton Zveare ha estado alertando a varios países sobre vulnerabilidades en sus fronteras. Descubrió que los sistemas de inmigración gubernamentales de varios países tenían vulnerabilidades en su portal web que permitían a cualquier persona aprobar o denegar visas, acceder a sistemas de revisión de aplicaciones, leer listas de vigilancia y ver detalles de pasaportes de viajeros de todo el mundo. Estas vulnerabilidades fueron resuelvidas después de varios meses de discusiones; Zveare también encontró que algunos sistemas de inmigración expusieron datos personales, pasaportes y solicitudes de visa de millones de personas, incluyendo celebridades, líderes empresariales, diplomáticos, reyes de U.K. y Dinamarca, jefes de estado, primeros ministros y sus asesores de seguridad nacional; Uno de los afectados es el CEO de OpenAI, Sam Altman, quien visitó Nigeria en 2023; Su pasaporte restringido se incluye en el blog de Zveare. OpenAI no respondió a una solicitud de comentario, pero dijo que Altman ha cambiado su pasaporte; Algunos de estos sistemas también contenían solicitudes de visa enviadas a sus embajadas en todo el mundo, lo que contenía grandes cantidades de datos sobre personas en todo el mundo. Zveare dijo que las embajadas de Nigeria procesaron solicitudes de visa de decenas de miles de personas que solicitaron en Estados Unidos y Canadá; Mucha de la información también se relaciona con europeos, cuyo datos están sujetos a estrictas normas de privacidad; En el caso de un sistema de inmigración, Zveare encontró que los hackers ya habían roto y defacado parte del backend. Zveare dijo que algunos de los datos expuestos incluyeron información sobre coreanos del norte, cuyos derechos humanos están severamente limitados y están ampliamente prohibidos de viajar fuera del país; La actividad del norte coreano está envuelta en secreto, pero sus hackers gubernamentales han sido acusados de algunos de los mayores golpes de cripto en la historia. El sistema de inmigración de Zambia procesó 1.200 personas de Corea del norte, según Zveare, ofreciendo una rara visión de las actividades y planes de viaje de una gente cuya movilidad está estrictamente controlada por su gobierno; TechCrunch vio algunas de las solicitudes de visa de coreanos del norte, incluyendo jefes de negocio, diplomáticos y sus cónyuges. Zveare dijo a TechCrunch que aunque todas las vulnerabilidades han sido resuelvidas y no está al tanto de ningún sistema vulnerable a las mismas fallas, sigue preocupado de que sistemas vulnerables continúan surgiendo, dado la aparente avidez de los países por poner estos sistemas de backend en línea. “Todo lo que toma es un nuevo sistema vibe-codificado para causar un nuevo desastre”, dijo Zveare.
 
 Por qué importa:
-La noticia destaca la importancia de encontrar nuevas formas de aprender a codificar y la necesidad de innovar en el campo de la web. Se menciona la experiencia de trabajar con el tema de theming en CSS-Tricks y la importancia de considerar las implicaciones a largo plazo de las decisiones de diseño.</summary>
-    <published>2026-12-08T14:45:43+00:00</published>
+Estos sistemas de inmigración gubernamentales alrededor del mundo expusieron datos personales y de viaje de millones de personas, incluyendo celebridades y líderes mundiales. Esto plantea preocupaciones sobre la seguridad y privacidad de los datos de viaje.</summary>
+    <published>2026-12-10T13:00:08+00:00</published>
   </entry>
   <entry>
-    <id>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</id>
-    <title>[Programación] Secure your repository in two minutes with gh secure</title>
-    <updated>2026-12-09T13:18:04.577651+00:00</updated>
+    <id>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</id>
+    <title>[Programación] Meet Maturing Design Systems, A Brand-New Smashing Book</title>
+    <updated>2026-12-10T13:20:59.154417+00:00</updated>
     <author>
-      <name>The GitHub Blog</name>
+      <name>Articles on Smashing Magazine — For Web Designers And Developers</name>
     </author>
-    <link href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"/>
-    <summary>gh secure es una extensión de GitHub CLI que ayuda a los mantenores a configurar seguridad en sus repositorios. Puede activar cinco características de seguridad: protección de rama, informes de vulnerabilidad privados, escaneo de secretos, alertas de Dependabot y escaneo de código con CodeQL. Estas características pueden ayudar a prevenir ataques y mantener la seguridad de los repositorios. gh secure es gratuita para repositorios públicos y puede ser instalado con un comando simple. Los mantenores pueden previewar los cambios con el comando --dry-run. gh secure es una herramienta útil para mantener la seguridad de los repositorios y prevenir ataques. Los mantenores pueden empezar con las características de seguridad que más les preocupan y agregar más características a medida que lo necesiten. gh secure es una herramienta fácil de usar y gratuita para mantener la seguridad de los repositorios. Los mantenores pueden instalar gh secure con un comando simple y empezar a proteger sus repositorios de inmediato. gh secure es una herramienta valiosa para cualquier desarrollador que quiera mantener la seguridad de sus repositorios.
+    <link href="https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"/>
+    <summary>El libro "Maturing Design Systems" de Ben Callahan es una guía práctica para equipos que trabajan en sistemas de diseño. El libro se centra en la cultura y los procesos que dan forma y maduran el sistema, en lugar de solo en la parte técnica. El autor ofrece mental models y un marco de madurez para ayudar a los equipos a entender dónde están, dónde están dirigidos y cómo construir un programa de diseño sostenible y centrado en los usuarios. El libro se divide en cuatro etapas de madurez y ofrece consejos prácticos para superar los desafíos en cada etapa. El libro es una herramienta valiosa para cualquier equipo que busque mejorar su sistema de diseño y lograr un impacto duradero. El libro está disponible en formato impreso y digital, y los primeros 149 compradores de la edición impresa tendrán su nombre incluido en el libro como agradecimiento. El libro es una excelente referencia para cualquier equipo que busque mejorar su sistema de diseño y lograr un impacto duradero.
 
 Por qué importa:
-La seguridad en los repositorios es crucial para proteger la información confidencial y prevenir ataques; Los mantenores pueden utilizar gh secure para configurar seguridad en sus repositorios y mantener la seguridad de sus proyectos. gh secure es una herramienta gratuita y fácil de usar que puede ser instalada con un comando simple; Los mantenores pueden previewar los cambios con el comando --dry-run y empezar a proteger sus repositorios de inmediato; La seguridad en los repositorios es importante para prevenir ataques y mantener la integridad de la información.</summary>
-    <published>2026-12-08T20:06:26+00:00</published>
+El libro "Maturing Design Systems" de Ben Callahan es una guía práctica para equipos que trabajan en sistemas de diseño; El autor ofrece una perspectiva profunda sobre la cultura y los procesos que dan forma y maduran el sistema, en lugar de solo enfocarse en la parte técnica. El libro es una herramienta valiosa para cualquier equipo que busque mejorar su sistema de diseño y lograr un impacto duradero.</summary>
+    <published>2026-12-09T11:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://dev.to/rolottr/how-a-mac-git-client-tells-whether-your-coding-agents-are-working-waiting-or-done-53</id>
     <title>[Programación] Un cliente de Git para Mac que determina el estado de los agentes de codificación</title>
-    <updated>2026-12-09T13:18:04.577474+00:00</updated>
+    <updated>2026-12-10T13:20:59.154379+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -419,7 +377,7 @@ Gita es una herramienta diseñada para ayudar a los desarrolladores a gestionar 
   <entry>
     <id>https://dev.to/arsentev/i-wanted-a-free-open-model-for-my-business-and-ended-up-training-my-own-imi</id>
     <title>[Programación] Un modelo de sentimiento financiero abierto y gratuito</title>
-    <updated>2026-12-09T13:18:04.577266+00:00</updated>
+    <updated>2026-12-10T13:20:59.154338+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -429,5 +387,47 @@ Gita es una herramienta diseñada para ayudar a los desarrolladores a gestionar 
 Por qué importa:
 El modelo de sentimiento financiero abierto y gratuito es una innovación importante en el campo del análisis de sentimiento financiero. Permite a los usuarios utilizar un modelo preciso y rápido para evaluar el tono de las noticias y predecir la reacción del mercado, lo que puede ser útil para tomar decisiones informadas en el mercado financiero.</summary>
     <published>2026-12-09T12:51:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</id>
+    <title>[Programación] Informe de disponibilidad de GitHub en noviembre de 2026</title>
+    <updated>2026-12-10T13:20:59.154297+00:00</updated>
+    <author>
+      <name>The GitHub Blog</name>
+    </author>
+    <link href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"/>
+    <summary>En noviembre de 2026, GitHub informó sobre su disponibilidad; En diciembre, se ejecutaba principalmente en capacidad escalable de Azure y había comenzado a servir tráfico de un segundo región de Azure. El 5 de diciembre, se movió a Azure Central US seis bases de datos core de manera conjunta. En el Central US, el 78,6% de las solicitudes a la aplicación principal de GitHub llegaban en diciembre, y después del 5 de diciembre, el porcentaje aumentó a alrededor del 90%. Se agregaron controles para contener fallos, incluyendo la priorización de la eliminación de carga en cada sitio de computación. Sin embargo, se produjeron varios incidentes en diciembre, incluyendo un incidente que afectó a GitHub Actions, GitHub Pages, Copilot y otros servicios, causado por una configuración incorrecta en Azure Cosmos DB. Un outage afectó varios servicios de GitHub que utilizan Cosmos DB, incluyendo acciones y webhooks; Se confirmó que Cosmos DB tenía un fallo regional activo. Se preparó para fallar los datos de las bases de datos afectadas a una región secundaria, pero se recuperaron antes de que se implementara. Se cancelaron las ejecuciones de flujo de trabajo que se habían creado parcialmente; Se actualizó acciones para mostrar un estado fallido en lugar de permanecer en pendiente. Se fortaleció la capacidad de fallar acciones y webhooks a otra región para mantener la disponibilidad durante un fallo regional. Se mejoró la capacidad de recuperación, para que los runs y los controles afectados puedan ser eliminados rápidamente una vez que se restablece el servicio.
+
+Por qué importa:
+Es importante tener en cuenta que la disponibilidad de GitHub es crucial para sus usuarios, ya que muchos desarrolladores y empresas dependen de la plataforma para alojar sus proyectos y colaborar en línea. Los incidentes y fallos en la disponibilidad de GitHub pueden tener un impacto significativo en la productividad y la confianza de sus usuarios.</summary>
+    <published>2026-12-10T01:36:41+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/anujith_mk_c4e29c3caa17a/woocommerce-checkout-broken-how-to-find-the-cause-in-the-right-order-3icf</id>
+    <title>[Programación] WooCommerce checkout broken? How to find the cause in the right order</title>
+    <updated>2026-12-10T13:20:59.154244+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/anujith_mk_c4e29c3caa17a/woocommerce-checkout-broken-how-to-find-the-cause-in-the-right-order-3icf"/>
+    <summary>Cuando el checkout de WooCommerce se atasca, es importante identificar la causa para solucionar el problema. Primero, se deben verificar la caché, los conflictos de plugins o temas, y la configuración del checkout. Si estos pasos no resuelven el problema, se deben investigar las causas relacionadas con el gateway de pago, las solicitudes bloqueadas, el SSL y los límites del servidor. Es importante realizar pruebas en una copia de seguridad del sitio y realizar un orden de prueba en cada paso. También es importante leer los registros de error y verificar la configuración del gateway y la caché. Al final, es importante identificar la causa del problema y solucionarla para que el checkout funcione correctamente.
+
+Por qué importa:
+Este artículo se centra en ayudar a los dueños de tiendas de WooCommerce a solucionar problemas de checkout; El autor destaca la importancia de realizar pruebas en una copia de seguridad del sitio y de leer los registros de error para identificar la causa del problema. También ofrece consejos prácticos para solucionar problemas comunes, como la caché, los conflictos de plugins o temas, y la configuración del checkout; El artículo es una guía detallada y fácil de seguir para cualquier dueño de tienda que esté enfrentando problemas de checkout.</summary>
+    <published>2026-12-10T12:58:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/overclock_now/hashicorp-suspends-hcp-terraform-after-intruders-breach-ci-systems-4ajm</id>
+    <title>[Programación] HashiCorp Suspende HCP Terraform Después de Brecha de Acceso no Autorizado</title>
+    <updated>2026-12-10T13:20:59.154154+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/overclock_now/hashicorp-suspends-hcp-terraform-after-intruders-breach-ci-systems-4ajm"/>
+    <summary>HashiCorp suspendió su plataforma de nube HCP Terraform después de detectar acceso no autorizado vinculado a una brecha en sus sistemas de int. El incidente, detectado el 5 de diciembre de 2026, obligó a la empresa a paralizar sus operaciones de SaaS mientras investigaba posibles exposiciones de credenciales en sus cadenas de construcción. La empresa confirmó que los productos de gestión de la empresa y las versiones de software comunitarias no fueron afectados. El acceso no autorizado se produjo en la plataforma HCP Terraform, que fue suspendida temporalmente mientras se investigaba. Los investigadores están actualmente evaluando si se comprometieron credenciales asociadas con herramientas de construcción de software, claves de firma y sistemas de distribución. La empresa enfatizó que el incidente se limitó a su infraestructura de SaaS en la nube. Los productos de gestión de la empresa operando en entornos de los clientes, incluyendo Vault, Packer, Boundary, Consul y Nomad, no fueron afectados. La empresa no encontró evidencia de modificación de versiones publicadas o binaries de la comunidad; HashiCorp informó que notificará directamente a los clientes si se descubre impacto directo en sus datos o entornos operativos. Las organizaciones que utilizan HCP Terraform deben esperar a que HashiCorp complete su verificación de seguridad antes de poder continuar con sus operaciones normales. Los responsables de la seguridad deben monitorear actualizaciones oficiales para determinar cuándo los servicios de la nube pueden volver a funcionar de manera segura y si se recomendará rotar credenciales.
+
+Por qué importa:
+El incidente es importante porque afecta a las organizaciones que utilizan HCP Terraform para automatizar sus planes y almacenar archivos de estado. Los responsables de la seguridad deben estar atentos a las actualizaciones de HashiCorp para determinar cuándo los servicios de la nube pueden volver a funcionar de manera segura.</summary>
+    <published>2026-12-10T12:58:40+00:00</published>
   </entry>
 </feed>
