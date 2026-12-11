@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <id>https://perfect-feed.kawashiro.dev</id>
   <title>Perfect Feed — Noticias en Español</title>
-  <updated>2026-12-10T13:20:59.154132+00:00</updated>
+  <updated>2026-12-11T14:18:21.766709+00:00</updated>
   <author>
     <name>Perfect Feed</name>
   </author>
@@ -11,65 +11,9 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Noticias de tecnología, F1, data science y economía traducidas al español, con tasas de cambio de República Dominicana.</subtitle>
   <entry>
-    <id>https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html</id>
-    <title>[Economía] Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts</title>
-    <updated>2026-12-10T13:20:59.155344+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"/>
-    <summary>Natalie Harp, asistente de Presidente Donald Trump, envió un correo electrónico a los miembros del Consejo de Gobernadores de la Reserva Fed el fin de semana pasado, pidiendo que redujeran las tasas de interés. Esto es una escalada de los esfuerzos de Trump por presionar a la Reserva Fed para reducir las tasas de interés, incluso cuando la inflación sigue por encima del objetivo del 2% de la Reserva Fed. El presidente de la Reserva Fed, Kevin Warsh, está esperado para anunciar un aumento de un cuarto de punto en las tasas de interés el miércoles por la tarde. Harp es una asistente cercana a Trump, quien ha sido objeto de atención durante su segundo mandato por su proximidad con él, incluyendo su presencia física en la Oficina Oval y durante viajes. El correo electrónico de Harp fue descrito como similar a un post que Trump compartió en la plataforma de redes sociales Truth Social, en el que dijo que el país debería tener la tasa de interés más baja del mundo. La Reserva Fed establece sus tasas de interés con el objetivo de garantizar estables precios y empleo máximo; Las tasas de interés actuales están entre el 3.75% y el 4.0%. Trump ha nombrado a cuatro de los siete miembros del Consejo de Gobernadores de la Reserva Fed, incluyendo a Warsh y su predecesor, Jerome Powell. Trump ha acusado al consejo de ser hostil, pero ha defendido generalmente a Warsh. El consejo de gobernadores de la Reserva Fed tiene siete de los doce votos en el Comité de la Reserva Federal. Otros votos son emitidos por el presidente de la Reserva Federal de Nueva York y un grupo rotativo de presidentes de las reservas bancarias regionales.
-
-Por qué importa:
-El correo electrónico de Harp es una noticia interesante porque muestra cómo Trump está presionando a la Reserva Fed para reducir las tasas de interés, incluso cuando la inflación sigue por encima del objetivo del 2% de la Reserva Fed. Esto es importante porque la Reserva Fed es un organismo independiente que establece sus tasas de interés basándose en sus propias evaluaciones del economía; La independencia de la Reserva Fed es fundamental para su capacidad de tomar decisiones sobre las tasas de interés sin influencia política.</summary>
-    <published>2026-12-09T13:00:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html</id>
-    <title>[Economía] Información sobre la proyección de la inflación</title>
-    <updated>2026-12-10T13:20:59.155310+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"/>
-    <summary>El informe de inflación del mes de noviembre es esperado para mostrar una caída en el índice de precios al consumidor (CPI) de 0.1%, gracias a la disminución en los precios de la energía, aunque los precios de otros bienes siguen subiendo. Esto sería el primer descenso negativo en el CPI desde junio, cuando el índice cayó 0.6% debido a una caída en los precios de la gasolina y productos relacionados. Sin embargo, el componente de CPI sin factores volátiles, como la comida y la energía, se espera que aumente un 0.3%. Esto se traduciría en un aumento anual del CPI de 3.7% y un aumento anual del componente de CPI de 2.9%. Aunque el informe mostrará un resultado mixto, los expertos estarán atentos a los componentes del CPI, ya que una caída en los precios de la energía podría ayudar a controlar los precios de los bienes relacionados. El informe sigue la decisión del comité de la Reserva Federal de aumentar la tasa de interés el miércoles, y el presidente de la Reserva Federal, Kevin Warsh, indicó que cree que el banco central ha contado con el problema de la inflación. Los expertos esperan que el informe mostrará si el banco central necesita hacer más esfuerzos para controlar la inflación. El informe se espera que sea publicado el jueves a las 8:30 a.m. y mostrará si el banco central ha logrado controlar la inflación.
-
-Por qué importa:
-El informe de inflación del mes de noviembre es importante porque puede dar una idea de si el banco central ha logrado controlar la inflación. El informe mostrará si el banco central ha logrado reducir la inflación a un nivel aceptable, lo cual es crucial para la economía.</summary>
-    <published>2026-12-09T21:38:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html</id>
-    <title>[Economía] La Resolución del Fondo Monetario de EE. UU. aumenta las tasas de interés en un cuarto porcentaje punto</title>
-    <updated>2026-12-10T13:20:59.155275+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"/>
-    <summary>El Fondo Monetario de EE. UU. aumentó las tasas de interés en un cuarto porcentaje punto, como se esperaba. Sin embargo, el presidente Donald Trump había solicitado una reducción de las tasas, lo que generó un conflicto con el presidente del Fondo, Kevin Warsh. Warsh reafirmó que la presión presidencial no afecta la decisión del Fondo, y que la inflación sigue siendo un problema importante. La decisión también vio una nodalidad en la política de comunicación del Fondo, ya que Warsh expresó su deseo de cambiar la forma en que se comunica con el público. Además, Warsh mencionó que la economía está expandiéndose "a un ritmo fuerte", pero que la incertidumbre geopolítica está aumentando. La inflación sigue siendo un objetivo prioritario del Fondo, y Warsh reafirmó que se trabajarán para reducirla. El Fondo también reafirmó que no se compromete a regular noticias en 2027. El mercado de valores puede declinar debido a las tasas más altas, pero Warsh considera que esto no significa que el Fondo haya cometido un error.
-
-Por qué importa:
-La decisión del Fondo Monetario de EE; UU; de aumentar las tasas de interés tiene implicaciones importantes para la economía y la política; La decisión refleja la preocupación del Fondo por la inflación, que sigue siendo un problema importante. La comunicación del Fondo también es un tema importante, ya que Warsh ha expresado su deseo de cambiar la forma en que se comunica con el público; La decisión del Fondo puede tener un impacto en el mercado de valores, pero Warsh considera que esto no significa que el Fondo haya cometido un error.</summary>
-    <published>2026-12-09T22:10:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html</id>
-    <title>[Economía] Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network</title>
-    <updated>2026-12-10T13:20:59.155237+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"/>
-    <summary>El Consejo de la Ciudad de Nueva York votará la próxima semana sobre una ley de gran impacto que busca detener a Amazon desde que outsourcia sus entregas a una gran cantidad de empresas subcontractadas. La ley, conocida como la Ley de Protección de Entrega, busca regular las empresas subcontractadas que manejan el último tramo de envíos, o la entrega de paquetes desde una bodega hasta la puerta del cliente. La ley, que fue introducida en febrero, ha sido objeto de una fuerte oposición de Amazon y otras empresas de entrega. El alcalde de la ciudad, Zohran Mamdani, que respalda la ley, ha dicho que la ciudad está "terminando una práctica que no es justa" y que la ley "protegerá a los trabajadores y mantendrá la entrega asequible y confiable". La ley elimina una disposición que requería que las empresas subcontractadas asumieran la responsabilidad financiera de sus vehículos y mantuvieran la responsabilidad civil por accidentes. La ley busca darle a Amazon flexibilidad para seguir entregando en la ciudad, mientras que también le impone responsabilidad y control sobre las empresas subcontractadas. La ley ha sido objeto de negociaciones extensas y ha sido modificada para darle más flexibilidad a Amazon. La votación de la ley es importante porque podría establecer un precedente para otras ciudades que desean desafiar el programa de entrega de Amazon.
-
-Por qué importa:
-La ley de protección de entrega es importante porque busca regular las empresas subcontractadas que manejan el último tramo de envíos, lo que podría mejorar la seguridad y las condiciones laborales de los trabajadores. La ley también busca darle a Amazon responsabilidad y control sobre las empresas subcontractadas, lo que podría reducir la cantidad de accidentes y mejoras la eficiencia de la entrega.</summary>
-    <published>2026-12-10T05:47:09+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html</id>
     <title>[Economía] Perdidas de empleos de nivel de entrada debido a la inteligencia artificial podrían costar a la economía estadounidense $11 mil millones por año, según un informe</title>
-    <updated>2026-12-10T13:20:59.155200+00:00</updated>
+    <updated>2026-12-11T14:18:21.768122+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -83,7 +27,7 @@ La pérdida de empleos de nivel de entrada debido a la inteligencia artificial p
   <entry>
     <id>https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html</id>
     <title>[Economía] Retail sales growth hits 18-month low</title>
-    <updated>2026-12-10T13:20:59.155162+00:00</updated>
+    <updated>2026-12-11T14:18:21.768088+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -95,37 +39,65 @@ La temporada de compras de fin de año es crucial para las tiendas de retail, y 
     <published>2026-12-10T12:52:50+00:00</published>
   </entry>
   <entry>
-    <id>https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/</id>
-    <title>[Data Science] ¿Qué los médicos pueden enseñar a los ingenieros sobre el envío de un producto sin conocer perfectamente su comportamiento?</title>
-    <updated>2026-12-10T13:20:59.155124+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html</id>
+    <title>[Economía] Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing</title>
+    <updated>2026-12-11T14:18:21.768054+00:00</updated>
     <author>
-      <name>Radar</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.oreilly.com/radar/what-doctors-can-teach-engineers-about-shipping-a-product-without-perfect-knowledge-of-its-behavior/"/>
-    <summary>Un equipo de desarrollo de software puede aprender de los médicos sobre cómo manejar la incertidumbre y establecer la confianza en un producto. Los profesionales de la salud han desarrollado formas de hacer que la incertidumbre sea manejable, incluyendo la creación de programas de mensajes de pacientes que responde a preguntas de medicación rutinarias y las envía a un enfermero. La industria de la salud pide un nivel de éxito diferente, que va más allá de los resultados que se han probado. Un equipo de desarrollo debe especificar la población inicial de clientes, los revisores, quién puede detener la implementación y las condiciones que requieren la detención de la implementación. La silenciosa desaparición de un usuario no es suficiente para determinar el éxito de un sistema. Un equipo de desarrollo debe identificar quién hace el trabajo y qué acceso necesitan para realizar pruebas; La detención de la implementación debe ser parte del proceso de pruebas. La industria de la salud pide que se establezca la confianza en el producto y que se identifiquen los posibles fallos; Los profesionales de la salud entienden que la aplicación puede producir una respuesta correcta que es malinterpretada por el paciente. La hospitalidad pide preguntas razonables sobre la precisión: ¿Los pacientes reciben respuestas adecuadas; ¿Las mensajes que requieren atención clínica llegan a alguien a tiempo? La industria de la salud ofrece algunas respuestas útiles sobre cómo establecer la confianza en el producto; Un modelo de modelo no revisado llegó a la implementación. Los compradores deben pedir evidencia de esta estrategia de respuesta a incidentes, no solo la garantía de que el proveedor realiza postmortem; La revisión no está completa hasta que el cambio elegido por los revisores se implementa.
+    <link href="https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"/>
+    <summary>Nscale, una empresa británica de tecnología de la información, ha firmado contratos de $100 billion en el sector de inteligencia artificial. Sin embargo, la empresa está enfrentando dificultades financieras y ha detenido la construcción de su campus de inteligencia artificial en West Virginia. Nscale espera reanudar la construcción en el primer cuarto de 2027 una vez que se resuelva el problema de financiamiento. La empresa ha clasificado solo $6.4 billion de sus contratos como "activos". La empresa ha cancelado un contrato de $1.65 billion para adquirir una empresa de software. Nscale ha sido criticada por su falta de transparencia en su situación financiera. La empresa ha iniciado conversaciones con varias partes para encontrar financiamiento. La situación de Nscale ha generado preocupación en el mercado de valores. La empresa ha sido clasificada como una de las empresas más prometedoras del sector de inteligencia artificial.
 
 Por qué importa:
-La industria de la salud puede ofrecer algunas respuestas útiles sobre cómo establecer la confianza en un producto, especialmente en lo que respecta a la gestión de la incertidumbre y la creación de programas de mensajes de pacientes. La hospitalidad pide preguntas razonables sobre la precisión, lo que sugiere que la industria de la salud está dispuesta a aprender de sus errores y mejorar continuamente.</summary>
-    <published>2026-12-09T11:44:13+00:00</published>
+Nscale ha sido una de las empresas más prometedoras del sector de inteligencia artificial, con contratos de $100 billion en el bolsillo; Sin embargo, la empresa está enfrentando dificultades financieras y ha detenido la construcción de su campus de inteligencia artificial en West Virginia. La empresa ha sido criticada por su falta de transparencia en su situación financiera, lo que ha generado preocupación en el mercado de valores; La situación de Nscale ha sido comparada con la de otras empresas del sector que también están enfrentando dificultades financieras.</summary>
+    <published>2026-12-11T12:42:27+00:00</published>
   </entry>
   <entry>
-    <id>https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/</id>
-    <title>[Data Science] Análisis del texto del Hansard muestra cómo cambió la "representación" entre 1830 y 1928</title>
-    <updated>2026-12-10T13:20:59.155088+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html</id>
+    <title>[Economía] El Congreso de los Estados Unidos avanza una resolución para detener la guerra con Irán mientras se acerca una paralización del gobierno</title>
+    <updated>2026-12-11T14:18:21.768019+00:00</updated>
     <author>
-      <name>Towards Data Science</name>
+      <name>US Top News and Analysis</name>
     </author>
-    <link href="https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/"/>
-    <summary>En el análisis del texto del Hansard, se observa que el término "representación" apareció 694 veces por millón de tokens en 1831, y su frecuencia disminuyó en 1918-1928. La palabra "proportional" apareció 36 veces por 1.000 tokens en 1909-1917, y su frecuencia aumentó en 1918-1928. El modelo de análisis seleccionó un segmento único cuando se limitó a años que capturaban al menos el 80% o el 90% de las fechas de la cámara. La brecha estimada dependía de los años que se incluían en el modelo. La comparación de períodos varios decenios aparte mostró los cambios en la representación. Las mujeres aparecieron más a menudo y las palabras "proportional" y "borrador" se volvieron prominentes. La evidencia de un punto específico de cambio fue más débil. La normalización por el tamaño de texto ayudó a comparar años de diferentes tamaños. La verificación de lo que contenía el archivo era tan importante como decidir qué contar. El análisis también mostró que la representación cambió en diferentes
+    <link href="https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html"/>
+    <summary>El Congreso de los Estados Unidos aprobó una resolución que obliga al presidente Donald Trump a retirar a las fuerzas estadounidenses involucradas en hostilidades con Irán, a menos que el Congreso autorice su despliegue. La resolución pasó con 213 votos a favor y 208 en contra, con 209 demócratas y cuatro republicanos que se unieron a la mayoría. La Casa Blanca ha opuesto la resolución, argumentando que existe un riesgo inmediato y material para las fuerzas estadounidenses y sus misiones. El presidente Trump ha expresado que el país no puede retirar a sus tropas porque "estamos en el proceso de ganar la guerra con Irán". Los senadores demócratas han buscado una modificación en la resolución de financiamiento del gobierno para cortar el apoyo a la guerra, lo que podría llevar a una paralización del gobierno el sábado. La resolución define el "uso de fuerza" como cualquier operación militar o actividad estadounidense, incluyendo una bloqueada naval, y establece que la prohibición durará hasta que el Congreso autorice la guerra. El gobierno estadounidense se encuentra con una paralización del gobierno el sábado, mientras que el presidente Trump ha expresado su deseo de continuar la guerra con Irán. Los funcionarios iraníes han expresado su desconfianza hacia Washington y han advertido sobre la posibilidad de un ataque estadounidense.
 
 Por qué importa:
-s, como "boroughs and seats" y "property and qualification language"; La frecuencia de la palabra "representación" varió significativamente a lo largo del tiempo. CONTEXTO_ES: El análisis del texto del Hansard es importante porque nos permite entender cómo cambió la representación en el parlamento británico entre 1830 y 1928; Esto nos permite comprender mejor la evolución de la política y la sociedad en ese período.</summary>
-    <published>2026-12-09T12:00:00+00:00</published>
+La resolución es importante porque podría marcar un punto de inflexión en la política exterior de Estados Unidos con Irán. La paralización del gobierno el sábado podría tener consecuencias significativas para la economía y la seguridad nacional del país.</summary>
+    <published>2026-12-11T13:20:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html</id>
+    <title>[Economía] El precio del petróleo cayó más del 5% debido a las expectativas de una reducción de la tensión con Irán.</title>
+    <updated>2026-12-11T14:18:21.767984+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"/>
+    <summary>El precio del petróleo cayó más del 5% debido a las expectativas de una reducción de la tensión con Irán. Los precios de los futuros de petróleo se desinflaron debido a la aprobación de un gobierno minoritario en Israel; El U.S. House of Representatives aprobó una resolución para evitar la acción militar contra Irán sin aprobación del Congreso. La resolución fue introducida por el republicano Thomas Massie y no tiene fuerza de ley. La aprobación del gobierno minoritario en Israel, liderado por Gadi Eisenkot, es visto como menos hirvista en cuanto a la conflictos con Irán. La resolución de la resolución de Massie se produce semanas antes de que el Congreso demócrata tome el poder el 3 de enero. Los líderes demócratas han prometido hacer que el fin del conflicto sea una prioridad. La tarifa de transporte de petróleo sigue siendo alta debido a la conflictos en el Medio Oriente. La tarifa de transporte de petróleo se desinfló en noviembre, pero sigue siendo cinco veces su promedio de 2025. La industria espera que la tarifa de transporte de petróleo se desinfló gradualmente, pero sigue siendo alta debido a los riesgos asociados con el paso del Estrecho de Hormuz y las restricciones al flota de Irán.
+
+Por qué importa:
+La aprobación de un gobierno minoritario en Israel, liderado por Gadi Eisenkot, es vista como menos hirvista en cuanto a la conflictos con Irán; La resolución del U.S. House of Representatives para evitar la acción militar contra Irán sin aprobación del Congreso es un paso importante hacia una reducción de la tensión con Irán.</summary>
+    <published>2026-12-11T13:57:11+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html</id>
+    <title>[Economía] ban de trading de acciones de funcionarios gubernamentales es prioridad para el Congreso</title>
+    <updated>2026-12-11T14:18:21.767949+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html"/>
+    <summary>En un signo inusual de la actitud política de América, la opinión pública considera que el ban de trading de acciones de funcionarios gubernamentales es la cuestión más importante para el Congreso. Según el último sondeo CNBC All-America Economic Survey, 48% de los votantes creen que debiera ser una prioridad para el nuevo Congreso. Este tema supera a otros prioridades como crecer la economía, reducir precios y terminar la guerra en Irán. El ban de trading de acciones de funcionarios gubernamentales es visto como una forma de abordar la corrupción, que es una preocupación creciente para la opinión pública. El 43% de los votantes considera que la administración Trump es su área de mayor preocupación en cuanto a corrupción. El ban de trading de acciones de funcionarios gubernamentales ha ganado tracción en el Congreso y más de 50 nuevos demócratas del Congreso han firmado una carta solicitando que la liderazgo demócrata adopte una regla que prohíba la propiedad de acciones. El presidente Trump ha visto su aprobación más baja que nunca en este sondeo, con solo 39% de aprobación. La opinión pública sobre la economía ha caído a su nivel más bajo desde que el país salió del pandemic en 2023. Solo el 18% de los votantes están optimistas sobre la economía a corto plazo, mientras que el 64% están pessimistas.
+
+Por qué importa:
+El ban de trading de acciones de funcionarios gubernamentales es una medida que busca abordar la corrupción y la percepción de que los políticos están beneficiándose de su poder para enriquecerse. La opinión pública está creciendo en su apoyo a esta medida, lo que sugiere que la corrupción es una preocupación creciente para la opinión pública.</summary>
+    <published>2026-12-11T14:01:23+00:00</published>
   </entry>
   <entry>
     <id>https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/</id>
     <title>[Data Science] Cómo desplegar una aplicación de ciencia de datos con Docker en AWS Fargate</title>
-    <updated>2026-12-10T13:20:59.155055+00:00</updated>
+    <updated>2026-12-11T14:18:21.767915+00:00</updated>
     <author>
       <name>Towards Data Science</name>
     </author>
@@ -139,7 +111,7 @@ La aplicación de ciencia de datos con Docker en AWS Fargate es importante porqu
   <entry>
     <id>https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide</id>
     <title>[Data Science] Guía práctica para ejecutar un agente de codificación en un entorno de seguridad de microVMs.</title>
-    <updated>2026-12-10T13:20:59.155021+00:00</updated>
+    <updated>2026-12-11T14:18:21.767880+00:00</updated>
     <author>
       <name>KDnuggets</name>
     </author>
@@ -153,7 +125,7 @@ La guía práctica para ejecutar un agente de codificación en un entorno de seg
   <entry>
     <id>https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/</id>
     <title>[Data Science] Agentes de inteligencia artificial fallidos: 8 silenciosos errores y el código que los arregló</title>
-    <updated>2026-12-10T13:20:59.154987+00:00</updated>
+    <updated>2026-12-11T14:18:21.767846+00:00</updated>
     <author>
       <name>Towards Data Science</name>
     </author>
@@ -167,7 +139,7 @@ Los silenciosos errores en los agentes de inteligencia artificial pueden tener c
   <entry>
     <id>https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations</id>
     <title>[Data Science] 7 Real-Time AI Models para Conversaciones de Voz Natural</title>
-    <updated>2026-12-10T13:20:59.154951+00:00</updated>
+    <updated>2026-12-11T14:18:21.767811+00:00</updated>
     <author>
       <name>KDnuggets</name>
     </author>
@@ -179,37 +151,37 @@ específico; CONTEXTO_ES: Los modelos de inteligencia artificial para conversaci
     <published>2026-12-10T13:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/</id>
-    <title>[Fórmula 1] ¿Por qué Lewis Hamilton se frustró en su última carrera de 2026?</title>
-    <updated>2026-12-10T13:20:59.154915+00:00</updated>
+    <id>https://www.oreilly.com/radar/audit-your-agent-files/</id>
+    <title>[Data Science] Audit Your Agent Files</title>
+    <updated>2026-12-11T14:18:21.767778+00:00</updated>
     <author>
-      <name>RaceFans</name>
+      <name>Radar</name>
     </author>
-    <link href="https://www.racefans.net/2026/12/08/how-am-i-so-unlucky-why-hamilton-was-so-frustrated-by-his-final-race-of-2026/"/>
-    <summary>Lewis Hamilton se frustró con su estrategia durante el Gran Premio de Abu Dhabi del 2026; Durante el último stint, Hamilton y Leclerc intercambiaron lugares tres veces. Si Hamilton hubiera estado 2.1 segundos más cerca de Lando Norris al final del carrera, podría haber ganado una posición del McLaren driver después de su penalización y terminado en el cuarto lugar en la clasificación. Al final del año, Hamilton se encontró en el quinto lugar; En el segundo carrera consecutiva, Hamilton perdió tiempo durante un período de Virtual Safety Car. En la carrera, Hamilton luchó por el agarre trasero desde el principio; Norris comenzó a presionar a Hamilton, y una vez que Hamilton comenzó a perder tiempo en la batalla con McLaren, Ferrari lo llamó a la pista. Hamilton salió de la pista detrás de Oliver Bearman; George Russell salió de la pista por delante de Hamilton, luego pasó a Isack Hadjar, quien se convirtió en el objetivo de Hamilton. Una vez que los conductores de McLaren entraron en la pista, Hamilton lideró la carrera en el lap 35, luego hizo su segundo parada de pitos. Desafortunadamente para Hamilton, el Virtual Safety Car se activó poco después de su parada de pitos, lo que permitió a Charles Leclerc hacer una parada rápida en el otro Ferrari y salir de la pista por delante de él. A pesar de tener buena velocidad en su segundo stint, Hamilton se sintió frustrado al descubrir que los líderes estaban muy lejos de su alcance al comenzar su último stint; Ferrari le dijo a Leclerc que lo dejara pasar, pero no pudo ganar terreno sobre los coches delanteros. Hamilton le permitió pasar a Leclerc, pero tres vueltas más tarde, cuando Norris y Russell, que estaban adelante, perdieron tiempo luchando entre sí, Hamilton repasó a su compañero de equipo. Hamilton cruzó la línea de meta siete segundos detrás de Norris; Si no le había permitido pasar a Leclerc, podría haber quedado lo suficientemente cerca para beneficiarse del penalización de cinco segundos de Norris:.
+    <link href="https://www.oreilly.com/radar/audit-your-agent-files/"/>
+    <summary>La investigación sugiere que los agentes de codificación necesitan ser auditados para asegurarse de que estén funcionando correctamente y no estén obsoletos. La configuración de un agente puede cambiar con el tiempo, lo que puede afectar su precisión y eficiencia. Los modelos y harnesses pueden agregar capacidades y mejorar la calidad del código, pero también pueden causar problemas de tokenización y calidad. Se recomienda revisar las habilidades y la configuración cada dos semanas o un mes, y ejecutar comandos "doctor" regularmente. La investigación también sugiere que la instrucción de valor puede caducar y que es importante archivar primero y codificar reglas en un test, un hook o una permiso. Un estudio encontró que la personalización no ayudó mucho, y que habilidades basadas en la historia de un desarrollador individual no fueron más útiles que habilidades basadas en la historia de alguien más.
 
 Por qué importa:
-La frustración de Hamilton se debe en parte a que su estrategia no fue la adecuada, ya que no pudo aprovechar la penalización de Norris para ganar una posición. La importancia de esta carrera para Hamilton se debe a que es su última carrera de 2026 y su posición en la clasificación.</summary>
-    <published>2026-12-08T11:07:27+00:00</published>
+Es importante auditar los agentes de codificación para asegurarse de que estén funcionando correctamente y no estén obsoletos, ya que la configuración de un agente puede cambiar con el tiempo y afectar su precisión y eficiencia.</summary>
+    <published>2026-12-11T11:50:44+00:00</published>
   </entry>
   <entry>
-    <id>https://www.f1technical.net/news/29659</id>
-    <title>[Fórmula 1] El cambio inesperado de Aston Martin después de la temporada de Abu Dhabi</title>
-    <updated>2026-12-10T13:20:59.154877+00:00</updated>
+    <id>https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/</id>
+    <title>[Data Science] DuckDB Scales vs. Athena v3 en 316 GB de TPC-DS Parquet, Probado</title>
+    <updated>2026-12-11T14:18:21.767741+00:00</updated>
     <author>
-      <name>F1Technical.net . Motorsport news</name>
+      <name>Towards Data Science</name>
     </author>
-    <link href="https://www.f1technical.net/news/29659"/>
-    <summary>Mike Krack ha dejado Aston Martin después de la conclusión de la temporada de 2026 de Fórmula 1, marcando el final de un período de cinco años con la equipe; Krack, ingeniero luxemburgués, dejó su cargo como Jefe de la pista después de haber ocupado el puesto de Principal de equipo durante un período de gran éxito para la equipo. Krack se unió a Aston Martin en enero de 2022 y, después de trabajar con BMW, Sauber y Porsche, se encargó de impulsar la ambición del equipo para establecerse entre las equipos de Fórmula 1 de vanguardia. En su primer año, Aston Martin logró un gran paso adelante, con Fernando Alonso consiguiendo ocho pódiums en las primeras etapas de la temporada. El equipo terminó quinto en la clasificación de constructores con 280 puntos, una mejora significativa en comparación con sus campañas anteriores; Sin embargo, el equipo no pudo mantener ese ritmo en las siguientes temporadas, y su puntuación cayó drásticamente a 94 en 2024. Krack dejó su cargo como Principal de equipo para convertirse en Jefe de la pista, y Andy Cowell asumió el puesto; Luego, Adrian Newey se convirtió en Principal de equipo, pero Krack siguió liderando las operaciones de la pista del equipo. La temporada de 2026 fue particularmente desafiante para Aston Martin, con su nueva alianza técnica con Honda fallando a los expectativas, y el equipo logró solo siete puntos en la temporada. Krack anunció su partida en un video publicado en redes sociales, agradeciendo a los miembros del equipo por su apoyo durante los últimos cinco años; "La temporada de 2026 ha terminado; Teníamos ambos coches en la meta, lo cual fue muy bueno; También marca el final para mí con el equipo después de cinco años", dijo. "Tuve un año muy bueno con el equipo, con muchos buenos resultados, y también aprendí muchas lecciones duras; Solo quiero agradecer a todos por cinco años, por el apoyo y la energía que siempre tuvimos. " Krack también deseó suerte al equipo y a sus socios, y dijo que seguiría siguiendo el progreso del equipo, aunque ya no estuviera parte de su organización. "Deseo al equipo y a todos sus socios mucho éxito en los años que vienen; Cambiaré de equipo; Cambiaré a ser fanático también, y estaré el primero en aplaudir cuando el equipo verde tenga éxito", dijo.
+    <link href="https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/"/>
+    <summary>Amazon ha lanzado DuckDB Scales, una función distribuida para escalar SQL workloads en Athena a múltiples nodos de trabajo. El artículo prueba esta función mediante pruebas con un conjunto de datos sintético derivado de TPC-DS. Se ejecutaron 5 consultas validadas y provisionadas de Athena, todas con una asignación de 16 DPUs. Se compararon los resultados de la función DuckDB Scales con el motor de consultas de Athena v3 en dos conjuntos de datos: uno pequeño y uno grande. El artículo utiliza un conjunto de datos de 250.000 filas de Parquet para probar la función. Se crearon dos perfiles de AWS CLI y se ejecutaron cuatro consultas utilizando DuckDB y Athena v3 respectivamente. Se verificó que la reserva de capacidad se cancelara después de la ejecución de las consultas. El artículo también verifica el uso de DPUs en DuckDB y el uso de una reserva de capacidad en Athena v3.
 
 Por qué importa:
-Krack dejó su cargo como Jefe de la pista después de que Aston Martin no pudiera mantener su ritmo en las siguientes temporadas.</summary>
-    <published>2026-12-08T12:18:25+00:00</published>
+La función DuckDB Scales es importante porque permite a AWS escalar SQL workloads en Athena a múltiples nodos de trabajo, lo que puede mejorar la escalabilidad y la rendimiento de las consultas.</summary>
+    <published>2026-12-11T14:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.f1technical.net/news/29660</id>
     <title>[Fórmula 1] ¿Qué aprendimos del testo pós-entrenamiento de Abu Dhabi?</title>
-    <updated>2026-12-10T13:20:59.154840+00:00</updated>
+    <updated>2026-12-11T14:18:21.767585+00:00</updated>
     <author>
       <name>F1Technical.net . Motorsport news</name>
     </author>
@@ -223,7 +195,7 @@ El testo pós-entrenamiento de Abu Dhabi es una prueba tradicional que se lleva 
   <entry>
     <id>https://www.racefans.net/2026/12/09/fia-to-hear-mclarens-request-to-review-norriss-penalty-on-friday/</id>
     <title>[Fórmula 1] FIA escuchará la solicitud de McLaren para revisar la penalización de Norris</title>
-    <updated>2026-12-10T13:20:59.154765+00:00</updated>
+    <updated>2026-12-11T14:18:21.767550+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -237,7 +209,7 @@ La penalización de Norris tuvo un impacto significativo en el resultado del cam
   <entry>
     <id>https://www.racefans.net/2026/12/10/verstappen-has-now-won-as-many-grands-prix-as-the-first-seven-world-champions-combined/</id>
     <title>[Fórmula 1] Max Verstappen ha igualado el récord de victorias de los primeros siete campeones mundiales de F1</title>
-    <updated>2026-12-10T13:20:59.154730+00:00</updated>
+    <updated>2026-12-11T14:18:21.767517+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -251,7 +223,7 @@ La victoria de Verstappen en el Gran Premio de Abu Dhabi fue un momento importan
   <entry>
     <id>https://www.racefans.net/2026/12/10/fia-confirms-new-power-units-for-2030-will-feature-100kw-overtake-mode/</id>
     <title>[Fórmula 1] FIA confirma nuevos unidades de potencia para 2030 con Modo de Overtake de 100kW</title>
-    <updated>2026-12-10T13:20:59.154694+00:00</updated>
+    <updated>2026-12-11T14:18:21.767483+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -263,79 +235,23 @@ Estas nuevas reglas buscan equilibrar la tecnología y la habilidad del conducto
     <published>2026-12-10T11:39:20+00:00</published>
   </entry>
   <entry>
-    <id>https://www.theverge.com/tech/1049200/tech-expensive-price-hikes</id>
-    <title>[Tecnología] Oof, tech really got expensive this year</title>
-    <updated>2026-12-10T13:20:59.154657+00:00</updated>
+    <id>https://www.f1technical.net/news/29661</id>
+    <title>[Fórmula 1] Wheatley appointed Aston Martin Team Principal as Adrian Newey reshapes leadership structure</title>
+    <updated>2026-12-11T14:18:21.767446+00:00</updated>
     <author>
-      <name>The Verge</name>
+      <name>F1Technical.net . Motorsport news</name>
     </author>
-    <link href="https://www.theverge.com/tech/1049200/tech-expensive-price-hikes"/>
-    <summary>En 2026, el Mac Mini se convirtió en un producto muy codiciado debido a su precio asequible. Sin embargo, gracias a RAMaggedon, ese precio se ha disparado. Apple aumentó el precio del Mac Mini en varias ocasiones, pasando de $599 a $899. Esto es solo un ejemplo de cómo las empresas tecnológicas han aumentado los precios de sus productos en 2026. La crisis de memoria y almacenamiento ha obligado a las empresas a revaluar sus precios, lo que ha llevado a una mayor incertidumbre en el mercado. En general, el costo de la tecnología ha aumentado significativamente en 2026.
+    <link href="https://www.f1technical.net/news/29661"/>
+    <summary>Aston Martin ha nombrado a Jonathan Wheatley como su nuevo Team Principal, quien asumirá el puesto el 1 de enero de 2027. Wheatley, ex director de Audi F1, se une a la organización después de una extensa carrera en F1, donde ha ocupado puestos de liderazgo en varias organizaciones ganadoras de campeonatos. Su experiencia en la gestión de operaciones de carreras y la construcción de equipos exitosos se espera que fortalezca la estructura deportiva y operativa de Aston Martin. Wheatley liderará el equipo en la pista, supervisando las operaciones de carreras y el rendimiento, mientras garantiza que la organización funcione a su máximo nivel durante los finales de semana de carreras. La designación también marca un reencuentro entre Wheatley y Newey, quienes trabajaron juntos durante casi dos décadas en Red Bull Racing; Aston Martin busca combinar su experiencia para que la organización continúe su ambición de convertirse en un contendiente regular de campeonatos. Enricó Cardile ha sido promovido a Director de Desempeño y Técnico, mientras que Wheatley y Cardile reportarán directamente a Newey, quien mantiene su posición como Director Técnico; Newey asumió el puesto de Team Principal durante un período de transición en el desarrollo de la organización. Su salida del puesto permitirá que se centre en la dirección técnica y el desarrollo estratégico a largo plazo de Aston Martin, trabajando en colaboración con el Presidente Ejecutivo Lawrence Stroll. Stroll describió las designaciones como un paso importante hacia la creación de la estructura de liderazgo necesaria para lograr las ambiciones a largo plazo de la organización. Wheatley ha expresado confianza en la organización y su potencial, y ha destacado su enfoque en crear un ambiente que permita maximizar el rendimiento en cada carrera. Enricó Cardile ha expresado su confianza en sus capacidades y ha destacado su conocimiento de la organización como un factor clave para su éxito en el nuevo puesto.
 
 Por qué importa:
-La crisis de memoria y almacenamiento ha sido un factor clave en la aumento de los precios de la tecnología en 2026; Las empresas tecnológicas han tenido que aumentar los precios de sus productos debido a los altos costos de producción. Esto ha llevado a una mayor incertidumbre en el mercado, ya que las empresas no saben cuándo y cuánto aumentarán los precios; La situación es especialmente preocupante para aquellos que buscan comprar nuevos productos, ya que el costo de la tecnología ha aumentado significativamente en 2026.</summary>
-    <published>2026-12-09T12:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wired.com/story/best-motorola-phones/</id>
-    <title>[Tecnología] El mejor Motorola, desde el Signature 27 hasta el Razr (2026)</title>
-    <updated>2026-12-10T13:20:59.154619+00:00</updated>
-    <author>
-      <name>Gear Latest</name>
-    </author>
-    <link href="https://www.wired.com/story/best-motorola-phones/"/>
-    <summary>El Motorola Signature 27 es un teléfono con un display de 6.8 pulgadas con tecnología OLED Duo, un procesador Qualcomm Snapdragon 8 Elite Extreme Gen 6 con 12 GB de RAM y 512 GB de almacenamiento, y una batería de 7.000 mAh que puede durar dos días de uso promedio. El teléfono tiene una cámara principal de 50 MP, una cámara telefotográfica de 200 MP y una cámara ultranueva de 50 MP. El Motorola Signature 27 tiene un sistema de software que ofrece siete años de actualizaciones y compatibilidad con los tres principales redes de telefonía móvil. El teléfono tiene un diseño único con un acabado de tela inspirado en la Pantone Capulet Olive y un marco de aluminio y cerámica. El Motorola Signature 27 tiene un precio de $1.600, aunque se espera que caiga en precio en el futuro. El Razr 2026 tiene un procesador MediaTek Dimensity 7450X con 8 GB de RAM y una batería de 4.800 mAh. El Moto G Stylus 2026 tiene un procesador Qualcomm Snapdragon 6 Gen 3 con 8 GB de RAM y una batería de 5.200 mAh. El Moto G Power 2026 tiene un procesador MediaTek Dimensity 6300 con 8 GB de RAM y una batería de 5.000 mAh. El Moto G Power 2026 tiene un sistema operativo Android 16 y un diseño de plástico con una textura de cuero falso.
-
-Por qué importa:
-El Motorola es una marca de teléfonos móviles que ofrece una variedad de modelos con características avanzadas. La inclusión de varios modelos en la lista sugiere que el lector está interesado en explorar las opciones disponibles en el mercado.</summary>
-    <published>2026-12-09T12:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/</id>
-    <title>[Tecnología] Layoffs en Spotify</title>
-    <updated>2026-12-10T13:20:59.154573+00:00</updated>
-    <author>
-      <name>TechCrunch</name>
-    </author>
-    <link href="https://techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise/"/>
-    <summary>Spotify ha anunciado la eliminación de 400 empleados, un 5% de su fuerza laboral, como parte de un amplio ejercicio de reestructuración para moverse más rápido y reducir costos. La empresa también está reorganizando su estructura de liderazgo y haciendo cambios en sus operaciones internacionales, lo que podría afectar a 250 empleados al año siguiente, dependiendo de las regulaciones locales. La empresa no mencionó específicamente la inteligencia artificial en su comunicado sobre los cortes de personal, en lugar de mencionar que la industria está experimentando "su mayor cambio desde la piratería y el movimiento a móviles". Los cortes de personal afectarán divisiones como Global Units, Experience, Platform, Subscripciones y Publicidad. La empresa ha anunciado la formación de un equipo pequeño para pensar en la estrategia a largo plazo, liderado por los co-CEOs Alex Norström y Gustav Söderström. Spotify también ha anunciado la eliminación de su oficina en los Países Bajos y la reducción de su fuerza de ingeniería en Alemania, con el objetivo de concentrar equipos en sus centros en Estocolmo, Londres, São Paulo, Nueva York, Singapur y Los Ángeles. La empresa también está actualizando su política de trabajo remoto, aunque no especificó si eso implicaría requerir a los empleados trabajar más a menudo de sus oficinas. La empresa tiene más de 788 millones de usuarios activos y más de 306 millones de suscriptores pagadores, y ha reportado ingresos de casi €5 mil millones (alrededor de $5.6 mil millones) en el último trimestre.
-
-Por qué importa:
-La reestructuración de Spotify es importante porque afectará directamente a los empleados que perderán sus puestos y a la empresa en general, que busca reducir costos y mejorar su eficiencia. La empresa también está buscando aprovechar la tendencia creciente de la inteligencia artificial y su potencial para cambiar la forma en que las personas consumen música y podcasts.</summary>
-    <published>2026-12-09T12:15:01+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/</id>
-    <title>[Tecnología] Estas organizaciones están aplicando AI a soluciones climáticas y de naturaleza</title>
-    <updated>2026-12-10T13:20:59.154534+00:00</updated>
-    <author>
-      <name>Technology</name>
-    </author>
-    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"/>
-    <summary>Dieciséis equipos en el programa inaugural de Google DeepMind Accelerator: AI for the Planet presentaron sus resultados en Demo Day en Singapur. Estas organizaciones están utilizando modelos como AlphaFold y Gemini para ayudar a los agricultores a aumentar las producciones de cultivos, monitorear los bosques y proteger la vida silvestre. Los proyectos ya han ayudado a reducir el uso de fertilizantes químicos, la contaminación del aire y la protección de hábitats sensibles. En los últimos 12 semanas, 16 startups, organizaciones sin fines de lucro y equipos de investigación de Asia-Pacífico han utilizado la inteligencia artificial para abordar desafíos climáticos, agrícolas y de conservación urgentes. En Demo Day en Singapur, que se transmite en vivo, presentan los resultados de sus proyectos. A través del programa inaugural de Google DeepMind Accelerator: AI for the Planet, estos equipos han recibido mentoría práctica de investigadores de Google DeepMind y han utilizado modelos como AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch y Gemini. Los proyectos ya están funcionando en pruebas de campo o producción. Se presentan los resultados de seis de ellos.
-
-Por qué importa:
-Estos equipos están demostrando lo que es posible cuando la experiencia local se combina con las herramientas de inteligencia artificial adecuadas y la mentoría. En la región, estos 16 equipos están demostrando lo que es posible cuando la experiencia local se combina con las herramientas de inteligencia artificial adecuadas y la mentoría.</summary>
-    <published>2026-12-10T02:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://gizmodo.com/gifts-for-the-zero-waste-enthusiast-2000838004</id>
-    <title>[Tecnología] Regalos para el entusiasta de la vida sin residuos</title>
-    <updated>2026-12-10T13:20:59.154497+00:00</updated>
-    <author>
-      <name>Gizmodo</name>
-    </author>
-    <link href="https://gizmodo.com/gifts-for-the-zero-waste-enthusiast-2000838004"/>
-    <summary>Gizmodo ha compilado una lista de regalos para el entusiasta de la vida sin residuos. Los productos están diseñados para reemplazar los artículos de uso único que llenan nuestras vidas y nuestros contenedores de basura. También ayudan a reducir la cantidad de residuos de alimentos, lo cual es clave para reducir las emisiones de gases de efecto invernadero de los vertederos. El Owalla FreeSip es una botella de agua reutilizable que mantiene el agua fría durante horas; Las bolsas de plástico reutilizables son una alternativa a las bolsas de plástico que se desgastan con el uso. El kit de limpieza de Blueland es una excelente opción para dar un giro sostenible a la rutina de limpieza. Los bolas de secado de lana son una excelente alternativa a las hojas de secado de plástico; Los paños de tela de lana son una excelente opción para reemplazar las toallas de papel. El kit de conservación de alimentos VEVOR es una excelente opción para reducir la cantidad de residuos de alimentos. Las bolsas de produce reutilizables son una excelente opción para reducir la cantidad de plástico utilizado en el supermercado. El cuchillo de seguridad de doble filo es una excelente opción para reducir la cantidad de plástico utilizado en la higiene personal. El kit de utensilios es una excelente opción para reducir la cantidad de plástico utilizado en la vida diaria.
-
-Por qué importa:
-Los regalos para el entusiasta de la vida sin residuos son una excelente opción para aquellos que buscan reducir su impacto ambiental. Al elegir regalos sostenibles, podemos ayudar a reducir la cantidad de residuos que se generan en nuestro día a día.</summary>
-    <published>2026-12-10T12:30:41+00:00</published>
+La designación de Wheatley como Team Principal es importante porque marca un paso importante hacia la creación de la estructura de liderazgo necesaria para lograr las ambiciones a largo plazo de Aston Martin.</summary>
+    <published>2026-12-10T21:15:55+00:00</published>
   </entry>
   <entry>
     <id>https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/</id>
     <title>[Tecnología] Sistemas de inmigración gubernamentales alrededor del mundo expusieron millones de personas' pasaportes y datos de viaje</title>
-    <updated>2026-12-10T13:20:59.154454+00:00</updated>
+    <updated>2026-12-11T14:18:21.767401+00:00</updated>
     <author>
       <name>TechCrunch</name>
     </author>
@@ -347,23 +263,79 @@ Estos sistemas de inmigración gubernamentales alrededor del mundo expusieron da
     <published>2026-12-10T13:00:08+00:00</published>
   </entry>
   <entry>
-    <id>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</id>
-    <title>[Programación] Meet Maturing Design Systems, A Brand-New Smashing Book</title>
-    <updated>2026-12-10T13:20:59.154417+00:00</updated>
+    <id>https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/</id>
+    <title>[Tecnología] AI agent Instinct se desplaza a su propio app antes de la eliminación de WhatsApp</title>
+    <updated>2026-12-11T14:18:21.767367+00:00</updated>
     <author>
-      <name>Articles on Smashing Magazine — For Web Designers And Developers</name>
+      <name>TechCrunch</name>
     </author>
-    <link href="https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/"/>
-    <summary>El libro "Maturing Design Systems" de Ben Callahan es una guía práctica para equipos que trabajan en sistemas de diseño. El libro se centra en la cultura y los procesos que dan forma y maduran el sistema, en lugar de solo en la parte técnica. El autor ofrece mental models y un marco de madurez para ayudar a los equipos a entender dónde están, dónde están dirigidos y cómo construir un programa de diseño sostenible y centrado en los usuarios. El libro se divide en cuatro etapas de madurez y ofrece consejos prácticos para superar los desafíos en cada etapa. El libro es una herramienta valiosa para cualquier equipo que busque mejorar su sistema de diseño y lograr un impacto duradero. El libro está disponible en formato impreso y digital, y los primeros 149 compradores de la edición impresa tendrán su nombre incluido en el libro como agradecimiento. El libro es una excelente referencia para cualquier equipo que busque mejorar su sistema de diseño y lograr un impacto duradero.
+    <link href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"/>
+    <summary>El CEO de Instinct, Noah Shinn, anunció que su agente personal seguirá disponible en WhatsApp en Europa, Brasil y Turquía, donde los reguladores han impuesto restricciones para evitar que Meta bloquee a los competidores. Instinct lanzó su agente en el RCS en los Estados Unidos y planea expandir el servicio a otros países. El agente también está disponible en otras plataformas de mensajería, como Telegram y Signal. Meta ha establecido restricciones para la utilización de los asistentes personales en WhatsApp, pero Instinct seguirá disponible en esas regiones. El CEO de Twin, Hugo Mercier, también recibió una notificación de Meta para eliminar su agente del chat, lo que lo convierte en el primer caso. Reguladores pueden ver la decisión de Meta como anticompetitiva.
 
 Por qué importa:
-El libro "Maturing Design Systems" de Ben Callahan es una guía práctica para equipos que trabajan en sistemas de diseño; El autor ofrece una perspectiva profunda sobre la cultura y los procesos que dan forma y maduran el sistema, en lugar de solo enfocarse en la parte técnica. El libro es una herramienta valiosa para cualquier equipo que busque mejorar su sistema de diseño y lograr un impacto duradero.</summary>
-    <published>2026-12-09T11:00:00+00:00</published>
+La decisión de Meta de bloquear a los asistentes personales en WhatsApp puede generar preocupación sobre la competencia y la regulación en el sector de la inteligencia artificial.</summary>
+    <published>2026-12-11T07:41:20+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang</id>
+    <title>[Tecnología] Elizabeth Warren se prepara para afilar sus cuchillos en la industria del AI</title>
+    <updated>2026-12-11T14:18:21.767329+00:00</updated>
+    <author>
+      <name>The Verge</name>
+    </author>
+    <link href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"/>
+    <summary>La senadora estadounidense Elizabeth Warren (D-MA) está dispuesta a utilizar su poder como presidenta de la Comisión de Banca del Senado para controlar el desarrollo de la inteligencia artificial (IA), incluso si eso significa amenazar a los ejecutivos con prisión. Warren ha anunciado sus prioridades para regular la IA, incluyendo la creación de un nuevo regulador y la implementación de medidas de seguridad estrictas. También ha expresado su deseo de que los ejecutivos de las empresas de tecnología sean sancionados por las consecuencias de sus acciones. Warren ha dicho que no puede confiar en las declaraciones de los ejecutivos de las empresas de tecnología, y que es necesario que el gobierno tome medidas para regular la industria. La senadora ha anunciado planes para investigar a Nvidia y otros ejecutivos de la industria de la IA; Warren ha dicho que la industria de la IA es un problema grave que requiere una regulación estricta. La senadora ha expresado su deseo de que se realicen pruebas y se investiguen a los ejecutivos de las empresas de tecnología. Warren ha dicho que la regulación de la IA es un tema importante que requiere la atención del gobierno; La senadora ha anunciado planes para trabajar con la Comisión de Banca del Senado para regular la industria de la IA. Warren ha dicho que la regulación de la IA es un tema que requiere la cooperación de todos los sectores de la sociedad. La senadora ha expresado su deseo de que se realicen pruebas y se investiguen a los ejecutivos de las empresas de tecnología. Warren ha dicho que la regulación de la IA es un tema importante que requiere la atención del gobierno; La senadora ha anunciado planes para trabajar con la Comisión de Banca del Senado para regular la industria de la IA.
+
+Por qué importa:
+La industria de la inteligencia artificial (IA) es un tema cada vez más importante en la política estadounidense; La senadora Elizabeth Warren (D-MA) está dispuesta a utilizar su poder para regular la industria y proteger a los ciudadanos. Warren ha expresado su deseo de que se realicen pruebas y se investiguen a los ejecutivos de las empresas de tecnología; La regulación de la IA es un tema importante que requiere la atención del gobierno; La senadora ha anunciado planes para trabajar con la Comisión de Banca del Senado para regular la industria de la IA.</summary>
+    <published>2026-12-11T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</id>
+    <title>[Tecnología] Meta’s Muse Charm es un poco demasiado cutre</title>
+    <updated>2026-12-11T14:18:21.767287+00:00</updated>
+    <author>
+      <name>The Verge</name>
+    </author>
+    <link href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"/>
+    <summary>El Muse Charm es un dispositivo pequeño diseñado para ejecutar una sola aplicación: Meta’s Muse agent. Aunque tiene una pantalla OLED de 2 pulgadas y cámaras en ambos lados, no hace muchas de las cosas que utiliza un reloj inteligente, como recibir notificaciones cuando el teléfono está en otro lugar. El dispositivo tiene una conexión Wi-Fi y datos celulares, incluyendo un año de datos gratis con Verizon. Sin embargo, el autor de la crítica no puede encontrar una razón para usarlo en lugar de su teléfono, ya que es lento y tiene problemas de conexión. A pesar de esto, el dispositivo puede ser útil para ciertas tareas, como mantener un ojo en el correo electrónico o recordar citas. El Muse Charm no es una solución para dejar el teléfono atrás, ya que no puede realizar tareas básicas como enviar mensajes de texto o utilizar aplicaciones de terceros.
+
+Por qué importa:
+El Muse Charm es parte de la estrategia de Meta para promocionar su aplicación de inteligencia artificial, Muse. El dispositivo está diseñado para ser una herramienta de asistencia personalizada y amigable, pero su limitación en términos de funcionalidades y conectividad lo convierte en una solución poco práctica para muchas personas.</summary>
+    <published>2026-12-11T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://gizmodo.com/millions-locked-out-of-retirement-plans-as-principal-outage-stretches-into-second-week-2000851700</id>
+    <title>[Tecnología] Millones de empleados quedan fuera de sus planes de jubilación debido a una principal falla que se extiende a la segunda semana</title>
+    <updated>2026-12-11T14:18:21.767203+00:00</updated>
+    <author>
+      <name>Gizmodo</name>
+    </author>
+    <link href="https://gizmodo.com/millions-locked-out-of-retirement-plans-as-principal-outage-stretches-into-second-week-2000851700"/>
+    <summary>Millones de empleados de empresas como American Express y McCormick &amp; Co. siguen sin poder acceder a sus planes de jubilación debido a restricciones que la Principal Financial Group estableció poco después de un incidente el 2 de diciembre, sin explicar aún por qué. La empresa ha perdido más de $1.2 mil millones en valor de mercado desde que comenzaron las interrupciones. Principal Financial Group maneja $785 mil millones en activos y tiene 83 millones de clientes, incluyendo "millones" que no pueden acceder a sus 401(k). La empresa inicialmente dijo que había identificado "actividad sospechosa" en su entorno tecnológico y había desactivado los sistemas de cliente "por precaución" para proteger la información y los cuentas. La empresa no ha proporcionado una fecha para la restauración de los servicios. Dos clientes de la empresa han presentado una demanda colectiva contra una subsidiaria de la empresa en el Tribunal de Distrito de Iowa. Un cliente afirmó que tuvo que pedir prestado dinero para cubrir costos, mientras que otro dijo que sus fondos estaban atrapados en una opción de dinero y perdieron valor como resultado.
+
+Por qué importa:
+La falla de la Principal Financial Group afecta a millones de empleados que no pueden acceder a sus planes de jubilación, lo que genera preocupación sobre la seguridad de sus cuentas y la pérdida de valor de sus inversiones. La empresa ha estado trabajando para restaurar los servicios, pero ha priorizado la seguridad sobre la velocidad.</summary>
+    <published>2026-12-11T13:00:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.engadget.com/2343173/boox-palma-3-review/</id>
+    <title>[Tecnología] Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility</title>
+    <updated>2026-12-11T14:18:21.767167+00:00</updated>
+    <author>
+      <name>Engadget - Technology News &amp; Expert Reviews</name>
+    </author>
+    <link href="https://www.engadget.com/2343173/boox-palma-3-review/"/>
+    <summary>El Boox Palma 3 es un reproductor de libros electrónicos de tamaño de teléfono con una pantalla de 6.13 pulgadas y una resolución de 300 dpi. El dispositivo cuenta con un procesador de 2.9GHz, 4nm octa-core que proporciona un aumento del 45% en la velocidad del procesador. El Palma 3 tiene un sistema de refresco dedicado (BSR) que mejora la velocidad de refresco. El dispositivo también cuenta con un estuche de pantalla con un diseño de tela de papel, un botón de poder con lectura de huellas dactilares para la autenticación segura y un estilus InSense Plus que soporta escritura, dibujo y anotaciones. El Palma 3 tiene un estilus InSense Plus con 4,096 niveles de sensibilidad de presión y reconocimiento de ángulo. El precio del Boox Palma 3 es de $340, lo que lo convierte en una opción más asequible que el Kindle Paperwhite, que cuesta alrededor de $150. El Palma 3 también tiene Android 16 y mejoras en el rendimiento y soporte para estilus. El dispositivo es una excelente opción para aquellos que buscan una experiencia de lectura de libros electrónicos con una pantalla grande y una variedad de funciones.
+
+Por qué importa:
+El Boox Palma 3 es una opción interesante para aquellos que buscan un reproductor de libros electrónicos con una pantalla grande y una variedad de funciones; La pantalla de 6.13 pulgadas con una resolución de 300 dpi ofrece una experiencia de lectura agradable, mientras que el sistema de refresco dedicado (BSR) mejora la velocidad de refresco. El estilus InSense Plus que soporta escritura, dibujo y anotaciones es una función útil que puede ser de gran ayuda para aquellos que buscan una experiencia de lectura más interactiva.</summary>
+    <published>2026-12-11T13:30:00+00:00</published>
   </entry>
   <entry>
     <id>https://dev.to/rolottr/how-a-mac-git-client-tells-whether-your-coding-agents-are-working-waiting-or-done-53</id>
     <title>[Programación] Un cliente de Git para Mac que determina el estado de los agentes de codificación</title>
-    <updated>2026-12-10T13:20:59.154379+00:00</updated>
+    <updated>2026-12-11T14:18:21.767130+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -377,7 +349,7 @@ Gita es una herramienta diseñada para ayudar a los desarrolladores a gestionar 
   <entry>
     <id>https://dev.to/arsentev/i-wanted-a-free-open-model-for-my-business-and-ended-up-training-my-own-imi</id>
     <title>[Programación] Un modelo de sentimiento financiero abierto y gratuito</title>
-    <updated>2026-12-10T13:20:59.154338+00:00</updated>
+    <updated>2026-12-11T14:18:21.767089+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -391,7 +363,7 @@ El modelo de sentimiento financiero abierto y gratuito es una innovación import
   <entry>
     <id>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</id>
     <title>[Programación] Informe de disponibilidad de GitHub en noviembre de 2026</title>
-    <updated>2026-12-10T13:20:59.154297+00:00</updated>
+    <updated>2026-12-11T14:18:21.767051+00:00</updated>
     <author>
       <name>The GitHub Blog</name>
     </author>
@@ -405,7 +377,7 @@ Es importante tener en cuenta que la disponibilidad de GitHub es crucial para su
   <entry>
     <id>https://dev.to/anujith_mk_c4e29c3caa17a/woocommerce-checkout-broken-how-to-find-the-cause-in-the-right-order-3icf</id>
     <title>[Programación] WooCommerce checkout broken? How to find the cause in the right order</title>
-    <updated>2026-12-10T13:20:59.154244+00:00</updated>
+    <updated>2026-12-11T14:18:21.767009+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -419,7 +391,7 @@ Este artículo se centra en ayudar a los dueños de tiendas de WooCommerce a sol
   <entry>
     <id>https://dev.to/overclock_now/hashicorp-suspends-hcp-terraform-after-intruders-breach-ci-systems-4ajm</id>
     <title>[Programación] HashiCorp Suspende HCP Terraform Después de Brecha de Acceso no Autorizado</title>
-    <updated>2026-12-10T13:20:59.154154+00:00</updated>
+    <updated>2026-12-11T14:18:21.766951+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -429,5 +401,19 @@ Este artículo se centra en ayudar a los dueños de tiendas de WooCommerce a sol
 Por qué importa:
 El incidente es importante porque afecta a las organizaciones que utilizan HCP Terraform para automatizar sus planes y almacenar archivos de estado. Los responsables de la seguridad deben estar atentos a las actualizaciones de HashiCorp para determinar cuándo los servicios de la nube pueden volver a funcionar de manera segura.</summary>
     <published>2026-12-10T12:58:40+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</id>
+    <title>[Programación] Incidente de seguridad en GitHub</title>
+    <updated>2026-12-11T14:18:21.766729+00:00</updated>
+    <author>
+      <name>The GitHub Blog</name>
+    </author>
+    <link href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"/>
+    <summary>En mayo de 2026, GitHub sufrió un ataque que utilizó un token de OAuth de un empleado para exfiltrar aproximadamente 4.300 repositorios internos y ejecutar workflows de GitHub Actions para obtener secretos. El ataque se limitó a la exfiltración de repositorios internos y la consulta de secretos, sin afectar los repositorios de los clientes. El incidente se consideró conteniido el 23 de mayo de 2026 y se notificaron a los clientes afectados en diciembre de 2026; Se revocaron y rotaron las credenciales potencialmente expuestas, incluyendo el token de OAuth y las claves GPG. Se informó a los clientes afectados que no necesitan tomar acción, a menos que hayan recibido una notificación de GitHub sobre el incidente; Se revocaron los credenciales y se removieron las aplicaciones de Slack afectadas para prevenir futuras accesiones. Se realizó un escaneo de credenciales y se identificaron vulnerabilidades en el código fuente para asegurar la seguridad de los repositorios; Se trató el código fuente copiado como expuesto y se escaneó los repositorios afectados con asistencia de código de escaneo AI. Se fortalecieron las defensas contra intentos de denegación de servicio, incluyendo una validación más estricta de la autorización de formato en el balancer de carga, la hardening del cache y la autenticación de tokens completas en la frontera. No se encontró evidencia de que el atacante accediera a datos en empresas de clientes, organizaciones o repositorios; Se contactó a los clientes afectados directamente y se encontró un pequeño número de información proporcionada por los clientes en repositorios internos de GitHub. Se implementó un listado de permisos y control de actualizaciones automáticas para extensiones de VS Code en dispositivos de empleados. Se está construyendo la revocación automática de tokens que muestran comportamiento anormal, como clonación en masa desde un nuevo lugar; Se está haciendo imposible eliminar el registro forense de un flujo de trabajo de GitHub Actions eliminando el flujo de trabajo. Se han pinchado a 1.950 repositorios internos a la versión completa SHAs de acciones de terceros, mediante una política desde el 10 de junio.
+
+Por qué importa:
+Este incidente de seguridad en GitHub es importante porque afecta la privacidad y seguridad de los repositorios internos de GitHub y de las credenciales de los empleados. La notificación de GitHub a los clientes afectados es crucial para garantizar que se tomen las medidas necesarias para proteger sus datos.</summary>
+    <published>2026-12-10T22:01:44+00:00</published>
   </entry>
 </feed>
