@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <id>https://perfect-feed.kawashiro.dev</id>
   <title>Perfect Feed — Noticias en Español</title>
-  <updated>2026-12-14T13:15:59.002602+00:00</updated>
+  <updated>2026-12-15T13:22:35.833336+00:00</updated>
   <author>
     <name>Perfect Feed</name>
   </author>
@@ -11,79 +11,9 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Noticias de tecnología, F1, data science y economía traducidas al español, con tasas de cambio de República Dominicana.</subtitle>
   <entry>
-    <id>https://www.cnbc.com/2026/12/11/government-shutdown-senate.html</id>
-    <title>[Economía] El Senado aprobó un bill de financiamiento, evitando un cierre del gobierno con horas de antemano</title>
-    <updated>2026-12-14T13:15:59.003750+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"/>
-    <summary>El Senado aprobó un bill de financiamiento el viernes, enviando la legislación al escritorio del presidente Donald Trump y evitando un cierre del gobierno con solo una semana para concluir el 119th Congress. El bill, que extenderá la mayoría de las subvenciones a los niveles actuales hasta el 19 de marzo, pasó con un voto de 82-14; Si no hubiera aprobado, el gobierno habría cerrado temporalmente. El senador Rick Scott, R-Fla., retiró su bloqueo después de hablar con el presidente Trump y el líder de la mayoría, John Thune, R-S.D. El presidente Trump también se manifestó a favor del bill de Scott, pero enfatizó que no debería retrasar la aprobación del bill de financiamiento. Los republicanos y los demócratas acordaron dejar de lado algunas prioridades legislativas. El bill de financiamiento no incluye una reauthorización del Acto de Autorización de la Defensa Nacional ni una nueva ley de agricultura. El líder de la minoría, Chuck Schumer, D-N.Y., dijo que los demócratas tomarán medidas para aprobar una resolución que acabe con la financiación militar en Irán. El Senado aprobó el bill de financiamiento, lo que pone fin a un enfrentamiento entre los republicanos del Senado y la Cámara de Representantes sobre prioridades legislativas. El presidente Trump envió el bill de financiamiento al escritorio del presidente Donald Trump y evitó un cierre del gobierno. El Senado aprobó el bill de financiamiento, lo que pone fin a un enfrentamiento entre los republicanos del Senado y la Cámara de Representantes sobre prioridades legislativas.
-
-Por qué importa:
-El Senado aprobó un bill de financiamiento para evitar un cierre del gobierno.</summary>
-    <published>2026-12-12T02:05:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html</id>
-    <title>[Economía] Finish it all up: Trump says U.S. could go on the 'offensive' against Iran</title>
-    <updated>2026-12-14T13:15:59.003710+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"/>
-    <summary>El presidente Donald Trump anunció que podría veto una propuesta de ley de defensa que incluye restricciones a las operaciones militares contra Irán, lo que podría llevar a una escalada de la guerra en el Medio Oriente. Trump dijo que podría ir "ofensiva" y "terminar todo" si se le impide hacerlo. La propuesta de ley fue aprobada por el Congreso con 213 votos a favor y 208 en contra, pero Trump dijo que no apoyaría la ley sin las restricciones. La situación en Irán se ha vuelto cada vez más tensa después de que el país lanzó misiles y drones contra una base militar estadounidense en Kuwait. La guerra en el Medio Oriente ha sido una fuente de tensión entre Estados Unidos e Irán durante meses, y la situación sigue siendo delicada. El presidente Trump también dijo que no apoyaría la ley sin las restricciones, lo que podría llevar a una escalada de la guerra. La situación en Irán se ha vuelto cada vez más tensa después de que el país lanzó misiles y drones contra una base militar estadounidense en Kuwait. La guerra en el Medio Oriente ha sido una fuente de tensión entre Estados Unidos e Irán durante meses, y la situación sigue siendo delicada. El presidente Trump también dijo que no apoyaría la ley sin las restricciones, lo que podría llevar a una escalada de la guerra.
-
-Por qué importa:
-La situación en Irán se ha vuelto cada vez más tensa después de que el país lanzó misiles y drones contra una base militar estadounidense en Kuwait. La guerra en el Medio Oriente ha sido una fuente de tensión entre Estados Unidos e Irán durante meses, y la situación sigue siendo delicada; El presidente Trump también dijo que no apoyaría la ley sin las restricciones, lo que podría llevar a una escalada de la guerra.</summary>
-    <published>2026-12-14T04:25:20+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html</id>
-    <title>[Economía] Nvidia debería hacer que el sector de los chips le favorezca y reducir sus previsiones de ingresos, dice analista</title>
-    <updated>2026-12-14T13:15:59.003639+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"/>
-    <summary>Nvidia podría ayudar a encontrar un fondo al índice de semiconductores de Filadelfia reduciendo sus previsiones de ingresos, según Aadil Ebrahim, jefe de equities de Klay Group; El SOX index, un indicador para las acciones de semiconductores, cerró viernes a 37% debajo de su pico de junio 22; Ebrahim dijo que las ganancias de semiconductores en 2027 "miren bien", pero la perspectiva para 2028 es "en riesgo en este momento". Reducir las previsiones de ingresos de Nvidia podría tener una reacción inicial negativa, pero argumenta que los inversores ya están poniendo precio en una crecimiento más lento; Las restricciones de exportación de EE; UU; son una razón por la que Nvidia debería reducir sus previsiones, según Ebrahim; Además, los fabricantes de semiconductores podrían evitar la venta a China a través de Southeast Asia. Las comentarios de Ebrahim vinieron después de que Nvidia dijera que planea alquilar, no vender, sistemas de chips de alta tecnología a "proveedores de nube regional"; Esto permitiría a Nvidia mantener la propiedad de los sistemas durante su ciclo de vida completo y verificar la identidad y ubicación de cada chip. Un analista de StoneX, Cody Acree, redujo el precio objetivo de Nvidia a $200, de $270, y estimó que $5 billion a $7 billion de la renta mensual de Nvidia, aproximadamente el 4.3% a 6% de su ingreso más reciente, podrían estar afectados. La reducción de las previsiones de ingresos de Nvidia podría tener un impacto neto de $24.6 billion, o 3.3%, en su ingreso fiscal de 2028, lo que reduciría el crecimiento del año a 70.2% de lo previsto. Esto podría elevar el ratio de precio a ganancias de Nvidia a 11 o 12; Ebrahim advirtió que podría tomar tiempo para que las acciones de Nvidia encuentren un piso y que la incertidumbre sobre la gestión de la empresa podría persistir en 2028. Nvidia reinstauró a su CEO Jensen Huang en noviembre, menos de dos semanas después de que se retirara; La empresa dijo en su último informe trimestral que una investigación independiente sobre la relación de Huang con un ejecutivo de Megaspeed de Singapur sigue en curso. La investigación también examina si se violaron las reglas de control de exportación, con la atención también extendida al papel del expresidente Donald Trump, quien alegó haber sido responsable de la reincorporación de Huang como CEO. Si las previsiones de ingresos de Nvidia se reducen a un crecimiento del 55% al 60% en 2027 y se mantienen en un crecimiento del 20% al 25% en 2028, dijo Ebrahim, la acción podría ofrecer una oportunidad para los inversores con un horizonte de dos años. Las acciones de Nvidia han casi eliminado todas las ganancias después de la reincorporación de Huang; La empresa cayó a un mínimo de $123.88 después de su salida, pero subió a un máximo de $165.05 el día en que regresó como CEO.
-
-Por qué importa:
-La reducción de las previsiones de ingresos de Nvidia podría tener un impacto significativo en el sector de los semiconductores, que ya está experimentando una crisis; El índice de semiconductores de Filadelfia ha caído un 37% desde su pico de junio 22, lo que sugiere que los inversores están volviendo a evaluar la situación. La reducción de las previsiones de ingresos de Nvidia podría ayudar a encontrar un fondo para el sector, pero también podría aumentar la incertidumbre y la volatilidad en el mercado.</summary>
-    <published>2026-12-14T06:49:05+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html</id>
-    <title>[Economía] Rio Tinto apuesta $4 mil millones en el crecimiento del cobre a pesar de las inquietudes por la inteligencia artificial</title>
-    <updated>2026-12-14T13:15:59.003605+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html"/>
-    <summary>Rio Tinto anunció planes para invertir $4 mil millones en proyectos de cobre en los próximos años, a pesar de las inquietudes sobre la demanda de cobre debido a la inteligencia artificial. El CEO, Simon Trott, dijo que la empresa tiene una larga historia y invierte capital que se recuperará en muchos años. Trott citó las previsiones de inversión de $1.5 mil millones en centros de datos para 2027 y dijo que el 70% de los materiales utilizados en los centros de datos son commodities que produce la empresa. Rio Tinto espera generar $10 mil millones en efectivo a través de la venta de activos y reducir su deuda neta a $10 mil millones. La empresa también planea devolver $2 mil millones a los accionistas en febrero. Trott dijo que la empresa está trabajando en proyectos de crecimiento de cobre que la llevarán a un nuevo capítulo. La empresa espera producir 890.000 a 980.000 toneladas de cobre en 2027, un aumento del 8% sobre la estimación de 2026. Rio Tinto también espera producir 1 mil millones de toneladas de cobre anualmente en 2030.
-
-Por qué importa:
-La empresa está trabajando para liberar capital y reducir su deuda, lo que le permitirá invertir en proyectos de crecimiento. La venta de activos y la reducción de la deuda neta son parte de la estrategia de la empresa para aumentar su liquidez y mejorar su posición financiera.</summary>
-    <published>2026-12-14T11:57:02+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html</id>
-    <title>[Economía] un outage en Meta afecta a Instagram, Facebook y WhatsApp</title>
-    <updated>2026-12-14T13:15:59.003570+00:00</updated>
-    <author>
-      <name>US Top News and Analysis</name>
-    </author>
-    <link href="https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html"/>
-    <summary>Meta 's servicios sufrieron interrupciones el lunes, con problemas reportados en sus plataformas de WhatsApp, Instagram y Facebook. Según el sitio web de seguimiento de fallos Downdetector, más de 180.000 informes de problemas con Instagram fueron vistos desde aproximadamente las 12 a.m. ET del lunes, mientras que hubo aproximadamente 40.000 informes de problemas para Facebook. Los problemas afectaron a WhatsApp y al agente de inteligencia artificial Meta, Muse AI. Meta dijo que estaba trabajando para restaurar las cosas a la normalidad lo antes posible y se disculpó por cualquier inconveniente. El problema se resolvió rápidamente y se informó que no fue un ataque cibernético. El número de informes de fallos disminuyó significativamente a medida que pasaba el día. El problema afectó a varias plataformas de Meta, incluyendo Instagram, Facebook y WhatsApp; El problema se resolvió a las 6:40 a.m. ET, y se informó que se había trabajado para restaurar las cosas a la normalidad lo antes posible. Meta se disculpó por cualquier inconveniente causado por el problema; El problema fue resuelto rápidamente, y se informó que no fue un ataque cibernético.
-
-Por qué importa:
-El outage en Meta afectó a varias plataformas populares, incluyendo Instagram, Facebook y WhatsApp. Es importante destacar que el problema no fue un ataque cibernético, sino una interrupción técnica en un sistema interno de la empresa.</summary>
-    <published>2026-12-14T12:46:19+00:00</published>
-  </entry>
-  <entry>
     <id>https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html</id>
     <title>[Economía] Revelación a última hora en el escrutinio de Lisa Cook: No hay caso penal del DOJ contra ella</title>
-    <updated>2026-12-14T13:15:59.003533+00:00</updated>
+    <updated>2026-12-15T13:22:35.834801+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
@@ -95,121 +25,163 @@ La revelación de que no hay investigación penal del DOJ contra Lisa Cook es im
     <published>2026-12-14T13:01:17+00:00</published>
   </entry>
   <entry>
-    <id>https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job</id>
-    <title>[Data Science] ¿Puede el aprendizaje automático superar una entrevista de datos pero fracasar en el trabajo real?</title>
-    <updated>2026-12-14T13:15:59.003499+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html</id>
+    <title>[Economía] Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant</title>
+    <updated>2026-12-15T13:22:35.834759+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"/>
+    <summary>Kirsten Davies, la designada para liderar los esfuerzos de ciberseguridad del gobierno, tiene entre $1,001 y $15,000 de acciones de Anthropic, una empresa de inteligencia artificial que fue blacklisted por el Pentagon. Davies ayudó a designar a la empresa como un riesgo de cadena de suministro en marzo, pero meses después, en noviembre, se reveló que había invertido en la empresa. Esto ha generado preocupación en el Congreso, ya que Davies busca confirmación en el Senado para un puesto clave en la lucha contra ataques cibernéticos. El presidente Trump firmó un memorando de seguridad nacional que dirige a las agencias federales a utilizar inteligencia artificial avanzada para defenderse contra ataques cibernéticos. Davies' nominación se aprobó en la Comisión de Seguridad y Asuntos de Gobernamiento del Senado en una votación de 7-5, pero aún no se ha programado una votación final. La confirmación de Davies se está retrasando debido a la próxima reunión del Senado en diciembre y la toma de control por los demócratas en enero. Davies jugó un papel central en la confrontación del Pentagon con Anthropic, que se debatió en febrero sobre la empresa's negativa a permitir que su tecnología se utilizara para la vigilancia masiva o armas autónomas. En marzo, Davies designó a Anthropic como un riesgo de cadena de suministro, y en junio, emitió un memorando que ordenaba a las fuerzas armadas eliminar la tecnología de la empresa de sus sistemas en 180 días. A pesar de esto, Anthropic ha seguido trabajando con el gobierno, y en diciembre, reveló que había estado trabajando con la empresa rival OpenAI. Davies ha prometido vender sus acciones de Anthropic y 25 otras empresas dentro de 90 días de confirmación.
+
+Por qué importa:
+La inversión de Davies en Anthropic genera preocupación en el Congreso, ya que busca confirmación en el Senado para un puesto clave en la lucha contra ataques cibernéticos. La designación de Davies como directora de ciberseguridad del gobierno es crucial para la lucha contra los ataques cibernéticos, y su inversión en Anthropic podría generar conflictos de intereses.</summary>
+    <published>2026-12-15T11:00:01+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html</id>
+    <title>[Economía] Pfizer anuncia proyección suave para 2027, espera impacto de $5 mil millones por expiración de patentes</title>
+    <updated>2026-12-15T13:22:35.834714+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"/>
+    <summary>Pfizer anunció su guía de ventas para 2027, que se ajustó significativamente a las expectativas, lo que sugiere que el próximo año será otro año de transición debido a la expiración de patentes de medicamentos más antiguos y otros desafíos que reducirán las ventas totales a pesar del crecimiento de productos más nuevos. La empresa espera una caída en las ventas del próximo año principalmente debido a un impacto anual de $5 mil millones en las ventas debido a la pérdida de exclusividad de ciertos medicamentos más antiguos, lo que los expondrá a la competencia genérica y biosimilar en ciertos mercados. La empresa anticipa ganancias ajustadas de $2.70 y $2.90 por acción para el próximo año, lo que es ligeramente por debajo de la estimación de los analistas de $2.95 por acción, según LSEG. La empresa espera que las ventas totales sean de $58 mil millones y $61 mil millones, lo que sería una caída en comparación con la guía de ventas de $62 mil millones y $64 mil millones para el año 2026, que la empresa reafirmó el martes. Los analistas esperaban que las ventas para el año 2027 fueran de $60.82 mil millones, según LSEG. La empresa farmacéutica está trabajando para regresar a un crecimiento sostenible después de que el beneficio de la pandemia de su vacuna y medicamento antiviral se evapore. El CEO de Pfizer, Albert Bourla, ha desplegado decenas de billones de dólares en el desarrollo de negocios, encabezado de su $43 mil millones en apuesta por el fabricante de medicamentos contra el cáncer Seagen en 2023 y su empuje en el mercado en crecimiento de la obesidad a través de la adquisición de Metsera el año pasado. A pesar de esto, la empresa enfrenta otro obstáculo: varias expiraciones de patentes en el próximo año y a principios de la década de 2030. Dos terapias contra el cáncer, Xtandi e Ibrance, pierden la exclusividad en los Estados Unidos en 2027, seguidas en 2028 por una clave patente de expiración en los Estados Unidos para su medicamento de bloqueo de coágulos sanguíneos Eliquis, que Pfizer comparte con Bristol Myers Squibb.
+
+Por qué importa:
+La guía de ventas de Pfizer para 2027 es importante porque refleja la transición de la empresa de un crecimiento impulsado por la pandemia a un crecimiento más sostenible. La expiración de patentes y la competencia genérica y biosimilar son desafíos significativos para la empresa, pero también presentan oportunidades para el crecimiento a largo plazo.</summary>
+    <published>2026-12-15T12:13:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html</id>
+    <title>[Economía] La caída del mercado de valores</title>
+    <updated>2026-12-15T13:22:35.834668+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html"/>
+    <summary>El mercado de valores ha experimentado una caída del 2,5-3% en el último jueves, lo que sigue la tendencia de caída en el último año. El índice S&amp;P 500 ha perdido 15% en cinco semanas en el SPDR Regional Banking ETF (KRE). La industria de la tecnología está en un momento de "anxiety and doubt" que podría ser una reacción a la certeza anterior en junio. La inversión en capital de investigación (capex) en inteligencia artificial (AI) alcanzará los $5.5 trillion en 2030, según JPMorgan. La valoración de las "estrellas del consumo" frente a las tecnologías no ha cesado. El promedio de aumento de precio objetivo para las empresas de "estrellas del consumo" es del 9.5%, lo que es el más bajo de cualquier sector. El sector de la tecnología tiene un promedio de aumento de precio objetivo del 43.8%, el más alto de cualquier sector. La industria de los semiconductores es ahora un componente dominante del crecimiento de las ganancias de la tecnología.
+
+Por qué importa:
+La caída del mercado de valores es importante porque refleja la incertidumbre y la duda que están experimentando los inversores y los expertos en la industria. La tendencia de caída en el último año sugiere que el mercado de valores está experimentando una reacción a la certeza anterior en junio.</summary>
+    <published>2026-12-15T12:24:43+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html</id>
+    <title>[Economía] Australia vende casi la mitad de sus reservas de oro</title>
+    <updated>2026-12-15T13:22:35.834618+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html"/>
+    <summary>La Reserva Bancaria de Australia (RBA) anunció que ha vendido casi la mitad de sus reservas de oro, un total de 36 toneladas, para convertir los $4.65 mil millones en divisas que pueden utilizar rápidamente para apoyar el dólar australiano. Esta venta marca el primer desmantelamiento de la RBA desde 1997, cuando mantiene una reserva de oro constante de 80 toneladas. El RBA vendió el oro a un precio promedio de $4,140 por onza troy, y completó las ventas antes de que la volatilidad aumentara en noviembre, con la entrega en diciembre. El gobernador asistente Christopher Kent explicó que la RBA vende oro para mantener sus reservas líquidas y diversificadas, y que no ha intervenido en el mercado de divisas desde 2008. La venta de oro se debe a que su precio es más volátil que las divisas y el mercado de oro es menos líquido que el mercado de divisas. La tasa de interés de la RBA ha aumentado cinco veces este año, lo que ha llevado a una caída del dólar australiano del 10% en los últimos tres meses. La RBA ha reducido su alineación con el dólar canadiense a cero, y ha aumentado su alineación con el euro a 27%. La venta de oro es parte de una tendencia global en la que los bancos centrales venden oro para mantener sus reservas líquidas y diversificadas. Según el World Gold Council, los bancos centrales han sido compradores netos de oro en 2026, y se espera que la demanda anual de oro sea al menos igual a la de 2025. La venta de oro de la RBA se debe a que su precio ha caído del 14% en un año, y se espera que el precio de oro siga volando en 2027; La RBA ha anunciado que aumentará sus tasas de interés en 2027, lo que podría afectar el precio del oro.
+
+Por qué importa:
+La venta de oro de la RBA es importante porque refleja la tendencia global de los bancos centrales a vender oro para mantener sus reservas líquidas y diversificadas; La RBA ha vendido oro para mantener sus reservas líquidas y diversificadas, y para evitar que su alineación con el oro se vuelva demasiado grande. La venta de oro también se debe a que su precio ha caído del 14% en un año, y se espera que el precio de oro siga volando en 2027; La RBA ha anunciado que aumentará sus tasas de interés en 2027, lo que podría afectar el precio del oro.</summary>
+    <published>2026-12-15T12:45:08+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html</id>
+    <title>[Economía] Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds</title>
+    <updated>2026-12-15T13:22:35.834569+00:00</updated>
+    <author>
+      <name>US Top News and Analysis</name>
+    </author>
+    <link href="https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html"/>
+    <summary>Según el último informe de la CNBC All-America Economic Survey, el 71% de los compradores de bienes y servicios en Estados Unidos han encontrado o esperan encontrar precios más altos para sus regalos de Navidad. Sin embargo, solo el 16% de los compradores indican que planificarán gastar más este año, mientras que el 49% planea mantener su gasto igual que en el año 2025. El 34% de los compradores planea gastar menos, mientras que el 45% de los que gastan menos lo hace debido a la inflación, seguido de 20% que lo hacen debido a que su salario es menor. El 47% de los compradores aún no han completado su compra, y solo el 10% de las familias con ingresos inferiores a $30,000 planea gastar más. Además, el 27% de los compradores planea usar tarjetas de crédito para hacer compras de regalos, y el 11% planea usar servicios de pago a plazos. El 10% de los compradores también utiliza inteligencia artificial para ayudar en sus compras de regalos.
+
+Por qué importa:
+La preocupación por los precios más altos es especialmente alta entre las familias con ingresos más bajos, donde solo el 10% planea gastar más. Sin embargo, la mayoría de los compradores no reportan estar bajo un gran estrés financiero mientras buscan hacer sus compras de regalos.</summary>
+    <published>2026-12-15T12:58:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code</id>
+    <title>[Data Science] Configuración automática de revisión de código con Claude Code</title>
+    <updated>2026-12-15T13:22:35.834525+00:00</updated>
     <author>
       <name>KDnuggets</name>
     </author>
-    <link href="https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job"/>
-    <summary>Se evaluó al modelo de aprendizaje automático Claude en una serie de pruebas de entrevista de datos, que incluyeron preguntas de SQL y análisis de datos. En cada sesión, Claude calculó la respuesta correcta, pero no explicó la lógica detrás de ella. Se compararon los resultados de Claude con los de StrataScratch, que se utilizó como referencia. El experimento comparó la estima de costos laborales con el presupuesto de proyectos y se encontraron diferencias en las listas de los rankings. Se evaluó a Claude en tres criterios: identificación de suposiciones, explicación de la solución y uso de la lógica. Se realizó un análisis de los errores cometidos por Claude en las sesiones de Slack. El modelo se evaluó en 12 sesiones, cada una con una versión de la pregunta y una versión apresurada. En las sesiones de entrevista, Claude nunca vio la solución correcta, pero en las sesiones de Slack, sí la presentó.
+    <link href="https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code"/>
+    <summary>Claude Code es una herramienta que permite la configuración automática de revisión de código en GitHub. Se conecta a un repositorio y realiza comentarios en líneas con problemas. El proceso se divide en tres partes: la aplicación de GitHub, la autenticación y el archivo de flujo de trabajo. Se utiliza un comando para configurar todo de una vez. Se ha creado un proyecto de ejemplo, un API de seguimiento de gastos con Flask y SQLite, y se ha probado la configuración con un pequeño proyecto. La herramienta ha encontrado problemas y ha sugerido soluciones. La configuración se puede personalizar con un archivo CLAUDE.md. La herramienta es utilizada por expertos en inteligencia artificial y data science. La configuración se puede hacer de manera rápida y sencilla.
 
 Por qué importa:
-La pregunta de si el aprendizaje automático puede superar una entrevista de datos pero fracasar en el trabajo real es relevante para entender los límites de los modelos de aprendizaje automático en entornos reales.</summary>
-    <published>2026-12-11T15:00:00+00:00</published>
+La configuración automática de revisión de código con Claude Code es importante para garantizar la calidad del código y evitar errores; La herramienta es especialmente útil para proyectos que requieren una gran cantidad de revisión y comentarios; La configuración se puede hacer de manera rápida y sencilla, lo que la hace accesible para desarrolladores de todos los niveles. La herramienta es utilizada por expertos en inteligencia artificial y data science, lo que demuestra su potencial para mejorar la calidad del código; La configuración se puede personalizar con un archivo CLAUDE.md, lo que permite a los desarrolladores adaptar la herramienta a sus necesidades específicas.</summary>
+    <published>2026-12-14T15:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code</id>
-    <title>[Data Science] 10 Skills, Plugins, y MCP Servers para Supercharger Claude Code</title>
-    <updated>2026-12-14T13:15:59.003465+00:00</updated>
+    <id>https://www.oreilly.com/radar/when-every-check-passes-and-the-decision-is-still-wrong/</id>
+    <title>[Data Science] Cuando cada cheque pasa y la decisión sigue equivocada</title>
+    <updated>2026-12-15T13:22:35.834484+00:00</updated>
+    <author>
+      <name>Radar</name>
+    </author>
+    <link href="https://www.oreilly.com/radar/when-every-check-passes-and-the-decision-is-still-wrong/"/>
+    <summary>Un servicio de afabilidad de consumidores que calcula si un solicitante puede cumplir con los pagos de una tarjeta de crédito en las tasas de interés actuales, pero que utiliza una tabla de tasas estancada que no refleja los cambios en las tasas de interés. Un agente de cumplimiento verifica que la explicación de la decisión sigue las reglas de préstamos de la institución, pero no verifica la validez de la tabla de tasas. Un credit officer humano firma la decisión, pero no verifica la validez de la tabla de tasas. La institución de crédito utilizó un enfoque de "principal drift" para evaluar la autoridad de los agentes, pero no probó directamente las cadenas de aprobación. La institución de crédito fue penalizada en julio de 2025 por la Autoridad Monetaria de Singapur por no detectar o seguir adecuadamente los indicios de lavado de dinero en nueve instituciones. Un estudio de Google Research, Google DeepMind y MIT encontró que los sistemas de multi-agente pueden mejorar en tareas de razonamiento financiero, pero no determinó qué tipo de revisión puede detectar errores. Un estudio de 2024 encontró que las combinaciones humano-AI en promedio no mejoran los resultados que las versiones humanas o de software por separado, y que los errores se concentran en tareas de decisión. La institución de crédito utilizó un enfoque de "verificación verde" que no especifica qué se verifica, contra qué evidencia y qué queda sin verificar. La revisión de cumplimiento informa su alcance limitado y la autorización de un control determinista es necesaria para la ejecución de una decisión.
+
+Por qué importa:
+La institución de crédito utilizó un enfoque de "principal drift" para evaluar la autoridad de los agentes, pero no probó directamente las cadenas de aprobación, lo que puede llevar a errores en la toma de decisiones. La institución de crédito también utilizó un enfoque de "verificación verde" que no especifica qué se verifica, contra qué evidencia y qué queda sin verificar, lo que puede generar confianza en la precisión de las decisiones.</summary>
+    <published>2026-12-14T15:26:42+00:00</published>
+  </entry>
+  <entry>
+    <id>https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/</id>
+    <title>[Data Science] Correlación identica de matrices oculta un gap de precisión del 32.6 puntos en MLP</title>
+    <updated>2026-12-15T13:22:35.834447+00:00</updated>
+    <author>
+      <name>Towards Data Science</name>
+    </author>
+    <link href="https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/"/>
+    <summary>Un equipo de investigadores creó cinco conjuntos de datos diferentes con la misma matriz de correlación pero con patrones diferentes; Utilizaron el mismo algoritmo de red neuronal para entrenar a los cinco conjuntos de datos. El conjunto de datos de Gaussian obtuvo una precisión del 66.3% en la prueba, mientras que el conjunto de datos de XOR obtuvo una precisión del 99.0%. La diferencia entre las precisiones fue mayor de lo esperado, lo que sugiere que la red neuronal aprendió patrones diferentes en cada conjunto de datos. La técnica de whitening y recoloración permitió preservar la estructura no lineal de los conjuntos de datos, pero ajustó la matriz de correlación para que sea la misma que la matriz objetivo. El modelo de MLP obtuvo una precisión del 66.33% en el datos de Gaussian y del 98.96% en el datos de XOR-like. El modelo de Decision Tree obtuvo una precisión del 99.81% en el datos de XOR-like; El modelo de RBF SVM obtuvo una precisión del 96.90% en el datos de XOR-like. El modelo de Logistic Regression obtuvo una precisión del 63.29% en el datos de XOR-like; El modelo de Logistic Regression obtuvo una precisión del 61.92% en el datos de Rings; El modelo de Logistic Regression obtuvo una precisión del 53.62% en el datos de Clusters. El modelo de MLP obtuvo una precisión del 95.28% en el datos de Rings; El modelo de MLP obtuvo una precisión del 88.47% en el datos de Clusters; Se compararon 125 redes neuronales entrenadas con diferentes conjuntos de datos. La diferencia entre las representaciones de las redes neuronales en las capas ocultas fue de 0,562, mientras que en las redes entrenadas con los mismos conjuntos de datos la diferencia fue de 0,862 a 0,869. La precisión de las redes neuronales mejoró cuando se mezclaban los conjuntos de datos de manera lineal, pero la precisión de las redes logísticas disminuyó.
+
+Por qué importa:
+La investigación destaca la importancia de considerar la estructura no lineal de los conjuntos de datos en la entrenación de redes neuronales; La precisión de las redes neuronales puede ser afectada por la presencia de patrones no lineales o caídas pesadas en los conjuntos de datos. La técnica de whitening y recoloración permite preservar la estructura no lineal de los conjuntos de datos, pero ajusta la matriz de correlación para que sea la misma que la matriz objetivo.</summary>
+    <published>2026-12-14T19:00:13+00:00</published>
+  </entry>
+  <entry>
+    <id>https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/</id>
+    <title>[Data Science] Servicio de modelos multi-fragmentos, ruteo y adaptadores</title>
+    <updated>2026-12-15T13:22:35.834411+00:00</updated>
+    <author>
+      <name>MachineLearningMastery.com</name>
+    </author>
+    <link href="https://machinelearningmastery.com/multi-model-serving-routing-and-adapters/"/>
+    <summary>Un router selecciona un modelo de checkpoint o un adaptador antes de que una solicitud entre en la cola de la engine. Un buen ruteo depende de más que el número de parámetros del modelo. Un modelo de checkpoint proporciona los pesos principales, mientras que un adaptador y un replicado resuelven problemas diferentes. Un adaptador de LoRA mantiene un modelo base congelado y entrena actualizaciones para capas seleccionadas. Un router debe elegir el ruteo adecuado para cada solicitud, considerando el tamaño del modelo, la capacidad de caché y el rendimiento. Un modelo de vLLM utiliza dos GPUs con al menos 48 GB cada una para ejecutar un modelo de 30.5 billones de parámetros. La función LLM() acepta la opción device_ids para asignar modelos a GPUs específicas. Un router puede elegir entre diferentes modelos de checkpoint o adaptadores según las necesidades del servicio. El ruteo debe ser lo más eficiente posible para minimizar el tiempo de respuesta. Un adaptador de LoRA puede compartir varios adaptadores con el mismo modelo base residente.
+
+Por qué importa:
+Este servicio de modelos multi-fragmentos, ruteo y adaptadores es importante porque permite a los desarrolladores crear modelos de aprendizaje automático más eficientes y escalables. Los adaptadores y los modelos de checkpoint permiten a los desarrolladores abordar problemas complejos de manera más efectiva.</summary>
+    <published>2026-12-14T23:07:03+00:00</published>
+  </entry>
+  <entry>
+    <id>https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/</id>
+    <title>[Data Science] El autor de un lector personal de noticias construyó más de 20 pipelines de datos en los últimos tres meses con la ayuda de LLMs.</title>
+    <updated>2026-12-15T13:22:35.834364+00:00</updated>
+    <author>
+      <name>Towards Data Science</name>
+    </author>
+    <link href="https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/"/>
+    <summary>El autor, el primer científico de datos de Monaco, ha construido más de 20 pipelines de datos en los últimos tres meses gracias a la ayuda de LLMs. Esto ha permitido una mayor velocidad y eficiencia en la ejecución de tareas de datos. Sin embargo, el autor ha encontrado que el diseño de los sistemas se ha vuelto más complejo. Ha encontrado que las herramientas MCPs y agentes son útiles para conectar diferentes herramientas y automatizar flujos de trabajo. Además, ha colaborado con el equipo de RevOps para crear un bot de onboarding que recuerde a la equipe de implementación y a los clientes sus próximos pasos. El autor ha identificado varios hitos que cada implementación debe cumplir en un plazo determinado para obtener el mejor resultado. Se han traducido los hitos en una lista de acciones concretas y se ha creado un pipeline para registrar esas acciones según los datos de comportamiento del cliente. Un bot de Slack lee la tabla y envía recordatorios personalizados a los canales de Slack de los clientes. El autor ha encontrado que los agentes son capaces de proporcionar interpretación y
+
+Por qué importa:
+a los datos, lo que los hace más útiles para las decisiones de negocio; CONTEXTO_ES: La automatización de flujo de trabajo en la interfaz con los clientes es un área en la que el autor está cada vez más involucrado. El proceso de implementación es crucial para el éxito y la retención de los clientes, y implica entender las necesidades del cliente y su configuración técnica.</summary>
+    <published>2026-12-15T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment</id>
+    <title>[Data Science] ¿Pueden los agentes de inteligencia artificial romper la criptografía del Bitcoin?</title>
+    <updated>2026-12-15T13:22:35.834255+00:00</updated>
     <author>
       <name>KDnuggets</name>
     </author>
-    <link href="https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code"/>
-    <summary>Exploró el mundo de las habilidades de agente y servidores MCP para ayudar a los usuarios a encontrar las mejores herramientas para supercharger Claude Code. Con más de 4,3 millones de archivos de habilidades en el mercado SkillsMP, el autor seleccionó las 10 herramientas más valiosas para incluir en la configuración de Claude Code. Estas herramientas incluyen Skills, Context7, Figma MCP, Impeccable, Serena, Supabase MCP, Playwright MCP, Code Simplifier, GitHub MCP y Claude-Mem. Cada una de estas herramientas ofrece una solución única para mejorar la productividad y la calidad del código en Claude Code. El autor invita a los usuarios a probar estas herramientas y encontrar la que mejor se adapte a sus necesidades. Al utilizar estas herramientas, los usuarios pueden ahorrar tiempo y mejorar la calidad de su código. El autor también destaca la importancia de elegir las herramientas adecuadas para cada proyecto y de revisar las configuraciones de seguridad antes de instalarlas. Finalmente, el autor anima a los usuarios a empezar con la herramienta que más les necesite y agregar más herramientas a medida que lo requieran.
+    <link href="https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment"/>
+    <summary>En un experimento, se lanzaron tres agentes de inteligencia artificial independientes para resolver un problema de criptografía del Bitcoin. Los agentes utilizaron curvas sintéticas y algoritmos diferentes para encontrar la clave privada. El experimento demostró que el algoritmo baby-step giant-step era el más eficiente, especialmente a medida que el tamaño del grupo aumentaba. Los agentes lograron recuperar la clave privada en un tiempo de 1.02 milisegundos en la curva más grande. El experimento no demostró un nuevo avance matemático, ya que el grupo sintético más grande tenía solo 19 bits. El experimento también utilizó 10,609 pares de puntos de adición para verificar las soluciones de los agentes. El manager agente verificó cada algoritmo contra todos los 102 claves privadas no nulas en la curva original. Cada algoritmo fue probado en 16 casos por curva, lo que resultó en 96 recuperaciones exitosas por algoritmo. El experimento también introdujo cinco curvas sintéticas adicionales, con la más grande conteniendo 262,337 puntos.
 
 Por qué importa:
-El autor de la noticia es Kanwal Mehreen, una ingeniera de máquina aprendida y escritora técnica con una gran pasión por la ciencia de datos y la intersección de la inteligencia artificial con la medicina. Ella es una ganadora del Google Generation Scholar 2022 para APAC y también ha sido reconocida como Teradata Diversity in Tech Scholar, Mitacs Globalink Research Scholar y Harvard WeCode Scholar; Kanwal es una defensora activa del cambio y ha fundado FEMCodes para empoderar a las mujeres en los campos de la ciencia y la tecnología.</summary>
-    <published>2026-12-12T13:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/</id>
-    <title>[Data Science] Un cambio en el calendario diario alteró la regla de predicción más precisa para 3 de 5 productos</title>
-    <updated>2026-12-14T13:15:59.003430+00:00</updated>
-    <author>
-      <name>Towards Data Science</name>
-    </author>
-    <link href="https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/"/>
-    <summary>Un equipo de expertos, liderados por Thomas Decker y Volker Tresp, analizaron 14 modelos de predicción sin ajuste en 55 configuraciones diferentes del conjunto de datos GIFT-Eval. Se encontró que el error de calibración de los modelos es mayor cuando se calcula después de combinar los horizontes que cuando se calcula por horizonte. Además, se compararon diferentes métodos de predicción, como la independencia, la suma diaria y el método de par comparación, y se encontró que la independencia y la suma diaria eran más precisas que el método de par comparación. Los resultados también mostraron que un pedido de 200 unidades no cambiaría la cobertura del pedido, mientras que un pedido de 240 unidades cubriría al menos 90% de las posibilidades. Se espera un total de 100 unidades de demanda el lunes y martes, con un 90% de probabilidad. El costo por pedido es 10 veces el pérdida de pinball en el 90% de la probabilidad. El 3 de noviembre, se vendieron 1,265 tea light holders, y el total de 1,345 fue obtenido al combinar los 1,265 con los 80 del día anterior, mientras que el total de 1,346 fue obtenido al combinar los 1,265 con los 81 del día siguiente. La independencia ganó para la estantería de pasteles y la suma diaria ganó para el ornamento de pájaro.
-
-Por qué importa:
-Los resultados de este estudio son importantes porque pueden ayudar a los fabricantes y distribuidores a mejorar su planificación y gestión de inventarios, lo que puede tener un impacto positivo en la satisfacción del cliente y la rentabilidad.</summary>
-    <published>2026-12-12T13:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/</id>
-    <title>[Data Science] Un sistema de detección de plagio detecta falsos positivos en un 97.8% de los casos</title>
-    <updated>2026-12-14T13:15:59.003397+00:00</updated>
-    <author>
-      <name>Towards Data Science</name>
-    </author>
-    <link href="https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/"/>
-    <summary>Turnitin, un sistema de detección de plagio, detectó falsos positivos en un 97.8% de los casos, lo que sugiere que los falsos positivos son poco comunes. Sin embargo, la simulación también muestra que los falsos positivos no son independientes, ya que una vez que un estudiante ha sido malamente flagrado, es más probable que lo sea de nuevo. En la tercera simulación, donde los estudiantes más predecibles tienen una mayor probabilidad de ser malamente flagrados, el sistema de detección de plagio es menos efectivo. El 11.4% de los estudiantes son malamente flagrados al menos una vez, mientras que en la primera simulación era del 18.2%. Además, se descartaron a 1.0% de estudiantes con una bandera, 27% de estudiantes con dos banderas y 93% de estudiantes con dos banderas en el tercer mundo. En el tercer mundo, se descartaron a 1.0% de estudiantes con una bandera, 4.4% de estudiantes con una bandera, 13.6% de estudiantes con una bandera, 31% de estudiantes con una bandera y 51% de estudiantes con una bandera cuando se les flaga una, dos, tres o cuatro veces, respectivamente.
-
-Por qué importa:
-La simulación de Turnitin sugiere que los falsos positivos son poco comunes, pero que ser malamente flagrado más de una vez es poco probable. Esto es importante porque puede afectar la confianza en el sistema de detección de plagio y la calidad de la educación.</summary>
-    <published>2026-12-13T15:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/</id>
-    <title>[Data Science] Una empresa de fabricación utiliza un sistema de conocimiento para mejorar la eficiencia de sus máquinas</title>
-    <updated>2026-12-14T13:15:59.003363+00:00</updated>
-    <author>
-      <name>Towards Data Science</name>
-    </author>
-    <link href="https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/"/>
-    <summary>Rockwell Automation, una empresa de fabricación, ha desarrollado un sistema de conocimiento llamado Expertise Layer que permite codificar y mejorar el conocimiento de sus técnicos. El sistema ha reducido el tiempo de reparación de las máquinas de 18 a 12 minutos y ha mejorado la consistencia y la confiabilidad de los resultados de los sistemas de inteligencia artificial. La Expertise Layer se construye en tres fases y se puede medir comparando sus resultados con un baseline sin el sistema. La empresa ha aplicado el sistema a su sistema de P&amp;L y ha reducido el tiempo por libro de hasta seis horas a solo dos o tres. El sistema también puede ser utilizado para encontrar y surfacer nuevas conocimientos de manera proactiva y mejorar la resiliencia de la organización. La Expertise Layer requiere un proceso estable para capturar retroalimentación de expertos y puede ser integrada con sistemas de inteligencia artificial para mejorar la precisión y la eficiencia.
-
-Por qué importa:
-La Expertise Layer es una herramienta que permite a las organizaciones generar valor a través de la inteligencia artificial. Importa porque puede ayudar a las empresas a mejorar su eficiencia y reducir su dependencia de pocos expertos.</summary>
-    <published>2026-12-14T12:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers</id>
-    <title>[Data Science] 5 Self-Hosted AI Agents You Can Run on Free Tiers</title>
-    <updated>2026-12-14T13:15:59.003327+00:00</updated>
-    <author>
-      <name>KDnuggets</name>
-    </author>
-    <link href="https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers"/>
-    <summary>AnythingLLM es un app de chat con documentación privada que puede ejecutar agentes, con una licencia MIT y disponible como app de escritorio o servidor Docker; OpenClaw es un asistente que se puede conectar a diferentes canales de mensajería, con una licencia sin pago y sin servicio alojado. n8n es un visualizador de flujo de trabajo que puede conectar bloques de trabajo, incluyendo un agente de inteligencia artificial, con más de 1.500 integraciones y 9.000 plantillas de flujo de trabajo. Dify es una herramienta de creación de aplicaciones que permite construir aplicaciones de inteligencia artificial, con una licencia MIT y disponible como conjunto de contenedores Docker. OpenHands es un agente de código que puede editar archivos, ejecutar comandos y probar su propio trabajo, con una licencia MIT y disponible como aplicación de escritorio o servidor Docker. Ollama es un proyecto de inteligencia artificial que puede servir un modelo a través de una API local, con una licencia MIT y disponible como comando en la terminal. Shittu Olumide es un ingeniero de software y escritor técnico apasionado por aprovechar las tecnologías de vanguardia para crear narrativas atractivas. Se recomienda utilizar AnythingLLM o OpenClaw, colocarlos en la capa Arm de Oracle o en una máquina de prueba con Ollama, y pagar solo por un modelo cuando los límites gratuitos comienzan a ser problemáticos. Los usuarios pueden aprovechar estas herramientas de inteligencia artificial de forma gratuita, lo que las hace accesibles a una amplia gama de usuarios. Estas herramientas pueden ser útiles para desarrolladores y entusiastas de la inteligencia artificial que buscan crear aplicaciones y soluciones personalizadas. La documentación privada de AnythingLLM y la licencia MIT de las herramientas permiten a los usuarios utilizarlas de forma flexible y personalizada.
-
-Por qué importa:
-Estas herramientas de inteligencia artificial permiten a los usuarios crear aplicaciones y soluciones personalizadas sin necesidad de contratar servicios externos. La documentación privada de AnythingLLM y la licencia MIT de las herramientas permiten a los usuarios utilizarlas de forma flexible y personalizada.</summary>
-    <published>2026-12-14T13:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/</id>
-    <title>[Fórmula 1] Poll: Vote for your 2026 RaceFans Formula 1 Driver of the Year</title>
-    <updated>2026-12-14T13:15:59.003293+00:00</updated>
-    <author>
-      <name>RaceFans</name>
-    </author>
-    <link href="https://www.racefans.net/2026/12/13/poll-vote-for-your-2026-racefans-formula-1-driver-of-the-year/"/>
-    <summary>La temporada de 2026 de Fórmula 1 ha sido objeto de debate sobre quién fue el mejor piloto. Según la encuesta de RaceFans, los fans pueden votar para elegir al mejor piloto de la temporada. La encuesta se abre para que los usuarios voten y explicen su elección. La temporada de 2026 ha sido la más larga en 10 años, con un campo de pilotos más amplio que ha generado dudas sobre quién fue el verdadero ganador. La encuesta busca determinar quién fue el mejor piloto de la temporada. Los fans pueden ver los resultados de las encuestas anteriores y las temporadas pasadas en el sitio web de RaceFans. La encuesta se cerrará cuando se muestre el resultado final.
-
-Por qué importa:
-La encuesta de RaceFans es una oportunidad para que los fans expresen su opinión sobre quién fue el mejor piloto de la temporada de 2026. La encuesta se abre para que los usuarios voten y explicen su elección, lo que permite una discusión en vivo sobre la temporada; La encuesta es una forma de involucrar a los fans en la discusión sobre la temporada y determinar quién fue el mejor piloto.</summary>
-    <published>2026-12-13T08:15:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/</id>
-    <title>[Fórmula 1] Aston Martin cancela acuerdo con "partner global" Ondas después de menos de un mes</title>
-    <updated>2026-12-14T13:15:59.003258+00:00</updated>
-    <author>
-      <name>RaceFans</name>
-    </author>
-    <link href="https://www.racefans.net/2026/12/14/aston-martin-cancels-deal-with-global-partner-ondas-after-less-than-a-month/"/>
-    <summary>Aston Martin canceló su patrocinio con la fabricante de armas Ondas después de recibir críticas públicas. El equipo había anunciado que Ondas era su "partner global" y había agregado su logo a las carros en los últimos tres rondas de la temporada. Sin embargo, el equipo ha eliminado las referencias a Ondas de su sitio web y ha anunciado que termina su relación con la empresa con efecto inmediato. El director comercial y de marketing de Aston Martin, Jefferson Slack, había expresado su alegría al anunciar el acuerdo con Ondas. El logo de Ondas también apareció en las carros de Aston Martin durante el Gran Premio de Las Vegas y se mantuvo en el diseño de las carros para los últimos tres rondas. El equipo planeaba agregar el logo de Ondas a los trajes de las pilotos en 2027; La empresa Ondas es una fabricante de armas que ha sido objeto de críticas públicas en el pasado. El equipo de Aston Martin ha eliminado las referencias a Ondas de su sitio web y ha anunciado que termina su relación con la empresa con efecto inmediato. El equipo de Aston Martin ha anunciado que cancela su patrocinio con Ondas después de recibir críticas públicas; El equipo de Aston Martin planeaba agregar el logo de Ondas a sus carros en 2027. La empresa Ondas ha sido objeto de críticas públicas en el pasado debido a sus conexiones con la fabricación de armas. El equipo de Aston Martin ha eliminado las referencias a Ondas de su sitio web y ha anunciado que termina su relación con la empresa con efecto inmediato.
-
-Por qué importa:
-La decisión de Aston Martin de cancelar su patrocinio con Ondas se debe a la crítica pública que recibió la empresa. La empresa Ondas ha sido objeto de críticas públicas en el pasado debido a sus conexiones con la fabricación de armas.</summary>
-    <published>2026-12-14T08:46:16+00:00</published>
+Este experimento es importante porque muestra cómo los agentes de inteligencia artificial pueden ser utilizados para resolver problemas de criptografía complejos. La demostración de que el algoritmo baby-step giant-step es el más eficiente puede tener implicaciones para el desarrollo de sistemas de criptografía futuros.</summary>
+    <published>2026-12-15T13:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.f1technical.net/news/29663</id>
     <title>[Fórmula 1] Ferrari anuncia sorpresiva salida de Fred Vasseur como Principal del equipo</title>
-    <updated>2026-12-14T13:15:59.003224+00:00</updated>
+    <updated>2026-12-15T13:22:35.834210+00:00</updated>
     <author>
       <name>F1Technical.net . Motorsport news</name>
     </author>
@@ -223,7 +195,7 @@ La salida de Vasseur marca un cambio significativo en la liderazgo del equipo, y
   <entry>
     <id>https://www.racefans.net/2026/12/14/vasseur-resigns-as-ferrari-team-principal/</id>
     <title>[Fórmula 1] Vasseur renuncia como principal de Ferrari</title>
-    <updated>2026-12-14T13:15:59.003190+00:00</updated>
+    <updated>2026-12-15T13:22:35.834168+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -237,7 +209,7 @@ La noticia de la renuncia de Vasseur es importante porque marca un cambio signif
   <entry>
     <id>https://www.racefans.net/2026/12/14/data-how-often-does-ferrari-change-team-principals-compared-to-its-rivals/</id>
     <title>[Fórmula 1] Ferrari cambia equipo principal con frecuencia</title>
-    <updated>2026-12-14T13:15:59.003154+00:00</updated>
+    <updated>2026-12-15T13:22:35.834124+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -249,65 +221,51 @@ Es importante destacar que Ferrari ha estado sin campeón mundial durante 18 añ
     <published>2026-12-14T11:50:46+00:00</published>
   </entry>
   <entry>
-    <id>https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/</id>
-    <title>[Tecnología] In 2027, Apple podría lanzar gafas inteligentes y muchos iPhones</title>
-    <updated>2026-12-14T13:15:59.003116+00:00</updated>
+    <id>https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/</id>
+    <title>[Fórmula 1] Brown aborda a los fans de McLaren en carta anual</title>
+    <updated>2026-12-15T13:22:35.834083+00:00</updated>
     <author>
-      <name>TechCrunch</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"/>
-    <summary>Apple planea celebrar el 20 aniversario del iPhone con una serie de nuevos productos, según Bloomberg. El objetivo es lanzar el iPhone 18 y 18e, seguidos del iPhone Air 2, y tres dispositivos de generación siguiente en el otoño. Además, se espera que Apple presente por primera vez gafas inteligentes, aunque se cuestiona su capacidad para abordar preocupaciones de privacidad. Las actualizaciones incluyen MacBook Air, MacBook Neo, iPad Air y MacBook Pro, así como una nueva línea de chips M7 y una reestructuración del Apple Watch. También se espera que salgan AirPods con cámaras y una versión robótica del HomeView. La temática unificadora será Siri, con énfasis en las capacidades de inteligencia artificial de Apple; El objetivo es mejorar la performance de Apple Intelligence con nuevos servidores. El lanzamiento se espera que sea en 2027; El evento se llevará a cabo en la conferencia de desarrolladores de Apple. El lanzamiento de gafas inteligentes es un evento esperado; El objetivo es ofrecer una experiencia inmersiva a los usuarios. El lanzamiento de nuevos productos es un evento importante para Apple. El objetivo es mantener la innovación en la industria; El lanzamiento de Apple es un evento que atrae la atención del mundo; El objetivo es ofrecer productos que cambien la forma en que vivimos.
+    <link href="https://www.racefans.net/2026/12/14/spotlight-brown-addresses-mclarens-fans-in-annual-end-of-season-open-letter/"/>
+    <summary>McLaren Racing CEO Zak Brown ha emitido su carta anual de fin de temporada abierta a los apoyantes del equipo. En ella, Brown reconoce que la temporada ha sido de altibajos, con carreras frustrantes y victorias emocionantes, pero que es lo que hace que el deporte sea tan especial. Brown también menciona que, aunque el equipo no obtuvo todo lo que deseaba y enfrentó problemas de confiabilidad en las primeras carreras, logró construir una gran cantidad de momento en las últimas cuatro carreras, marcando más puntos que cualquier otro equipo y demostrando su capacidad para desafiar a cualquier otro. Además, Brown anuncia que el equipo ampliará su competencia al incluir el Campeonato Mundial de Endurance, así como Formula 1 y IndyCar. El objetivo es ganar el Triple Crown, que incluye el Gran Premio de Mónaco, la Indy 500 y el Gran Premio de Le Mans. Brown está emocionado con esta oportunidad de competir a nivel máximo en tres de los deportes más importantes del mundo. El equipo de McLaren ha tenido una temporada de altibajos, pero Brown está confiado en que pueden lograr grandes cosas en el futuro.
 
 Por qué importa:
-La noticia es importante porque Apple es una de las empresas más influyentes en la industria de la tecnología. El lanzamiento de nuevos productos es un evento que atrae la atención del mundo; El objetivo es mantener la innovación en la industria.</summary>
-    <published>2026-12-13T21:51:05+00:00</published>
+La carta anual de Brown es una oportunidad para que el equipo de McLaren exprese su gratitud a sus fans y les informe sobre sus planes y objetivos para el futuro. Al anunciar su expansión a tres deportes, Brown está demostrando la ambición y la determinación del equipo para alcanzar el éxito en el mundo del motor.</summary>
+    <published>2026-12-14T16:32:02+00:00</published>
   </entry>
   <entry>
-    <id>https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/</id>
-    <title>[Tecnología] ¿Cómo encontrar zonas muertas de Wi-Fi en tu hogar utilizando un Samsung Galaxy</title>
-    <updated>2026-12-14T13:15:59.003081+00:00</updated>
+    <id>https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/</id>
+    <title>[Fórmula 1] Ferrari comes up short as Hamilton’s better second season leads to clashes with Leclerc | 2026 F1 team mates head-to-head</title>
+    <updated>2026-12-15T13:22:35.834038+00:00</updated>
     <author>
-      <name>Engadget - Technology News &amp; Expert Reviews</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/"/>
-    <summary>Un dispositivo Samsung Galaxy puede detectar la debilidad de la señal Wi-Fi en cualquier rincón de tu hogar. Para acceder a esta función, debes tener un dispositivo Samsung Galaxy que corra One UI 6 o superior. Puedes encontrar esta función en el menú de Conexiones, luego seleccionar Wi-Fi y luego Intelligent Wi-Fi. Una vez que hayas accedido a la función Home Wi-Fi Inspection, puedes moverte por tu hogar y verificar la señal de Wi-Fi en diferentes áreas. El dispositivo te mostrará una gráfica en tiempo real de la señal de Wi-Fi, lo que te permitirá identificar zonas muertas. Una vez que hayas identificado las zonas muertas, puedes tomar medidas para abordarlas, como instalar un router de red en forma de red o utilizar un extender de Wi-Fi. Esto te ayudará a evitar problemas con dispositivos que requieren una señal Wi-Fi fuerte. Además, puedes utilizar un adaptador de línea de corriente para conectar dispositivos que no tienen una conexión Wi-Fi. El proceso es sencillo y no requiere ningún hardware adicional.
+    <link href="https://www.racefans.net/2026/12/15/ferrari-come-up-short-as-hamiltons-better-second-season-leads-to-clashes-with-leclerc/"/>
+    <summary>En su primera temporada en Ferrari el año pasado, Lewis Hamilton recibió una paliza absoluta de su compañero de equipo más reciente. Sin embargo, en la temporada 2026, Hamilton mejoró su forma y estrechó la brecha con su compañero de equipo, lo que generó problemas en Ferrari. El problema se repitió durante todo el año y llegó a su punto más bajo en México, donde los dos líderes del campo se chocaron y permitieron que Max Verstappen ganara. En Las Vegas, Leclerc se lanzó de manera innecesaria hacia su compañero de equipo y lo hizo girar. Aunque Hamilton generalmente calificaba primero, su velocidad en la carrera era suficiente para que los dos SF-26 disputaran la misma parte del circuito. La batalla por la supremacía entre los dos es clara en los datos. Es probable que esta situación continúe en las próximas temporadas. La pregunta ahora es qué hará el nuevo equipo principal de Ferrari con esta situación.
 
 Por qué importa:
-Esta función es útil para evitar problemas con dispositivos que requieren una señal Wi-Fi fuerte, como cámaras de seguridad o luces inteligentes. Al identificar zonas muertas de Wi-Fi, puedes tomar medidas para abordarlas y asegurarte de que todos tus dispositivos funcionen correctamente.</summary>
-    <published>2026-12-14T01:30:00+00:00</published>
+La situación de Hamilton y Leclerc genera interés porque es un ejemplo de cómo dos pilotos de alta calidad pueden generar problemas en un equipo. La pregunta es qué hará el nuevo equipo principal de Ferrari para abordar esta situación.</summary>
+    <published>2026-12-15T07:15:06+00:00</published>
   </entry>
   <entry>
-    <id>https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban</id>
-    <title>[Tecnología] Xbox walks back profanity suspensions over GTA 6 achievement</title>
-    <updated>2026-12-14T13:15:59.003046+00:00</updated>
+    <id>https://www.racefans.net/2026/12/15/bortoleto-narrowly-out-scores-hulkenberg-in-second-season-of-formula-1/</id>
+    <title>[Fórmula 1] Bortoleto gana una estrecha victoria sobre Hulkenberg en la segunda temporada de F1</title>
+    <updated>2026-12-15T13:22:35.833988+00:00</updated>
     <author>
-      <name>The Verge</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban"/>
-    <summary>Microsoft ha retirado las suspensiones de cuentas de Xbox que se habían emitido a los usuarios que habían sido reportados por profanidad después de desbloquear un logotipo con un título provocativo en Grand Theft Auto VI. Los sistemas de moderación automatizados de Xbox habían suspendido incorrectamente las cuentas de algunos usuarios que habían recibido el logotipo "Tits Ass Drug Money" después de que otros usuarios los reportaran. La empresa ha admitido el error y ha retirado las suspensiones temporales que se habían emitido por este motivo. Los usuarios de Xbox que habían sido suspendidos por este error pueden recuperar su acceso a sus cuentas. La suspensión de cuentas por este error no cuenta como un golpe hacia una posible suspensión permanente de cuentas que han sido suspendidas repetidamente. Los usuarios de Xbox pueden seguir jugando a Grand Theft Auto VI sin preocupaciones. La empresa ha asegurado que los sistemas de moderación han sido actualizados para evitar este tipo de errores en el futuro. Los usuarios de Xbox que habían sido suspendidos por este error pueden solicitar una revisión de su cuenta. La empresa ha asegurado que se está trabajando para evitar que este tipo de errores se repitan en el futuro. Los usuarios de Xbox pueden seguir jugando a Grand Theft Auto VI sin preocupaciones.
+    <link href="https://www.racefans.net/2026/12/15/bortoleto-narrowly-out-scores-hulkenberg-in-second-season-of-formula-1/"/>
+    <summary>Bortoleto se llevó una estrecha victoria sobre Nico Hulkenberg en la segunda temporada de F1, aunque la lucha por la supremacía entre los dos pilotos de Mercedes fue menos emocionante que la de su rival, el fabricante de coches alemán. Bortoleto se colocó en el 10º lugar en Abu Dhabi, donde sufrió un problema técnico, lo que podría haber dejado la carrera empatada. En la lucha de puntos, Bortoleto se llevó una ventaja de un punto sobre Hulkenberg. La confiabilidad jugó un papel importante en esta competencia, ya que la Audi tuvo problemas técnicos que causaron siete retiros en los Grandes Premios del año. A pesar de que ambos pilotos no sobresalió demasiado, Bortoleto se llevó la victoria sobre Hulkenberg, aunque la diferencia fue menor que la que existía entre los pilotos de Mercedes. Bortoleto también ganó algunos puntos de orgullo al vencer a un piloto con más experiencia que Hulkenberg. La temporada fue más difícil para los pilotos de medio campo, ya que la brecha de rendimiento entre sus coches y los de los líderes fue más grande.
 
 Por qué importa:
-La suspensión de cuentas de Xbox por profanidad después de desbloquear un logotipo con un título provocativo en Grand Theft Auto VI fue un error que afectó a varios usuarios; La empresa ha tomado medidas para corregir el problema y evitar que se repita en el futuro. La suspensión de cuentas por este error no era justa, ya que los usuarios solo habían completado misiones en el juego; La empresa ha demostrado que está dispuesta a escuchar a sus usuarios y corregir errores.</summary>
-    <published>2026-12-14T10:36:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wired.com/story/best-oakywood-deals-december-2026/</id>
-    <title>[Tecnología] Accesorios de oficina de Oakywood con hasta un 30% de descuento</title>
-    <updated>2026-12-14T13:15:59.003009+00:00</updated>
-    <author>
-      <name>Gear Latest</name>
-    </author>
-    <link href="https://www.wired.com/story/best-oakywood-deals-december-2026/"/>
-    <summary>La marca Oakywood ofrece una variedad de accesorios de oficina con hasta un 30% de descuento. Entre ellos se incluyen un estante de laptop, un estante de escritorio, un gancho para auriculares, un pequeño estante para almacenar objetos y un pequeño contenedor para almacenar plumas. Estos accesorios son recomendados por el sitio WIRED y pueden ser útiles para aquellos que buscan mejorar su espacio de trabajo. La venta se encuentra disponible en la tienda de Shop y en el sitio web de Oakywood. El descuento se aplica a una amplia gama de productos, incluyendo cables USB, estantes de laptop y organizadores de escritorio. Los accesorios de Oakywood son conocidos por su calidad y durabilidad, lo que los hace una excelente opción para aquellos que buscan mejorar su espacio de trabajo.
-
-Por qué importa:
-La venta de accesorios de oficina de Oakywood es una oportunidad para aquellos que buscan mejorar su espacio de trabajo sin gastar mucho dinero; La calidad de los accesorios de Oakywood es conocida por ser excelente, lo que los hace una excelente opción para aquellos que buscan duraderos y fiables. La venta se encuentra disponible en la tienda de Shop y en el sitio web de Oakywood, lo que permite a los clientes acceder a una amplia variedad de productos a precios reducidos.</summary>
-    <published>2026-12-14T10:45:00+00:00</published>
+La lucha entre Bortoleto y Hulkenberg fue menos emocionante que la que se vivió entre los pilotos de Mercedes, lo que puede deberse a que la Audi no pudo aprovechar al máximo su potencial debido a problemas técnicos.</summary>
+    <published>2026-12-15T11:50:38+00:00</published>
   </entry>
   <entry>
     <id>https://www.theverge.com/entertainment/1048609/best-games-2026</id>
     <title>[Tecnología] Los mejores juegos de 2026</title>
-    <updated>2026-12-14T13:15:59.002974+00:00</updated>
+    <updated>2026-12-15T13:22:35.833941+00:00</updated>
     <author>
       <name>The Verge</name>
     </author>
@@ -321,7 +279,7 @@ Los juegos de 2026 ofrecen una amplia variedad de experiencias para los jugadore
   <entry>
     <id>https://gizmodo.com/gifts-for-someone-who-really-needs-to-relax-already-2000841548</id>
     <title>[Tecnología] Regalos para alguien que ya necesita relajarse</title>
-    <updated>2026-12-14T13:15:59.002936+00:00</updated>
+    <updated>2026-12-15T13:22:35.833899+00:00</updated>
     <author>
       <name>Gizmodo</name>
     </author>
@@ -333,79 +291,65 @@ Los regalos mencionados en el artículo pueden ser una forma de mostrar apoyo y 
     <published>2026-12-14T12:30:51+00:00</published>
   </entry>
   <entry>
-    <id>https://css-tricks.com/styling-audio-video-css/</id>
-    <title>[Programación] Estilo de audio y video con CSS</title>
-    <updated>2026-12-14T13:15:59.002899+00:00</updated>
+    <id>https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/</id>
+    <title>[Tecnología] Meta sancionada con $295 millones por bloquear a una empresa francesa</title>
+    <updated>2026-12-15T13:22:35.833860+00:00</updated>
     <author>
-      <name>CSS-Tricks</name>
+      <name>Engadget - Technology News &amp; Expert Reviews</name>
     </author>
-    <link href="https://css-tricks.com/styling-audio-video-css/"/>
-    <summary>El artículo discute cómo se puede estilizar el contenido de audio y video en una página web utilizando CSS. Aunque los elementos &lt;audio&gt; y &lt;video&gt; no ofrecen muchas opciones de estilo, se pueden utilizar pseudo-clases como :playing, :paused, :seeking, :buffering, :stalled, :muted y :volume-locked para estilizar el contenido en función del estado del elemento. Además, se puede utilizar el Browser Shadow DOM en Chrome para acceder a los elementos internos del elemento y estilarlos. Sin embargo, este enfoque puede ser complicado y requiere conocimientos avanzados de CSS. Otra opción es utilizar JavaScript para implementar un controlador de audio personalizado o utilizar una biblioteca existente. El artículo también menciona la importancia de la accesibilidad y la estética en la presentación de subtítulos y subtítulos.
+    <link href="https://www.engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company/"/>
+    <summary>La Autorité de la concurrencia de Francia ha encontrado que Meta ha abusado de su posición dominante en el mercado de publicidad en línea en Francia al bloquear a la empresa Adloox, que intentaba unirse a un programa de verificación de publicidad. Adloox fue rechazado varias veces por no tener razón para su rechazo, lo que resultó fatal para su negocio. La empresa había intentado unirse al programa de verificación de publicidad de Meta varias veces, pero fue rechazada cada vez. La Autorité de la concurrencia ha determinado que Adloox fue discriminada y que Meta ha abusado de su posición dominante. La sanción es de $295 millones, aunque la cantidad es de euros 275 millones. La Autorité de la concurrencia ha encontrado que Meta ha conocido que su acción iba a perjudicar la empresa Adloox. La sanción es la segunda vez que Meta es sancionada por abusar de su posición dominante en Francia. La Autorité de la concurrencia ha determinado que Meta ha bloqueado a Adloox para evitar que la empresa competiera con otros proveedores de publicidad. La sanción es una de las más altas impuestas por la Autorité de la concurrencia en un caso de abuso de posición dominante.
 
 Por qué importa:
-El artículo es relevante para cualquier desarrollador web que desee mejorar la estética y la accesibilidad de sus páginas web; La presentación de audio y video es un aspecto importante de la experiencia del usuario, y utilizar CSS para estilizar estos elementos puede ser una forma efectiva de personalizar la experiencia del usuario. El artículo también destaca la importancia de la accesibilidad, ya que la presentación de subtítulos y subtítulos es crucial para garantizar que la información sea legible y accesible para todos los usuarios.</summary>
-    <published>2026-12-11T14:41:32+00:00</published>
+La sanción de Meta por bloquear a Adloox es importante porque muestra que la Autorité de la concurrencia de Francia está tomando medidas para proteger a las empresas más pequeñas en el mercado de publicidad en línea. La sanción también destaca la importancia de la transparencia y la justicia en el mercado de publicidad, y cómo la falta de estas características puede tener consecuencias graves para las empresas que las faltan.</summary>
+    <published>2026-12-15T11:49:02+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/lucy_martin_be4d3d36566f9/building-intelligent-vision-systems-a-developers-guide-to-computer-vision-in-2027-2gn1</id>
-    <title>[Programación] Building Intelligent Vision Systems: A Developer's Guide to Computer Vision in 2027</title>
-    <updated>2026-12-14T13:15:59.002861+00:00</updated>
+    <id>https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky</id>
+    <title>[Tecnología] AI entertainment en 2026</title>
+    <updated>2026-12-15T13:22:35.833823+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>The Verge</name>
     </author>
-    <link href="https://dev.to/lucy_martin_be4d3d36566f9/building-intelligent-vision-systems-a-developers-guide-to-computer-vision-in-2027-2gn1"/>
-    <summary>En 2027, la escena de desarrollo de software se está expandiendo a través de la computación en la nube, modelos de visión-lenguaje, conjuntos de datos sintéticos y robótica inteligente. La tecnología de visión artificial permite a los sistemas de software extraer información significativa de imágenes y videos. La visión artificial combina procesamiento de imágenes, aprendizaje automático y aprendizaje profundo para desarrollar aplicaciones que reconocen objetos, clasifican imágenes, siguen movimiento y interpretan entornos visuales. La clasificación de imágenes implica asignar una categoría o etiqueta a una imagen basada en sus contenidos visuales. La detección de objetos identifica dónde se encuentran los objetos individuales en una imagen. La segmentación de imágenes proporciona información más detallada asignando etiquetas a los puntos individuales. La seguimiento de objetos conecta las detecciones de múltiples cuadros de video para estimar dónde se mueve un objeto. Los desarrolladores tienen oportunidades para construir sistemas que conectan modelos de AI con aplicaciones reales, dispositivos y flujo de trabajo.
+    <link href="https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"/>
+    <summary>En 2026, varios estudios y empresas tecnológicas lanzaron proyectos que mostraron lo que puede hacer la inteligencia artificial en la pantalla. Aunque muchos de ellos fueron recordatorios de cómo es la "arte" generativa, algunos demostraron cómo la tecnología puede usarse para crear cosas más allá de la basura. Sin embargo, ninguno de ellos es probable que haga ondas durante esta temporada de premios, pero cada uno siente como un signo de cómo está cambiando la industria del entretenimiento. Algunos estudios de cine con elementos de inteligencia artificial se han centrado en utilizar la tecnología para reemplazar diálogos y sincronizar las lecturas de línea de los actores con ciertas tomas. Sin embargo, algunos proyectos, como el cortometraje animado "Dear Upstairs Neighbors" de Connie Qin He, demostraron cómo la tecnología puede usarse para amplificar el arte humano. El cortometraje, desarrollado en colaboración con Google DeepMind, es una historia sobre una mujer exhausta que intenta dormir en un edificio lleno de residentes ruidosos. La producción del cortometraje utilizó un flujo de trabajo único que combinó la animación y la generación de imágenes con la tecnología de Google. El proyecto demostró cómo la inteligencia artificial puede usarse para crear películas hermosas y atractivas, pero también subrayó la importancia de utilizar la tecnología de manera que no reemplaze el arte humano. Otros proyectos, como el documental "Dreams of Violets" de Ash Koosha, demostraron cómo la tecnología puede usarse para crear contenido de bajo presupuesto, pero también mostraron cómo la falta de control y la falta de calidad pueden llevar a proyectos desastrosos. En general, la industria del cine está explorando cómo la inteligencia artificial puede usarse para crear contenido más atractivo y asequible, pero también está enfrentando desafíos en términos de calidad y autenticidad.
 
 Por qué importa:
-La elección del herramienta adecuada depende de las necesidades del proyecto, del entorno de desarrollo existente, la arquitectura del modelo y el objetivo de despliegue. Los desarrolladores nuevos en visión por computadora pueden comenzar con el procesamiento básico de imágenes antes de moverse a modelos de aprendizaje profundo avanzados.</summary>
-    <published>2026-12-14T12:50:30+00:00</published>
+La industria del cine está experimentando un cambio significativo con la adopción de la inteligencia artificial; Algunos estudios y empresas tecnológicas están utilizando la tecnología para crear contenido más atractivo y asequible, pero también están enfrentando desafíos en términos de calidad y autenticidad. La cuestión es cómo utilizar la inteligencia artificial de manera que no reemplaze el arte humano, sino que lo amplifique y cree nuevas oportunidades para los artistas y los productores.</summary>
+    <published>2026-12-15T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/julian_cardozo_dev/gpt-63-astra-que-cambia-hacia-donde-apunta-y-como-elegir-el-nivel-de-esfuerzo-a51</id>
-    <title>[Programación] GPT-6.3 Astra: qué cambia, hacia dónde apunta y cómo elegir el nivel de esfuerzo</title>
-    <updated>2026-12-14T13:15:59.002823+00:00</updated>
+    <id>https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame</id>
+    <title>[Tecnología] Insta360's Toast es una caja de color E Ink de foto de tamaño de bolsillo</title>
+    <updated>2026-12-15T13:22:35.833789+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>The Verge</name>
     </author>
-    <link href="https://dev.to/julian_cardozo_dev/gpt-63-astra-que-cambia-hacia-donde-apunta-y-como-elegir-el-nivel-de-esfuerzo-a51"/>
-    <summary>El modelo GPT-6.3 Astra fue lanzado el 11 de diciembre de 2026 por OpenAI como su nuevo modelo principal para ChatGPT, Codex y la API. El precio de lista es el mismo de GPT-6.2 Astra, con 8 dólares por millón de tokens de entrada, 0,40 por entrada en caché y 40 por salida. El modelo resuelve las mismas tareas con menos tokens, entiende audio y video sin pasos intermedios y, en un modo nuevo, puede trabajar hasta 24 horas en un solo problema. El modelo alcanza 90,6% en LVBench (preguntas sobre videos de una hora) con 0,26 dólares por respuesta. El modo persistente le da al modelo un plazo de 24 horas para una única solicitud. El modelo confirma cuatro movimientos que ya se veían en los lanzamientos de 2026. El esfuerzo de razonamiento se vuelve una perilla de producto con cinco niveles y un modo persistente. El modelo alcanza 78,5% en un conjunto de problemas matemáticos abiertos. El modelo GPT-6.3 Astra incluye audio y video nativos, con una ventana de
+    <link href="https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame"/>
+    <summary>Insta360 lanzó el Toast, una caja de color E Ink de foto de tamaño de bolsillo, que utiliza la tecnología de pantalla de espectro 6 de E Ink para reproducir colores. El Toast se venderá a partir del 15 de diciembre a través de la tienda en línea de Insta360 por $74.99, lo que lo hace una alternativa más asequible a la versión más pequeña de la caja de foto Aura Ink. El Toast tiene una pantalla de 3,7 pulgadas y puede ser magnetizado para ser colocado en superficies metálicas. El dispositivo tiene una batería de 400mAh que dura hasta 195 días, dependiendo de la frecuencia de actualización de imágenes. Se puede transferir contenido de fotos desde el dispositivo móvil a través de Bluetooth y se pueden almacenar hasta 30 imágenes en la caja. El Toast también tiene una función de slideshow y se puede aumentar el número de imágenes almacenadas utilizando el almacenamiento en la nube de Insta360.
 
 Por qué importa:
-de 1.050.000 tokens y una salida máxima de 128.000 tokens; El modelo tiene conocimiento hasta el 18 de mayo de 2026; CONTEXTO_ES: El lanzamiento del modelo GPT-6.3 Astra es importante porque representa un avance significativo en la tecnología de lenguaje natural. El modelo ofrece una mayor eficiencia y capacidad de procesamiento, lo que puede tener un impacto significativo en la forma en que se utilizan las herramientas de ChatGPT y Codex.</summary>
-    <published>2026-12-14T12:50:53+00:00</published>
+El Toast es una innovación importante en el mundo de las cajas de foto, ya que hace que la tecnología de pantalla de espectro 6 de E Ink sea más accesible a un público más amplio. La capacidad de transferir contenido de fotos desde dispositivos móviles y la función de slideshow hacen que el Toast sea una herramienta útil para aquellos que desean compartir recuerdos con familiares y amigos.</summary>
+    <published>2026-12-15T12:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/amstonix/how-we-solved-concurrent-double-bookings-in-salon-scheduling-software-using-mysql-row-locking-14cc</id>
-    <title>[Programación] Solución de doble programación simultánea en el software de programación de citas de salones de belleza utilizando la bloqueada de filas de MySQL</title>
-    <updated>2026-12-14T13:15:59.002777+00:00</updated>
+    <id>https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/</id>
+    <title>[Tecnología] UK’s CMA ordena a WhatsApp permitir a otros agentes de inteligencia artificial después de bloquear Instinct</title>
+    <updated>2026-12-15T13:22:35.833751+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>TechCrunch</name>
     </author>
-    <link href="https://dev.to/amstonix/how-we-solved-concurrent-double-bookings-in-salon-scheduling-software-using-mysql-row-locking-14cc"/>
-    <summary>En un salón de belleza, cuando se construye un software de programación de citas, el peor problema de error no es la disposición de la interfaz gráfica—es un problema de condición de carrera. Dos clientes abren la página de programación de citas de un salón a la misma hora, ambos ven el horario de sábado a las 11:00 AM con Sarah disponible y ambos hacen clic en Confirmar Reserva dentro de milisegundos de cada otro. Si el backend solo ejecuta un SELECT seguido de un INSERT, ambos pedidos pasan la verificación de disponibilidad antes de que se escriba ninguna fila y el salón termina con dos clientes que llegan a la misma silla. Para evitar este problema, se utilizó una bloqueada de fila en MySQL para garantizar que no haya doble programación simultánea. Se utilizó una transacción de MySQL para bloquear la fila del especialista antes de insertar la reserva. Esto garantiza que no haya bloqueo de tabla y que los pedidos se ejecuten de manera serializada. Además, se calcula el tiempo de bloqueo total en el servidor para garantizar que los estilosistas tengan su tiempo de limpieza sin bloquear manualmente el calendario. La solución se implementó en el software de programación de citas de AmstoSlot para Salones y Beauty Studios.
+    <link href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"/>
+    <summary>La Comisión de Competencia del Reino Unido (CMA) ha ordenado a Meta permitir a terceros agentes de inteligencia artificial (IA) en WhatsApp después de que el bloqueo de Instinct, un asistente personal de IA, se implementara el 14 de diciembre. La CMA está preocupada por la posibilidad de que Meta esté limitando la competencia y reduciendo las opciones de los consumidores. El bloqueo de Instinct afectará a usuarios en Europa, Brasil y Turquía, pero el asistente seguirá disponible en WhatsApp en estos países. La CMA ha ordenado a Meta que permita a otros agentes de IA en WhatsApp, lo que podría beneficiar a empresas como Luzia y Zapia. El bloqueo de Instinct se debió a la política de Meta que prohíbe a las empresas utilizar el API de WhatsApp para servir chatbots generales a sus clientes. La CMA ha criticado esta política, argumentando que limita la competencia y reduce las opciones de los consumidores.
 
 Por qué importa:
-Es importante resolver el problema de doble programación simultánea en el software de programación de citas de salones de belleza porque puede causar problemas graves para los clientes y el salón; Si dos clientes programan la misma reserva a la misma hora, puede causar un retraso o incluso una cancelación de la reserva. La solución de bloqueada de fila en MySQL garantiza que no haya doble programación simultánea y que los pedidos se ejecuten de manera serializada, lo que mejora la experiencia del cliente y reduce el riesgo de errores.</summary>
-    <published>2026-12-14T12:51:08+00:00</published>
-  </entry>
-  <entry>
-    <id>https://dev.to/folasunkanmi/predicting-loan-approval-using-machine-learning-with-python-2926</id>
-    <title>[Programación] Prediccion de aprobacion de prestamos utilizando aprendizaje de maquinas con Python</title>
-    <updated>2026-12-14T13:15:59.002721+00:00</updated>
-    <author>
-      <name>DEV Community</name>
-    </author>
-    <link href="https://dev.to/folasunkanmi/predicting-loan-approval-using-machine-learning-with-python-2926"/>
-    <summary>El proyecto "Prediccion de aprobacion de prestamos utilizando aprendizaje de maquinas con Python" busca utilizar el aprendizaje de maquinas para predecir si un solicitud de prestamo debe ser aprobada o rechazada. La empresa financiera necesita herramientas confiables para evaluar las solicitudes de prestamo y reducir el riesgo. El proyecto explora la aplicacion del aprendizaje de maquinas en la prediccion de la aprobacion de prestamos basada en la informacion del solicitante y las caracteristicas financieras. El objetivo es demostrar como las herramientas de data science y aprendizaje de maquinas pueden apoyar la toma de decisiones financieras. El proyecto utiliza Python y herramientas de data science comunes, como GitHub y Zenodo. El proyecto sigue un flujo de trabajo típico de aprendizaje de maquinas, que incluye la limpieza de datos, la exploracion de relaciones entre las caracteristicas del solicitante y la aprobacion del prestamo, la creacion de un modelo de clasificacion para predecir la aprobacion del prestamo, y la evaluacion del modelo para entender su rendimiento predictivo. El proyecto demuestra la aplicacion práctica del aprendizaje de maquinas en el sector financiero. Sin embargo, es importante recordar que un modelo de predicción debe apoyar, no reemplazar, la supervisión humana, las evaluaciones de equidad y la evaluacion del riesgo financiero. El proyecto y los materiales de investigación completos están disponibles en GitHub y Zenodo.
-
-Por qué importa:
-Este proyecto es importante porque ayuda a las instituciones financieras a analizar grandes cantidades de datos de solicitudes de prestamo y identificar patrones que pueden apoyar las decisiones de prestamo. El proyecto demuestra la aplicacion práctica del aprendizaje de maquinas en el sector financiero y puede ser utilizado como un ejemplo de como las herramientas de data science pueden apoyar la toma de decisiones financieras.</summary>
-    <published>2026-12-14T12:51:33+00:00</published>
+La CMA está preocupada por la posibilidad de que Meta esté limitando la competencia y reduciendo las opciones de los consumidores al bloquear a Instinct en WhatsApp. El bloqueo de Instinct se debió a la política de Meta que prohíbe a las empresas utilizar el API de WhatsApp para servir chatbots generales a sus clientes; La CMA ha ordenado a Meta que permita a otros agentes de IA en WhatsApp, lo que podría beneficiar a empresas como Luzia y Zapia.</summary>
+    <published>2026-12-15T12:41:58+00:00</published>
   </entry>
   <entry>
     <id>https://dev.to/javz/the-dev-gift-exchange-2ob8</id>
     <title>[Programación] El regalo de Secret Santa en DEV</title>
-    <updated>2026-12-14T13:15:59.002625+00:00</updated>
+    <updated>2026-12-15T13:22:35.833714+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -415,5 +359,75 @@ Este proyecto es importante porque ayuda a las instituciones financieras a anali
 Por qué importa:
 El autor quiere compartir esta experiencia con la comunidad para fomentar la inspiración y el intercambio de conocimientos entre los desarrolladores. El sistema de Secret Santa en DEV es una forma de celebrar el año que ha pasado y de reflexionar sobre lo que se ha aprendido y construido.</summary>
     <published>2026-12-14T12:51:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/desk2app/you-dont-need-a-mobile-app-to-send-push-notifications-from-nextjs-1dfd</id>
+    <title>[Programación] You Don't Need a Mobile App to Send Push Notifications From Next.js</title>
+    <updated>2026-12-15T13:22:35.833674+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/desk2app/you-dont-need-a-mobile-app-to-send-push-notifications-from-nextjs-1dfd"/>
+    <summary>Un equipo de doce personas que utilizan Next.js para sus dashboards internos, paneles de administración y portales de cliente, no consideran necesario crear una aplicación móvil. Sin embargo, todos desean recibir notificaciones cuando se requiere su atención. El autor presenta una solución que permite enviar notificaciones de push sin necesidad de una aplicación móvil. Para ello, utiliza la API de desk2app y crea un enlace de unificación único para cada usuario. Las notificaciones se envían a través de la aplicación móvil del usuario, que abre la página correspondiente en el navegador. El autor destaca que esta solución es adecuada para web apps que no requieren una aplicación nativa.
+
+Por qué importa:
+Es importante destacar que esta solución es adecuada para web apps que no requieren una aplicación nativa.</summary>
+    <published>2026-12-15T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/yigtwx/transformers-trained-git-on-the-wrong-token-for-18-months-and-the-loss-looked-fine-2d57</id>
+    <title>[Programación] Transformers entrenados con GIT en el token equivocado durante 18 meses y la pérdida parecía normal</title>
+    <updated>2026-12-15T13:22:35.833623+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/yigtwx/transformers-trained-git-on-the-wrong-token-for-18-months-and-the-loss-looked-fine-2d57"/>
+    <summary>En julio, el autor abrió un problema en Hugging Face Transformers titulado "GitForCausalLM doble-shifts la pérdida y se filtran los objetivos a través de las filas de la batch". La solución resultó ser siete líneas. El bug se había instalado en todas las versiones desde v4.49.0 (febrero de 2025) y nunca hizo ruido: no se produjo una excepción ni un valor NaN, y la curva de pérdida parecía normal. El autor explicó que el problema se debía a que el modelo estaba entrenado con la etiqueta equivocada, lo que le permitió sobrevivir durante 18 meses. La solución implica que el modelo debe ser entrenado con la etiqueta correcta y que el helper de pérdida debe ser configurado para no hacer una doble shift. La solución fue aprobada por un mantenedor tres días después de que el autor abriera el problema y se incluyó en la versión v5.15.0.
+
+Por qué importa:
+Este problema es importante porque puede afectar la precisión del modelo y su capacidad para aprender de manera efectiva. La solución proporciona una guía para evitar este tipo de problemas en el futuro y garantizar que los modelos estén entrenados con las etiquetas correctas.</summary>
+    <published>2026-12-15T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/saifuddin/blocking-is-not-enough-deserts-need-planting-3l39</id>
+    <title>[Programación] La falta de moderación en las plataformas de contenido puede causar "desertificacion" moral</title>
+    <updated>2026-12-15T13:22:35.833570+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/saifuddin/blocking-is-not-enough-deserts-need-planting-3l39"/>
+    <summary>La serie de artículos analiza la forma en que las plataformas de contenido pueden causar "desertificacion" moral, debida a la falta de moderación y la propagación de contenido dañino. El autor propone cinco principios para la creación de plataformas que promuevan la "cultura de conocimiento" y reduzcan la "desertificacion" moral. Entre los principios se encuentran que el usuario deba elegir el tiempo y el objetivo, que la plataforma no debe vender datos de los usuarios ni mostrar publicidad, y que los modelos de rol deben tener un nombre y ser responsables. El autor menciona que la empresa Ishraqa Daily, fundada por Saifuddin Ahmed, es un ejemplo de cómo se puede implementar estos principios. La EU AI Act requiere que los proveedores de sistemas generativos marquen sus outputs de manera detectable. Saifuddin Ahmed también fundó Rafu y OtwoX Digital Solutions; Ishraqa Daily es una comunidad en Google Play, la App Store y la Microsoft Store. Saifuddin Ahmed tiene un sitio web personal llamado saifuddin.dev y una cuenta en LinkedIn. El primer principio es que el usuario deba elegir el tiempo y el objetivo, en lugar de ser enganchado por la plataforma. El segundo principio es que la plataforma no debe vender datos de los usuarios ni mostrar publicidad. El tercer principio es que los modelos de rol deben tener un nombre y ser responsables; El cuarto principio es que la institución debe ser un partner y el usuario un productor.
+
+Por qué importa:
+La "desertificacion" moral causada por las plataformas de contenido es un tema importante que requiere atención; La falta de moderación y la propagación de contenido dañino pueden tener consecuencias negativas en la sociedad. Es importante que las plataformas de contenido tomen medidas para promover la "cultura de conocimiento" y reducir la "desertificacion" moral; La implementación de los cinco principios propuestos por el autor puede ser un paso importante en esta dirección.</summary>
+    <published>2026-12-15T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/nocachedev/vary-the-header-that-quietly-splits-your-cache-into-a-thousand-pieces-2cpj</id>
+    <title>[Programación] Vary: el header que divide la caché en mil pedazos</title>
+    <updated>2026-12-15T13:22:35.833492+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/nocachedev/vary-the-header-that-quietly-splits-your-cache-into-a-thousand-pieces-2cpj"/>
+    <summary>Vary es un header que determina cuántas copias de una URL una caché debe mantener. Los diferentes valores de Vary pueden dividir la caché en mil pedazos. Los proveedores de contenido como Cloudflare, Fastly, CloudFront, Akamai y Vercel tienen diferentes comportamientos con respecto a Vary. Algunos proveedores de contenido ignoran Vary, mientras que otros lo consideran para determinar la cantidad de copias de una URL que deben mantenerse en la caché. Los valores de Vary pueden ser Accept-Encoding, User-Agent, Cookie o una combinación de ellos. Los valores de Vary pueden dividir la caché en mil pedazos, lo que puede afectar el rendimiento de la página web. Es importante considerar los valores de Vary al configurar la caché para evitar problemas de rendimiento.
+
+Por qué importa:
+Vary es un header que se utiliza para determinar cuántas copias de una URL una caché debe mantener; Los diferentes valores de Vary pueden dividir la caché en mil pedazos, lo que puede afectar el rendimiento de la página web. Los proveedores de contenido como Cloudflare, Fastly, CloudFront, Akamai y Vercel tienen diferentes comportamientos con respecto a Vary; Algunos proveedores de contenido ignoran Vary, mientras que otros lo consideran para determinar la cantidad de copias de una URL que deben mantenerse en la caché.</summary>
+    <published>2026-12-15T13:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/surmoncloud/ai-agents-automating-repetitive-work-to-free-up-expertise-491i</id>
+    <title>[Programación] Automatizar tareas repetitivas con agentes de inteligencia artificial</title>
+    <updated>2026-12-15T13:22:35.833361+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/surmoncloud/ai-agents-automating-repetitive-work-to-free-up-expertise-491i"/>
+    <summary>La automatización con agentes de inteligencia artificial permite delegar tareas repetitivas, liberando tiempo para enfocarse en la toma de decisiones, la estrategia y las relaciones humanas. Los agentes especializados en tareas específicas amplifican la expertise, eliminando la fricción administrativa; La plataforma n8n permite conectar más de un millar de aplicaciones sin requerir código complejo. Los agentes pueden leer correos electrónicos, extraer información relevante y actualizar CRM, propiciando una integración crucial para equipos de ventas y seguridad que procesan grandes volúmenes de datos. La automatización reduce el tiempo dedicado a tareas de bajo valor, permitiendo un mejor uso del tiempo. Los agentes especializados en roles específicos, como la investigación de temas o la formación de drafts, refinen su rendimiento en cada tarea, mejorando la calidad de los resultados. Los herramientas como n8n evolucionan rápidamente, incorporando capacidades de agentes de inteligencia artificial, lo que permite una automatización más inteligente. La configuración de agentes requiere una estructura clara, identificando procesos repetitivos y estableciendo límites de autonomía. Soluciones como OpenClaw ofrecen una abordaje autónomo, conectando aplicaciones de mensajería con agentes que ejecutan en la propia infraestructura. Es crucial mantener una visión humana en los resultados finales, ya que los agentes no tienen la intuición ni la ética profesional de los humanos. La automatización con agentes de inteligencia artificial transforma las organizaciones, moviéndolas de la ejecución manual de tareas a la supervisión estratégica de flujos de trabajo inteligentes.
+
+Por qué importa:
+La automatización con agentes de inteligencia artificial es crucial para empresas que procesan grandes volúmenes de datos sin sacrificar la respuesta. Los agentes especializados en tareas específicas amplifican la expertise, eliminando la fricción administrativa; La plataforma n8n permite conectar más de un millar de aplicaciones sin requerir código complejo.</summary>
+    <published>2026-12-15T13:00:00+00:00</published>
   </entry>
 </feed>
