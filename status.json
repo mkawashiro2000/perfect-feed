@@ -1,226 +1,226 @@
 {
-  "generated_at": "2026-12-16T14:16:43.002253+00:00",
+  "generated_at": "2026-12-17T18:24:00.699051+00:00",
   "site_url": "https://perfect-feed.kawashiro.dev",
   "run": {
-    "id": 218,
-    "started_at": "2026-12-16T14:00:07.073852+00:00",
-    "finished_at": "2026-12-16T14:16:42.878244+00:00",
-    "status": "success",
-    "article_count": 25,
-    "detail": "Desplegado en 995.8s"
+    "id": 224,
+    "started_at": "2026-12-17T18:00:03.443678+00:00",
+    "finished_at": null,
+    "status": "running",
+    "article_count": 0,
+    "detail": null
   },
   "sources": [
     {
       "source_url": "https://blog.google/technology/rss/",
-      "checked_at": "2026-12-16T14:01:02.177256+00:00",
+      "checked_at": "2026-12-17T18:01:00.881739+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 8
+      "candidate_count": 10
     },
     {
       "source_url": "https://blog.tensorflow.org/feeds/posts/default",
-      "checked_at": "2026-12-16T14:02:16.109664+00:00",
+      "checked_at": "2026-12-17T18:02:21.396332+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 0
     },
     {
       "source_url": "https://css-tricks.com/feed/",
-      "checked_at": "2026-12-16T14:00:12.704677+00:00",
+      "checked_at": "2026-12-17T18:00:14.014302+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 2
     },
     {
       "source_url": "https://dev.to/feed",
-      "checked_at": "2026-12-16T14:00:11.691559+00:00",
+      "checked_at": "2026-12-17T18:00:08.061772+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://feeds.bloomberg.com/markets/news.rss",
-      "checked_at": "2026-12-16T14:02:33.889685+00:00",
+      "checked_at": "2026-12-17T18:02:39.819830+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://feeds.feedburner.com/codinghorror",
-      "checked_at": "2026-12-16T14:00:13.932502+00:00",
+      "checked_at": "2026-12-17T18:00:15.137401+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 0
     },
     {
       "source_url": "https://feeds.feedburner.com/oreilly/radar/atom",
-      "checked_at": "2026-12-16T14:02:13.902001+00:00",
+      "checked_at": "2026-12-17T18:02:09.205666+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 3
     },
     {
       "source_url": "https://github.blog/engineering/feed/",
-      "checked_at": "2026-12-16T14:00:18.221695+00:00",
+      "checked_at": "2026-12-17T18:00:19.233429+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 1
+      "candidate_count": 2
     },
     {
       "source_url": "https://gizmodo.com/feed",
-      "checked_at": "2026-12-16T14:00:46.132434+00:00",
+      "checked_at": "2026-12-17T18:00:43.799270+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://machinelearningmastery.com/feed/",
-      "checked_at": "2026-12-16T14:02:14.210176+00:00",
+      "checked_at": "2026-12-17T18:02:09.530226+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 3
+      "candidate_count": 4
     },
     {
       "source_url": "https://racer.com/feed/",
-      "checked_at": "2026-12-16T14:01:39.129106+00:00",
+      "checked_at": "2026-12-17T18:01:37.436224+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://research.google/blog/rss/",
-      "checked_at": "2026-12-16T14:02:14.939336+00:00",
+      "checked_at": "2026-12-17T18:02:20.254506+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 1
+      "candidate_count": 2
     },
     {
       "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
-      "checked_at": "2026-12-16T14:02:39.436598+00:00",
+      "checked_at": "2026-12-17T18:02:50.345857+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://techcrunch.com/feed/",
-      "checked_at": "2026-12-16T14:01:07.521636+00:00",
+      "checked_at": "2026-12-17T18:01:06.183889+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://towardsdatascience.com/feed",
-      "checked_at": "2026-12-16T14:02:02.651133+00:00",
+      "checked_at": "2026-12-17T18:02:02.783062+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 7
     },
     {
       "source_url": "https://www.autosport.com/rss/f1/news",
-      "checked_at": "2026-12-16T14:01:22.983195+00:00",
+      "checked_at": "2026-12-17T18:01:21.141917+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
-      "checked_at": "2026-12-16T14:02:28.147027+00:00",
+      "checked_at": "2026-12-17T18:02:34.216598+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://www.engadget.com/rss.xml",
-      "checked_at": "2026-12-16T14:00:40.625597+00:00",
+      "checked_at": "2026-12-17T18:00:38.279054+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://www.f1technical.net/rss/news.xml",
-      "checked_at": "2026-12-16T14:01:17.261861+00:00",
+      "checked_at": "2026-12-17T18:01:14.315912+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 1
+      "candidate_count": 0
     },
     {
       "source_url": "https://www.ft.com/?format=rss",
-      "checked_at": "2026-12-16T14:02:50.099781+00:00",
+      "checked_at": "2026-12-17T18:02:56.005025+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://www.kdnuggets.com/feed",
-      "checked_at": "2026-12-16T14:02:07.967096+00:00",
+      "checked_at": "2026-12-17T18:02:03.089713+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 5
+      "candidate_count": 6
     },
     {
       "source_url": "https://www.motorsport.com/rss/f1/news/",
-      "checked_at": "2026-12-16T14:01:28.437716+00:00",
+      "checked_at": "2026-12-17T18:01:26.559706+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://www.racefans.net/feed/",
-      "checked_at": "2026-12-16T14:01:40.343631+00:00",
+      "checked_at": "2026-12-17T18:01:38.749059+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://www.reddit.com/r/learnprogramming/.rss",
-      "checked_at": "2026-12-16T14:00:17.493719+00:00",
+      "checked_at": "2026-12-17T18:00:18.551250+00:00",
       "success": 0,
       "detail": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/learnprogramming/.rss",
       "candidate_count": 0
     },
     {
       "source_url": "https://www.reddit.com/r/programming/.rss",
-      "checked_at": "2026-12-16T14:00:09.136021+00:00",
+      "checked_at": "2026-12-17T18:00:06.543540+00:00",
       "success": 0,
       "detail": "404 Client Error: Not Found for url: https://www.reddit.com/r/programming/.rss",
       "candidate_count": 0
     },
     {
       "source_url": "https://www.smashingmagazine.com/feed/",
-      "checked_at": "2026-12-16T14:00:20.903883+00:00",
+      "checked_at": "2026-12-17T18:00:21.333683+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 1
+      "candidate_count": 2
     },
     {
       "source_url": "https://www.stlouisfed.org/rss/page%20resources/publications/blog-entries",
-      "checked_at": "2026-12-16T14:02:51.089857+00:00",
+      "checked_at": "2026-12-17T18:02:57.081872+00:00",
       "success": 1,
       "detail": "ok",
-      "candidate_count": 1
+      "candidate_count": 2
     },
     {
       "source_url": "https://www.theverge.com/rss/index.xml",
-      "checked_at": "2026-12-16T14:00:35.041851+00:00",
+      "checked_at": "2026-12-17T18:00:32.832471+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     },
     {
       "source_url": "https://www.wired.com/feed/category/gear/latest/rss",
-      "checked_at": "2026-12-16T14:00:51.503578+00:00",
+      "checked_at": "2026-12-17T18:00:49.199257+00:00",
       "success": 1,
       "detail": "ok",
       "candidate_count": 10
     }
   ],
   "quality": {
-    "discovered": 173,
-    "full": 38,
-    "rejected": 11,
+    "discovered": 180,
+    "full": 34,
+    "rejected": 13,
     "sources": [
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://blog.tensorflow.org/feeds/posts/default",
         "category": "data_science",
         "feed_ok": 1,
@@ -228,10 +228,10 @@
         "full_count": 0,
         "rejected_count": 0,
         "detail": "{\"mode\": \"fallback\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:02:22.234480+00:00"
+        "created_at": "2026-12-17T18:02:28.918696+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://feeds.feedburner.com/oreilly/radar/atom",
         "category": "data_science",
         "feed_ok": 1,
@@ -239,32 +239,32 @@
         "full_count": 1,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:02:22.194981+00:00"
+        "created_at": "2026-12-17T18:02:28.877825+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://machinelearningmastery.com/feed/",
         "category": "data_science",
         "feed_ok": 1,
-        "discovered_count": 3,
+        "discovered_count": 4,
         "full_count": 1,
-        "rejected_count": 1,
-        "detail": "{\"mode\": \"probe\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {\"solo 19 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/\": 1}}",
-        "created_at": "2026-12-16T14:02:22.208116+00:00"
+        "rejected_count": 0,
+        "detail": "{\"mode\": \"probe\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
+        "created_at": "2026-12-17T18:02:28.892055+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://research.google/blog/rss/",
         "category": "data_science",
         "feed_ok": 1,
-        "discovered_count": 1,
-        "full_count": 1,
+        "discovered_count": 2,
+        "full_count": 2,
         "rejected_count": 0,
-        "detail": "{\"mode\": \"fallback\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:02:22.221656+00:00"
+        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
+        "created_at": "2026-12-17T18:02:28.905837+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://towardsdatascience.com/feed",
         "category": "data_science",
         "feed_ok": 1,
@@ -272,131 +272,131 @@
         "full_count": 2,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:02:22.168459+00:00"
+        "created_at": "2026-12-17T18:02:28.836092+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.kdnuggets.com/feed",
         "category": "data_science",
         "feed_ok": 1,
-        "discovered_count": 5,
-        "full_count": 2,
+        "discovered_count": 6,
+        "full_count": 1,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:02:22.182161+00:00"
+        "created_at": "2026-12-17T18:02:28.857256+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://feeds.bloomberg.com/markets/news.rss",
         "category": "economia",
         "feed_ok": 1,
         "discovered_count": 10,
         "full_count": 0,
         "rejected_count": 1,
-        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 27 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.bloomberg.com/news/articles/2026-12-16/rolex-and-gold-gifts-for-trump-prompt-rebuke-by-swiss-lawmakers\": 1}}",
-        "created_at": "2026-12-16T14:02:58.198158+00:00"
+        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 40 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules\": 1}}",
+        "created_at": "2026-12-17T18:03:03.828318+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
         "category": "economia",
         "feed_ok": 1,
         "discovered_count": 10,
         "full_count": 0,
         "rejected_count": 1,
-        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 24 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.nytimes.com/2026/12/16/business/dealbook/nvidia-jensen-huang-affairs.html\": 1}}",
-        "created_at": "2026-12-16T14:02:58.211409+00:00"
+        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 25 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html\": 1}}",
+        "created_at": "2026-12-17T18:03:03.841060+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
         "category": "economia",
         "feed_ok": 1,
         "discovered_count": 10,
-        "full_count": 6,
+        "full_count": 4,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:02:58.183115+00:00"
+        "created_at": "2026-12-17T18:03:03.810013+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.ft.com/?format=rss",
         "category": "economia",
         "feed_ok": 1,
         "discovered_count": 10,
         "full_count": 0,
         "rejected_count": 1,
-        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 16 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1\": 1}}",
-        "created_at": "2026-12-16T14:02:58.224523+00:00"
+        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 12 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1\": 1}}",
+        "created_at": "2026-12-17T18:03:03.853750+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.stlouisfed.org/rss/page%20resources/publications/blog-entries",
         "category": "economia",
         "feed_ok": 1,
-        "discovered_count": 1,
-        "full_count": 1,
+        "discovered_count": 2,
+        "full_count": 2,
         "rejected_count": 0,
-        "detail": "{\"mode\": \"fallback\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:02:58.237797+00:00"
+        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
+        "created_at": "2026-12-17T18:03:03.867693+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://racer.com/feed/",
         "category": "formula1",
         "feed_ok": 1,
         "discovered_count": 10,
         "full_count": 0,
         "rejected_count": 1,
-        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 13 palabras, solo 1 párrafos; descarga: 429 Client Error: Too Many Requests for url: https://racer.com/2026/12/15/there-are-a-few-things-we-need-to-leave-in-2026\": 1}}",
-        "created_at": "2026-12-16T14:01:57.087121+00:00"
+        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 31 palabras, solo 1 párrafos; descarga: 429 Client Error: Too Many Requests for url: https://racer.com/2026/12/17/droplight-dropout-leaves-foster-rll-in-the-lurch\": 1}}",
+        "created_at": "2026-12-17T18:01:57.199116+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.autosport.com/rss/f1/news",
         "category": "formula1",
         "feed_ok": 1,
         "discovered_count": 10,
         "full_count": 0,
         "rejected_count": 1,
-        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 69 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/\": 1}}",
-        "created_at": "2026-12-16T14:01:57.044000+00:00"
+        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 67 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/\": 1}}",
+        "created_at": "2026-12-17T18:01:57.172802+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.f1technical.net/rss/news.xml",
         "category": "formula1",
         "feed_ok": 1,
-        "discovered_count": 1,
-        "full_count": 1,
+        "discovered_count": 0,
+        "full_count": 0,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:01:57.001689+00:00"
+        "created_at": "2026-12-17T18:01:57.153915+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.motorsport.com/rss/f1/news/",
         "category": "formula1",
         "feed_ok": 1,
         "discovered_count": 10,
         "full_count": 0,
         "rejected_count": 1,
-        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 66 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/\": 1}}",
-        "created_at": "2026-12-16T14:01:57.073081+00:00"
+        "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {\"solo 70 palabras, solo 1 párrafos; descarga: 403 Client Error: Forbidden for url: https://www.motorsport.com/f1/news/how-a-grandfathers-f1-surprise-kept-getting-bigger-best-present-ive-ever-had/10883546/\": 1}}",
+        "created_at": "2026-12-17T18:01:57.185976+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.racefans.net/feed/",
         "category": "formula1",
         "feed_ok": 1,
         "discovered_count": 10,
         "full_count": 5,
-        "rejected_count": 2,
-        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {\"solo 1 párrafos\": 1, \"solo 143 palabras\": 1}}",
-        "created_at": "2026-12-16T14:01:57.100134+00:00"
+        "rejected_count": 5,
+        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {\"solo 157 palabras\": 1, \"solo 147 palabras\": 1, \"solo 137 palabras\": 1, \"solo 1 párrafos\": 1, \"solo 143 palabras\": 1}}",
+        "created_at": "2026-12-17T18:01:57.212228+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://css-tricks.com/feed/",
         "category": "programacion",
         "feed_ok": 1,
@@ -404,21 +404,21 @@
         "full_count": 1,
         "rejected_count": 1,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {\"solo 1 párrafos\": 1}}",
-        "created_at": "2026-12-16T14:00:29.616840+00:00"
+        "created_at": "2026-12-17T18:00:27.210563+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://dev.to/feed",
         "category": "programacion",
         "feed_ok": 1,
         "discovered_count": 10,
-        "full_count": 5,
-        "rejected_count": 1,
-        "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {\"solo 136 palabras\": 1}}",
-        "created_at": "2026-12-16T14:00:29.580438+00:00"
+        "full_count": 2,
+        "rejected_count": 0,
+        "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
+        "created_at": "2026-12-17T18:00:27.196099+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://feeds.feedburner.com/codinghorror",
         "category": "programacion",
         "feed_ok": 1,
@@ -426,21 +426,21 @@
         "full_count": 0,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:00:29.630693+00:00"
+        "created_at": "2026-12-17T18:00:27.224084+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://github.blog/engineering/feed/",
         "category": "programacion",
         "feed_ok": 1,
-        "discovered_count": 1,
-        "full_count": 1,
+        "discovered_count": 2,
+        "full_count": 2,
         "rejected_count": 0,
-        "detail": "{\"mode\": \"fallback\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:00:29.657126+00:00"
+        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
+        "created_at": "2026-12-17T18:00:27.250795+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.reddit.com/r/learnprogramming/.rss",
         "category": "programacion",
         "feed_ok": 0,
@@ -448,10 +448,10 @@
         "full_count": 0,
         "rejected_count": 0,
         "detail": "{\"mode\": \"probe\", \"enabled\": false, \"feed\": \"429 Client Error: Too Many Requests for url: https://www.reddit.com/r/learnprogramming/.rss\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:00:29.643482+00:00"
+        "created_at": "2026-12-17T18:00:27.237585+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.reddit.com/r/programming/.rss",
         "category": "programacion",
         "feed_ok": 0,
@@ -459,32 +459,32 @@
         "full_count": 0,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": false, \"feed\": \"404 Client Error: Not Found for url: https://www.reddit.com/r/programming/.rss\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:00:29.343785+00:00"
+        "created_at": "2026-12-17T18:00:27.180077+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.smashingmagazine.com/feed/",
         "category": "programacion",
         "feed_ok": 1,
-        "discovered_count": 1,
-        "full_count": 1,
+        "discovered_count": 2,
+        "full_count": 2,
         "rejected_count": 0,
-        "detail": "{\"mode\": \"fallback\", \"enabled\": false, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:00:29.680769+00:00"
+        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
+        "created_at": "2026-12-17T18:00:27.264321+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://blog.google/technology/rss/",
         "category": "tecnologia",
         "feed_ok": 1,
-        "discovered_count": 8,
-        "full_count": 3,
-        "rejected_count": 0,
-        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:01:16.790382+00:00"
+        "discovered_count": 10,
+        "full_count": 2,
+        "rejected_count": 1,
+        "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {\"solo 159 palabras, solo 1 párrafos\": 1}}",
+        "created_at": "2026-12-17T18:01:13.834457+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://gizmodo.com/feed",
         "category": "tecnologia",
         "feed_ok": 1,
@@ -492,10 +492,10 @@
         "full_count": 1,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:01:16.709196+00:00"
+        "created_at": "2026-12-17T18:01:13.808678+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://techcrunch.com/feed/",
         "category": "tecnologia",
         "feed_ok": 1,
@@ -503,10 +503,10 @@
         "full_count": 3,
         "rejected_count": 0,
         "detail": "{\"mode\": \"fallback\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:01:16.826523+00:00"
+        "created_at": "2026-12-17T18:01:13.847529+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.engadget.com/rss.xml",
         "category": "tecnologia",
         "feed_ok": 1,
@@ -514,10 +514,10 @@
         "full_count": 1,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:01:16.684222+00:00"
+        "created_at": "2026-12-17T18:01:13.795998+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.theverge.com/rss/index.xml",
         "category": "tecnologia",
         "feed_ok": 1,
@@ -525,10 +525,10 @@
         "full_count": 1,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:01:16.640370+00:00"
+        "created_at": "2026-12-17T18:01:13.776638+00:00"
       },
       {
-        "run_id": 218,
+        "run_id": 224,
         "source_url": "https://www.wired.com/feed/category/gear/latest/rss",
         "category": "tecnologia",
         "feed_ok": 1,
@@ -536,24 +536,19 @@
         "full_count": 1,
         "rejected_count": 0,
         "detail": "{\"mode\": \"active\", \"enabled\": true, \"feed\": \"ok\", \"reasons\": {}}",
-        "created_at": "2026-12-16T14:01:16.743643+00:00"
+        "created_at": "2026-12-17T18:01:13.821745+00:00"
       }
     ]
   },
   "rates": {
     "fuente": "InfoDolar.com.do",
-    "timestamp": "16/12/2026 10:00",
+    "timestamp": "17/12/2026 14:00",
     "usd": {
       "promedio": {
-        "compra": "60.54",
-        "venta": "62.26"
+        "compra": "60.28",
+        "venta": "62.04"
       },
       "bancos": [
-        {
-          "banco": "Banco BHD",
-          "compra": "59.10",
-          "venta": "62.35"
-        },
         {
           "banco": "Banesco",
           "compra": "59.10",
@@ -566,48 +561,43 @@
         },
         {
           "banco": "Bonanza Banco",
-          "compra": "61.00",
+          "compra": "60.70",
           "venta": "62.25"
         },
         {
-          "banco": "Panora Exchange",
-          "compra": "61.20",
-          "venta": "62.00"
-        },
-        {
           "banco": "Moneycorps",
-          "compra": "61.40",
-          "venta": "62.10"
-        },
-        {
-          "banco": "Cambio Extranjero",
-          "compra": "61.52",
-          "venta": "62.18"
+          "compra": "60.70",
+          "venta": "61.70"
         },
         {
           "banco": "RM",
-          "compra": "61.50",
-          "venta": "62.20"
+          "compra": "61.00",
+          "venta": "61.70"
         },
         {
-          "banco": "SCT",
-          "compra": "61.40",
-          "venta": "62.20"
+          "banco": "Gamelin",
+          "compra": "60.50",
+          "venta": "61.80"
         },
         {
           "banco": "Motor Crédito",
-          "compra": "61.15",
-          "venta": "62.20"
+          "compra": "60.95",
+          "venta": "61.85"
+        },
+        {
+          "banco": "Panora Exchange",
+          "compra": "60.90",
+          "venta": "61.90"
+        },
+        {
+          "banco": "SCT",
+          "compra": "60.80",
+          "venta": "61.90"
         },
         {
           "banco": "Taveras",
-          "compra": "61.70",
-          "venta": "62.30"
-        },
-        {
-          "banco": "Asociación Duarte",
-          "compra": "60.00",
-          "venta": "62.35"
+          "compra": "61.00",
+          "venta": "62.00"
         },
         {
           "banco": "Asociación Cibao de Ahorros y Préstamos",
@@ -615,35 +605,25 @@
           "venta": "62.35"
         },
         {
-          "banco": "Gamelin",
-          "compra": "61.30",
+          "banco": "Asociación La Nacional de Ahorros y Préstamos",
+          "compra": "59.90",
           "venta": "62.35"
         },
         {
           "banco": "Asociación Peravia de Ahorros y Préstamos",
           "compra": "59.00",
           "venta": "62.35"
-        },
-        {
-          "banco": "Asociación La Nacional de Ahorros y Préstamos",
-          "compra": "59.90",
-          "venta": "62.35"
         }
       ],
       "from_cache": false,
-      "fetched_at": "2026-12-16T14:00:07.631612+00:00"
+      "fetched_at": "2026-12-17T18:00:05.054789+00:00"
     },
     "eur": {
       "promedio": {
-        "compra": "65.39",
-        "venta": "68.74"
+        "compra": "64.81",
+        "venta": "67.96"
       },
       "bancos": [
-        {
-          "banco": "Banco BHD",
-          "compra": "64.50",
-          "venta": "70.00"
-        },
         {
           "banco": "Banesco",
           "compra": "64.50",
@@ -651,28 +631,28 @@
         },
         {
           "banco": "Banco Lafise",
-          "compra": "65.55",
-          "venta": "69.95"
-        },
-        {
-          "banco": "Cambio Extranjero",
-          "compra": "66.10",
-          "venta": "67.45"
-        },
-        {
-          "banco": "Moneycorps",
-          "compra": "66.00",
-          "venta": "67.50"
+          "compra": "64.35",
+          "venta": "67.40"
         },
         {
           "banco": "RM",
-          "compra": "66.00",
-          "venta": "67.50"
+          "compra": "65.00",
+          "venta": "66.80"
+        },
+        {
+          "banco": "Cambio Extranjero",
+          "compra": "65.00",
+          "venta": "67.00"
+        },
+        {
+          "banco": "Moneycorps",
+          "compra": "65.30",
+          "venta": "67.20"
         },
         {
           "banco": "Capla",
-          "compra": "66.00",
-          "venta": "67.60"
+          "compra": "65.00",
+          "venta": "67.40"
         },
         {
           "banco": "Asociación Cibao de Ahorros y Préstamos",
@@ -681,7 +661,7 @@
         }
       ],
       "from_cache": false,
-      "fetched_at": "2026-12-16T14:00:08.440746+00:00"
+      "fetched_at": "2026-12-17T18:00:05.849800+00:00"
     }
   }
 }
