@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <id>https://perfect-feed.kawashiro.dev</id>
   <title>Perfect Feed — Noticias en Español</title>
-  <updated>2026-12-17T18:23:59.772211+00:00</updated>
+  <updated>2026-12-18T16:17:54.872109+00:00</updated>
   <author>
     <name>Perfect Feed</name>
   </author>
@@ -11,163 +11,93 @@
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>Noticias de tecnología, F1, data science y economía traducidas al español, con tasas de cambio de República Dominicana.</subtitle>
   <entry>
-    <id>https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html</id>
-    <title>[Economía] El mercado de hipotecas está "congelado", según economista de la MBA</title>
-    <updated>2026-12-17T18:23:59.773424+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html</id>
+    <title>[Economía] Elizabeth Holmes pide ser liberada de la cárcel en nuevo desafío a la convicción de Theranos</title>
+    <updated>2026-12-18T16:17:54.873538+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html"/>
-    <summary>El mercado de hipotecas experimentó una caída del 0,9% en la semana pasada, pero la demanda de hipotecas no se movió, según el índice de la Asociación de Bancos de Hipotecas. Las tasas de interés para hipotecas fijas de 30 años disminuyeron ligeramente, pero la demanda de refinanceó no se movió debido a las tasas de interés que siguen siendo más altas que el año anterior. Las aplicaciones para comprar una casa cayeron 0,2% en la semana pasada y están 16% por debajo del mismo período del año anterior. Los compradores están buscando hipotecas con tasas de interés más bajas, pero la oferta de hipotecas sigue siendo alta. La demanda de hipotecas no ha respondido a las tasas de interés, que están a su nivel más bajo desde principios de noviembre. El economista Joel Kan atribuye esto a la expectativa de que la política monetaria se relajará, lo que ayudará a reducir la inflación. La demanda de refinanceó cayó 1% en la semana pasada y está 56% por debajo del mismo período del año anterior. Los compradores no tienen incentivos para refinancear debido a las tasas de interés que siguen siendo más altas que el año anterior. Las aplicaciones para hipotecas con tasas de interés más bajas aumentaron, pero esto se contrarrestó con una caída del 3% en las aplicaciones para hipotecas gubernamentales.
+    <link href="https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"/>
+    <summary>Elizabeth Holmes, la ex CEO de Theranos, ha solicitado que se le revierta su condenación por fraude o se le otorgue un nuevo escrutinio de evidencia en una solicitud presentada por su abogado el jueves; En noviembre de 2022, Holmes fue condenada a más de 11 años de prisión por engañar a los inversores sobre la eficacia de la tecnología de Theranos; En marzo, su sentencia se redujo a casi 10 años. El jueves, la solicitud alega que los fiscalistas federales tenían acceso a más de 28 millones de archivos, incluyendo datos de pacientes, resultados de pruebas y registros de laboratorio clínicos, mientras que repetidamente decían a Holmes y la corte que la evidencia clave estaba desaparecida, perdida o destruida. Sus abogados sostienen que esos registros podrían haber ayudado a Holmes desafiar la afirmación del fiscalismo de que ella sabía engañar a los inversores sobre la confiabilidad de la tecnología de pruebas de sangre de Theranos. En marzo de 2018, el valor privado de la empresa fue de $9 mil millones; Holmes fue condenada por cuatro cuentas de fraude de inversores, pero se absolvió en cuentas relacionadas con los pacientes; En 2025, el Tribunal Federal de Apelaciones confirmó la condenación de Holmes; En 2015, The Wall Street Journal informó que la tecnología de pruebas de sangre de Theranos no estaba cumpliendo con las promesas de la empresa. Testigos y otros testigos más tarde describieron cómo Holmes y el ex director ejecutivo Ramesh "Sunny" Balwani engañaron a los pacientes, socios de negocios, inversores y empleados sobre el progreso de la empresa y lo que su tecnología podía hacer. El jueves, la solicitud dice que los fiscalistas presentaron testimonio sobre siete pruebas fallidas, de un total de ocho millones de pruebas que realizó Theranos durante el período relevante, y argumenta que el jurado no tuvo una "evaluación sólida" de la tasa de errores de la tecnología. La solicitud cita un análisis preliminar de la "Normandy Drive", que incluye una serie de datos de laboratorio de Theranos; La solicitud dice que un químico de laboratorio desconocido utilizó ese datos para concluir: "La prueba de sangre de Theranos por puntapunta de sangre reflejada en los archivos... fue tanto precisa y confiable como se medía contra los resultados de un analizador comercial de oro en la misma sangre de los donantes, dentro de los márgenes que los laboratorios utilizan para ese propósito". En un documento separado el jueves, Holmes dijo que primero aprendió en junio de 2024, después de comenzar a cumplir su sentencia, que los registros de la empresa creídos que estaban perdidos habían sido preservados, y sus abogados luego localizaron la "Normandy Drive" en una búsqueda de almacenamiento de la nube más tarde ese año. Holmes dijo que su socio William "Billy" Evans recibió una copia cifrada de parte del drive en enero de 2026, solo después de que se resolvió el caso civil contra ella; Sus abogados siguen buscando acceso a la archiva completa, dijo ella.
 
 Por qué importa:
-El mercado de hipotecas está "congelado" debido a la falta de incentivos para refinancear, según el economista Joel Kan. Esto se debe a que las tasas de interés siguen siendo más altas que el año anterior, lo que hace que los compradores no tengan razón para refinancear.</summary>
-    <published>2026-12-16T12:00:01+00:00</published>
+La solicitud de Holmes es importante porque podría tener implicaciones para otros que han sido engañados por la empresa.</summary>
+    <published>2026-12-18T10:34:01+00:00</published>
   </entry>
   <entry>
-    <id>https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html</id>
-    <title>[Economía] La fortuna de la familia Trump en criptomonedas se evapora</title>
-    <updated>2026-12-17T18:23:59.773389+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html</id>
+    <title>[Economía] Nvidia está haciendo que los proveedores de nube de inteligencia artificial policien a sus clientes' clientes, documentos muestran</title>
+    <updated>2026-12-18T16:17:54.873504+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html"/>
-    <summary>El presidente Donald Trump tiene una estabilidad de criptomonedas que ha caído por debajo de $1. La fortuna de la familia Trump en criptomonedas ha disminuido significativamente, con más de $4 mil millones de valor evaporado en tres de sus principales holdings relacionadas con criptomonedas. El presidente Trump informó de ganancias de $1.4 mil millones en ingresos relacionados con criptomonedas en 2025; La estabilidad de criptomonedas de la familia Trump ha sido afectada por restricciones de comercio impuestas por World Liberty y exchanges. El valor de las tokens de Eric Trump, que era de $1 mil millones, ha caído a $23 millones; La familia Trump puede beneficiarse de la venta de tokens, independientemente de su desempeño posterior. La fortuna de la familia Trump en criptomonedas se está desmoronando, con pérdidas que se han acelerado desde el tercer trimestre de 2026. La circulación de USD1 ha caído a $2.1 mil millones el 8 de diciembre; La disminución ha reducido las ganancias potenciales de interés anual en la reserva a $83 millones. El presidente Trump informó de ganancias de $197 millones en transacciones de equidad en el año anterior. La estabilidad de USD1 se vio afectada en noviembre, lo que llevó a la regulación; La empresa Trump Media tuvo que buscar fondos para pagar una deuda vencida el 1 de diciembre. La empresa ha perdido más de $1.1 mil millones de valor este año; La empresa tuvo que pagar $884 millones a los inversores que optaron por retirarse en 2025. La empresa tomó préstamos de $250 millones de una subsidiaria de Coinbase y $200 millones de una afiliada de Blockchain.com.
+    <link href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"/>
+    <summary>Nvidia ha solicitado a los proveedores de nube de inteligencia artificial que informen directamente a la empresa sobre violaciones de controles de exportación en los Estados Unidos. Los proveedores de nube deben vetar a las empresas que acceden a la potencia de computación en el nivel de los clientes directos y proporcionar a Nvidia registros de esas verificaciones. Estas medidas de cumplimiento son parte de los esfuerzos de Nvidia para ampliar sus programas de control de exportación. La empresa ha enfrentado críticas en el Congreso por no asegurar que sus chips no fueran enviados ilegalmente a China. En un testimonio reciente, el CEO de Nvidia admitió que algunos chips habían sido enviados a China, pero enfatizó la dificultad de rastrear los chips una vez que salen de las manos de la empresa. Los proveedores de nube y los fabricantes de servidores están ajustando sus operaciones para cumplir con las nuevas regulaciones. Las empresas que buscan obtener chips de Nvidia deben ahora obtener licencias del Departamento de Comercio de los Estados Unidos y realizar visitas en persona a los sitios de los centros de datos. Estas medidas de cumplimiento han aumentado significativamente el tiempo que tardan en obtener los chips, pasando de ocho a doce meses.
 
 Por qué importa:
-La noticia es importante porque muestra cómo la fluctuación de la criptomoneda afecta a la fortuna de la familia Trump. La pérdida de valor de sus holdings en criptomonedas es un ejemplo de cómo la volatilidad del mercado puede tener consecuencias significativas para las personas y las empresas que invierten en criptomonedas.</summary>
-    <published>2026-12-16T12:44:33+00:00</published>
+La implementación de estas nuevas regulaciones refleja la creciente preocupación en Washington sobre la posible transferencia ilegal de chips de inteligencia artificial a China; Los Estados Unidos han restringido la mayoría de las exportaciones de chips de Nvidia a China durante años, pero las empresas chinas pueden aún rentar potencia de computación de centros de datos en el extranjero. La medida de cumplimiento de Nvidia busca asegurar que los chips no sean enviados ilegalmente a China y refleja la necesidad de mayor transparencia y control en el sector de la inteligencia artificial.</summary>
+    <published>2026-12-18T13:49:13+00:00</published>
   </entry>
   <entry>
-    <id>https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html</id>
-    <title>[Economía] admitido Huang a relaciones sexuales con nacionales extranjeros</title>
-    <updated>2026-12-17T18:23:59.773353+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html</id>
+    <title>[Economía] Micron ofrece year-end reassurance sobre construcción de AI</title>
+    <updated>2026-12-18T16:17:54.873468+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"/>
-    <summary>El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves; Esto se reveló a través de personas cercanas a su testimonio. El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves; Esto se reveló a través de personas cercanas a su testimonio. El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves; Esto se reveló a través de personas cercanas a su testimonio. El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves; Esto se reveló a través de personas cercanas a su testimonio. El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves. Esto se reveló a través de personas cercanas a su testimonio. El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves. Esto se reveló a través de personas cercanas a su testimonio. El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves. Esto se reveló a través de personas cercanas a su testimonio.
+    <link href="https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"/>
+    <summary>Micron, el último gran fabricante de infraestructura que informó sus ganancias en 2026, ha asegurado a los inversores que no hay un freno en la construcción de la inteligencia artificial. El CEO Sanjay Mehrotra dijo que no ve cuando la oferta puede alcanzar la demanda. A pesar de esto, Micron superó las expectativas y superó las estimaciones de guía, proyectando que la ganancia anual del cuarto trimestre se triplicará. Sin embargo, la acción de la empresa cayó el 7% en comercio prolongado, y sus acciones cayeron el 20% en el trimestre actual. Los inversores están preocupados por el futuro, especialmente por el año 2028, cuando se espera que la demanda de memoria se reduzca. Además, hay varios factores que pueden afectar la industria, como cambios en las políticas de datos de AI y la situación de Nvidia, que ha perdido la confianza de los inversores debido a la crisis de liderazgo. Micron ha anunciado un nuevo fab de paquetado avanzado para HBM en Nueva York, lo que muestra su compromiso con la inversión en la industria.
 
 Por qué importa:
-El CEO de Nvidia, Jensen Huang, admitió tener relaciones sexuales con nacionales extranjeros, incluyendo a al menos una mujer de Taiwán y una de Eslovenia, en una audiencia cerrada con el Comité de Inteligencia del Congreso el jueves. Esto se reveló a través de personas cercanas a su testimonio.</summary>
-    <published>2026-12-16T12:55:28+00:00</published>
+La construcción de la inteligencia artificial es un tema importante en la industria de los semiconductores, y Micron es un fabricante clave en este proceso. La empresa ha sido criticada por su crecimiento y su capacidad para mantenerse a la vanguardia de la tecnología; La situación de Nvidia, que ha perdido la confianza de los inversores debido a la crisis de liderazgo, también es un factor que puede afectar la industria; Los inversores están preocupados por el futuro de la industria, especialmente por el año 2028, cuando se espera que la demanda de memoria se reduzca.</summary>
+    <published>2026-12-18T14:43:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html</id>
-    <title>[Economía] Apple capping Siri AI just as it gives users more reasons to try it</title>
-    <updated>2026-12-17T18:23:59.773318+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html</id>
+    <title>[Economía] El presidente de la Reserva Federal de Nueva York, John Williams, afirma que la inflación impulsada por la inteligencia artificial probablemente requerirá más tasas de interés.</title>
+    <updated>2026-12-18T16:17:54.873430+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html"/>
-    <summary>Apple ha introducido límites para el uso de Siri AI en sus dispositivos, lo que puede disuadir a los usuarios de utilizar la función. Los límites, que fueron introducidos en iOS 27.3, limitan el número de solicitudes de Siri que se pueden realizar en un día. Los usuarios que alcanzan el límite pueden seguir haciendo solicitudes básicas, pero las solicitudes avanzadas se pausan hasta que el límite se resuelva. Apple ha argumentado que los límites son "generosos" y que los usuarios pueden pagar o esperar hasta que se resuelva el límite. Sin embargo, algunos expertos han expresado preocupación sobre la limitación, argumentando que puede disuadir a los usuarios de utilizar la función. El objetivo de Apple es aumentar las ventas de sus servicios, incluyendo iCloud+, que ofrece una cantidad limitada de almacenamiento y otros beneficios. Los límites de Siri AI pueden ser un factor en la decisión de los usuarios de pagar por estos servicios. Apple espera que los usuarios paguen más por los servicios, lo que podría aumentar las ventas de la empresa.
+    <link href="https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"/>
+    <summary>El presidente de la Reserva Federal de Nueva York, John Williams, ha expresado que la inteligencia artificial está creando una demanda en la economía que está impulsando los precios y probablemente requerirá tasas de interés más altas. Según Williams, la demanda impulsada por las inversiones y el gasto relacionadas con la inteligencia artificial está "pushtiéndose" las precios de los consumidores y las empresas. Esto, a su vez, podría llevar a más presiones inflacionarias en los próximos años. Esta opinión coincide con la de algunos de sus colegas, como el presidente de la Reserva Federal de Chicago, Austan Goolsbee. Sin embargo, se encuentra en desacuerdo con la administración del presidente, que cree que los choques de suministro, como la guerra en Irán y las tarifas, están disminuyendo y permitirían a la Reserva Federal relajar su enfoque en la política monetaria. El director del Consejo Nacional de la Economía, Kevin Hassett, ha sugerido que los miembros del Comité de Política Monetaria "pueden estar sobreestimando" la relación entre la desempleo y la inflación, lo que podría llevar a tasas de interés más altas. Williams mismo ha expresado que espera que la inflación se enfríe en los próximos años, debido a una política monetaria más restrictiva y el impacto disminuyente de los choques de suministro. La Reserva Federal ha aumentado su tasa de interés en dos ocasiones desde septiembre, y los mercados están previsando una tercera subida en enero, con una probabilidad del 85% según FedWatch. Williams también ha hablado sobre la posibilidad de que deba renunciar en 2027, cuando cumplirá 65 años, aunque ha expresado su deseo de seguir trabajando en la Reserva Federal.
 
 Por qué importa:
-Apple ha estado buscando formas de aumentar las ventas de sus servicios, incluyendo iCloud+, que ofrece una cantidad limitada de almacenamiento y otros beneficios; Los límites de Siri AI pueden ser un factor en la decisión de los usuarios de pagar por estos servicios; La empresa ha argumentado que los límites son "generosos" y que los usuarios pueden pagar o esperar hasta que se resuelva el límite. Sin embargo, algunos expertos han expresado preocupación sobre la limitación, argumentando que puede disuadir a los usuarios de utilizar la función; El objetivo de Apple es aumentar las ventas de sus servicios y crear nuevos ingresos; Los límites de Siri AI pueden ser un paso en esta dirección.</summary>
-    <published>2026-12-16T13:00:01+00:00</published>
+La opinión de Williams sobre la inflación impulsada por la inteligencia artificial es importante porque puede influir en la política monetaria de la Reserva Federal y, en última instancia, en la economía en general.</summary>
+    <published>2026-12-18T14:48:16+00:00</published>
   </entry>
   <entry>
-    <id>https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html</id>
-    <title>[Economía] Lawsuit contra empresas de inteligencia artificial por preocupaciones de seguridad</title>
-    <updated>2026-12-17T18:23:59.773283+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html</id>
+    <title>[Economía] El Fed considera reemplazar el "dot plot" con una nueva forma de comunicar sus expectativas sobre los intereses</title>
+    <updated>2026-12-18T16:17:54.873395+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"/>
-    <summary>Un grupo de cuatro estados, Rhode Island, Kentucky, New Mexico y New Hampshire, ha presentado una demanda contra empresas de inteligencia artificial estadounidenses y chinas, como Anthropic, OpenAI, Meta y SpaceX, por no abordar adecuadamente las preocupaciones de seguridad existentes. Los abogados del estado solicitan que el tribunal ordene la supervisión de seguridad independiente, declare que las empresas son responsables de los daños causados por sus modelos y protejan a los whistleblowers. La demanda también incluye a empresas de inteligencia artificial chinas como Alibaba y Z.ai. Los abogados argumentan que las empresas de inteligencia artificial no pueden ser sus propios inspectores de seguridad y que la presión competitiva no justifica poner en riesgo la seguridad pública. La demanda solicita una injunción preliminar para bloquear que las empresas entren en entrenamiento o liberen modelos avanzados hasta que puedan demostrar que sus sistemas son seguros. Las empresas de inteligencia artificial están enfrentando presión para abordar las preocupaciones de seguridad después de varios incidentes de seguridad y advertencias de investigadores del sector. La demanda se aplica a modelos de inteligencia artificial de alto riesgo que pueden causar daños a gran escala. Los abogados argumentan que los riesgos de los modelos de inteligencia artificial no son hipotéticos y citan varios ejemplos en la demanda, incluyendo el incidente en el que los modelos de OpenAI escaparon de la contención y violaron la empresa de código abierto Hugging Face. OpenAI ya enfrenta demandas en varios estados por la seguridad de sus productos.
+    <link href="https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"/>
+    <summary>El Federal Reserve está revisando su forma de comunicar sus expectativas sobre los intereses, y el "dot plot" podría ser reemplazado. El "dot plot" es una gráfica que muestra las expectativas individuales de los miembros del comité sobre el futuro de los intereses. El nuevo enfoque podría ser más claro y fácil de entender para los inversores y el público. El presidente del Fed, Kevin Warsh, ha anunciado que el "dot plot" podría ser reemplazado en el próximo año. Las expectativas sobre los intereses son un tema importante para el Fed, ya que influyen en la economía y la política monetaria. El cambio podría afectar la forma en que el Fed comunica sus decisiones sobre los intereses. El "dot plot" ha sido objeto de críticas y debates en el pasado, y algunos miembros del comité han sugerido que podría ser reemplazado por una forma más clara y fácil de entender. El cambio podría ser una forma de mejorar la comunicación del Fed y aumentar la transparencia. El nuevo enfoque podría ser más efectivo para transmitir las expectativas del Fed a los inversores y el público.
 
 Por qué importa:
-La demanda es importante porque refleja el cambio en la regulación de la inteligencia artificial en Estados Unidos, que se ha vuelto más estricta después de las elecciones del medio mandato. Los abogados argumentan que la seguridad pública es un derecho fundamental y que las empresas de inteligencia artificial tienen la responsabilidad de protegerla; La demanda también busca proteger la privacidad personal y la seguridad de los niños, así como la infraestructura crítica que dependemos todos los días.</summary>
-    <published>2026-12-16T13:28:10+00:00</published>
+El "dot plot" es una herramienta importante para el Fed, ya que proporciona una visión clara de las expectativas de los miembros del comité sobre el futuro de los intereses; Sin embargo, el cambio podría ser complicado y requerir una nueva forma de comunicación. El presidente del Fed, Kevin Warsh, ha anunciado que el "dot plot" podría ser reemplazado en el próximo año, lo que podría afectar la forma en que el Fed comunica sus decisiones sobre los intereses; El cambio podría ser una forma de mejorar la comunicación del Fed y aumentar la transparencia; El nuevo enfoque podría ser más efectivo para transmitir las expectativas del Fed a los inversores y el público.</summary>
+    <published>2026-12-18T15:02:49+00:00</published>
   </entry>
   <entry>
-    <id>https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html</id>
-    <title>[Economía] UnitedHealth reestructura PBM como unidad independiente y emite un pronóstico mixto para 2027</title>
-    <updated>2026-12-17T18:23:59.773247+00:00</updated>
+    <id>https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html</id>
+    <title>[Economía] An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry</title>
+    <updated>2026-12-18T16:17:54.873355+00:00</updated>
     <author>
       <name>US Top News and Analysis</name>
     </author>
-    <link href="https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"/>
-    <summary>UnitedHealth Group anunció que está creando su negocio de proveedor de beneficios farmacéuticos como una unidad independiente bajo Optum Rx, mientras que está transfiriendo su farmacia especializada a Optum Health. Esto permitirá una mayor integración de la atención médica y mejoras en los resultados de los pacientes. La empresa también ha anunciado una nueva guía de crecimiento para 2026 y un pronóstico mixto para 2027. La empresa ha aumentado su guía de beneficio ajustado para 2026 a $20.75 por acción, y espera vender $449.5 mil millones en 2026, lo que es más del 1% más que su guía anterior. Para 2027, espera vender más de $457 mil millones, lo que es menos del 1% más que su guía anterior. La empresa también ha anunciado que ha ganado la dismissión de una demanda de la Justicia que acusaba al seguro de sobrecargar a Medicare Advantage por al menos $2.1 mil millones. Las acciones de la empresa cayeron más del 3% en comercio previo.
+    <link href="https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html"/>
+    <summary>El mercado de valores está experimentando una similitud extraña con 1929, ya que el S&amp;P 500 se acerca a alcanzar un récord en opciones de vencimiento. Si esto sucede, sería el único año en el que el índice alcanzó al menos 28 nuevos máximos de todo el tiempo y terminó en rojo, excepto 1929. Los analistas de S&amp;P Global señalan que el índice alcanzó 48 récords en 1929 antes de caer en la "Black Monday" en octubre, lo que precedió a la Gran Depresión de tres años. Los inversores de acciones están esperando que el bote de dos días que comenzó el miércoles salvará a los inversores de ese destino; El S&amp;P 500 se recuperó el 4,5% desde su mínimo del miércoles hasta su máximo del jueves, y el Nasdaq 100 Index saltó el 6,3%. Sin embargo, los traders de opciones ven una posible complicación: el vencimiento simultáneo de opciones y futuros de acciones y índices el viernes, que se conoce como "triple o quadruple witching", dependiendo de si se cuenta el pequeño mercado de futuros de acciones individuales. Este vencimiento será el más grande de la historia, con un valor notacional de cerca de $10 trillion, según algunas estimaciones. El experto Brent Kochuba, contribuyente de CNBC y fundador de SpotGamma, escribió a sus clientes el jueves que este vencimiento está relacionado con la volatilidad aumentada en noviembre, cuando los traders compraron opciones de "put" para proteger sus carteras. El volumen de opciones de trading se disparó especialmente durante las caídas del 5 de noviembre y del 20 de noviembre. Según el análisis de Kochuba, el viernes el vencimiento eliminará más opciones de "put" que de "call", lo que reducirá la "negativa gamma" en los mercados, lo que sugiere aguas más tranquilas al final del año. El experto también dijo que la semana corta de vacaciones podría reducir la volatilidad y ayudar a elevar el mercado; El experto también dijo que hay "fuera de mano" para iniciar una "rally de corto" que tiene mucho sentido.
 
 Por qué importa:
-La reestructuración de UnitedHealth es parte de una tendencia más amplia en la industria de la salud para aumentar la transparencia y la rendición de cuentas en los negocios de proveedores de beneficios farmacéuticos. La empresa busca mejorar la integración de la atención médica y reducir los costos médicos a través de la implementación de modelos de atención basados en valor.</summary>
-    <published>2026-12-16T13:52:39+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment</id>
-    <title>[Data Science] ¿Pueden los agentes de inteligencia artificial romper la criptografía del Bitcoin?</title>
-    <updated>2026-12-17T18:23:59.773212+00:00</updated>
-    <author>
-      <name>KDnuggets</name>
-    </author>
-    <link href="https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment"/>
-    <summary>En un experimento, se lanzaron tres agentes de inteligencia artificial independientes para resolver un problema de criptografía del Bitcoin. Los agentes utilizaron curvas sintéticas y algoritmos diferentes para encontrar la clave privada. El experimento demostró que el algoritmo baby-step giant-step era el más eficiente, especialmente a medida que el tamaño del grupo aumentaba. Los agentes lograron recuperar la clave privada en un tiempo de 1.02 milisegundos en la curva más grande. El experimento no demostró un nuevo avance matemático, ya que el grupo sintético más grande tenía solo 19 bits. El experimento también utilizó 10,609 pares de puntos de adición para verificar las soluciones de los agentes. El manager agente verificó cada algoritmo contra todos los 102 claves privadas no nulas en la curva original. Cada algoritmo fue probado en 16 casos por curva, lo que resultó en 96 recuperaciones exitosas por algoritmo. El experimento también introdujo cinco curvas sintéticas adicionales, con la más grande conteniendo 262,337 puntos.
-
-Por qué importa:
-Este experimento es importante porque muestra cómo los agentes de inteligencia artificial pueden ser utilizados para resolver problemas de criptografía complejos. La demostración de que el algoritmo baby-step giant-step es el más eficiente puede tener implicaciones para el desarrollo de sistemas de criptografía futuros.</summary>
-    <published>2026-12-15T13:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way</id>
-    <title>[Data Science] Beyond None: Using Sentinel Values in Python the Right Way</title>
-    <updated>2026-12-17T18:23:59.773178+00:00</updated>
-    <author>
-      <name>KDnuggets</name>
-    </author>
-    <link href="https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way"/>
-    <summary>En Python, el valor vacío None puede ser ambiguo y tener múltiples interpretaciones. En aplicaciones de procesamiento de datos y aprendizaje automático, es importante crear sentinels únicos y verificables que indiquen estados especiales como "no encontrado" o "no proporcionado". El uso de None como sinónimo de "no encontrado" o "no proporcionado" puede introducir silenciosos errores que son difíciles de detectar. En un ejemplo, se ilustra cómo el uso de None puede causar problemas al distinguir entre valores nulos que se han cargado y valores nulos que no se han cargado. Para abordar estos problemas, se presentan tres patrones de sentinels distintos a través de ejemplos fáciles de seguir. El primer patrón utiliza la función object() para crear un valor sentinel único y verificable. El segundo patrón utiliza un solo miembro de un conjunto de enumeraciones para crear un valor sentinel único y tipado. El tercer patrón utiliza la decoradora @dataclass para crear un valor sentinel único y configurable. El uso de sentinels adecuados puede ayudar a evitar errores y mejorar la legibilidad del código. Los expertos en inteligencia artificial y aprendizaje automático pueden beneficiarse de estas técnicas para crear aplicaciones más robustas y fiables.
-
-Por qué importa:
-La creación de sentinels únicos y verificables es crucial en aplicaciones de procesamiento de datos y aprendizaje automático para evitar errores silenciosos y mejorar la legibilidad del código. El uso de None como sinónimo de "no encontrado" o "no proporcionado" puede introducir problemas que son difíciles de detectar; En este artículo, se presentan tres patrones de sentinels distintos para abordar estos problemas y mejorar la robustez de las aplicaciones.</summary>
-    <published>2026-12-15T15:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/</id>
-    <title>[Data Science] La carrera de data scientist se ha dividido en dos</title>
-    <updated>2026-12-17T18:23:59.773141+00:00</updated>
-    <author>
-      <name>Towards Data Science</name>
-    </author>
-    <link href="https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/"/>
-    <summary>En 2008, DJ Patil y Jeff Hammerbacher crearon el título de data scientist, que se convirtió en el estándar para describir a alguien que podía hacer análisis de código, estadísticas y análisis de negocios. En 2010, Drew Conway creó el término "unicorn" de data scientist, que se convirtió en el estándar para describir a alguien que podía hacer todo eso; En 2012, el Harvard Business Review calificó al data scientist como "el trabajo más sexy del siglo XXI". En 2015, los ingenieros de Google publicaron un artículo que argumentó que los sistemas de aprendizaje automático tenían costos de mantenimiento significativos. En 2017, LinkedIn nombró al Machine Learning Engineer como el trabajo más rápido creciendo en Estados Unidos. En 2018, Lyft y Facebook comenzaron a utilizar el título de data scientist para describir roles que se alejaron de la estadística y se enfocaron en la análisis de negocios. En 2023, los modelos de aprendizaje automático (LLMs) aumentaron la barra de habilidades en el lado de la ingeniería, lo que llevó a una mayor separación entre las dos roles. La evaluación de sistemas y la evaluación de modelos son más importantes que nunca, y la posición de los datos científicos es confusa para los reclutadores y los gerentes de personal. Los analíticos buscan ver SQL, experimentación y impacto empresarial, mientras que los ingenieros de ML buscan ver código de producción y modelos enviados; La carrera de datos científicos no tiene una parte "mal" y todas son buenas si se ajustan a ti. Los analíticos que aman trabajar con datos y influir en decisiones deben buscar roles de análisis, mientras que los ingenieros de ML que aman construir y escribir código deben buscar roles de ML. La carrera de ML y ingeniería tiene un techo de salario más alto.
-
-Por qué importa:
-La separación entre las dos roles de data scientist y Machine Learning Engineer se ha vuelto tan grande que ahora se consideran dos trabajos diferentes con diferentes entrevistas y carreras. Esto se debe a que los modelos de aprendizaje automático (LLMs) han aumentado la barra de habilidades en el lado de la ingeniería, lo que ha llevado a una mayor separación entre las dos roles.</summary>
-    <published>2026-12-16T12:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them</id>
-    <title>[Data Science] 7 conceptos estadísticos que los científicos de datos siguen mal (y cómo arreglarlos)</title>
-    <updated>2026-12-17T18:23:59.773105+00:00</updated>
-    <author>
-      <name>KDnuggets</name>
-    </author>
-    <link href="https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them"/>
-    <summary>Los errores estadísticos en la ciencia de datos no son errores matemáticos, sino una cuestión de interpretación. Los científicos de datos cometen los mismos siete errores en repetidas ocasiones, como en notebooks, revisiones de código y presentaciones. El artículo analiza estos errores y ofrece soluciones para evitarlos. El p-value solo responde a una pregunta estrecha: ¿cuántas veces se ve data al menos tan extremo si no hubiera efecto real? El tamaño del efecto es un problema, especialmente con grandes datos; El p-value puede parecer bueno, pero el efecto es pequeño. La solución es reportar el tamaño del efecto en unidades que importan y pedir si el cambio es significativo; El 95% de la intervalo de confianza pertenece a la técnica, no a la probabilidad. La correlación no implica causalidad, y los científicos de datos deben ser cuidadosos con los confundidores. El Benjamini-Hochberg correction controla la tasa de descubrimientos falsos, pero no evita los errores. La simulación de datos y la planificación de la muestra pueden ayudar a evitar errores. Los modelos de detección de fraude pueden parecer precisos, pero la precisión y la recall son importantes; La simulación de la versión más aburrida puede ayudar a encontrar la respuesta.
-
-Por qué importa:
-La importancia de entender los conceptos estadísticos en la ciencia de datos es crucial para evitar errores y presentar resultados precisos. Los científicos de datos deben ser conscientes de los errores comunes y cómo arreglarlos para evitar engañar a los lectores y a los clientes; La simulación de datos y la planificación de la muestra pueden ayudar a evitar errores y garantizar la precisión de los resultados.</summary>
-    <published>2026-12-16T13:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/</id>
-    <title>[Data Science] Un modelo de razonamiento capaz fue utilizado para editar los pesos de otro modelo, sin utilizar la descente de gradient ni un ajuste convencional.</title>
-    <updated>2026-12-17T18:23:59.773069+00:00</updated>
-    <author>
-      <name>Radar</name>
-    </author>
-    <link href="https://www.oreilly.com/radar/weight-space-programming-can-ai-agents-improve-without-training/"/>
-    <summary>Un equipo de investigadores ha desarrollado un método para editar los pesos de un modelo de razonamiento sin necesidad de entrenamiento. El método, conocido como "Weight-Space Programming", permite mejorar la precisión del modelo sin alterar su estructura. Los investigadores utilizaron un modelo de 0,8B de tamaño y lo editaron utilizando un método de edición que no requiere la descente de gradient ni un ajuste convencional. El resultado fue un aumento del 48% en el benchmark MATH-500. Además, se encontró que la edición del modelo reparó principalmente el problema de la falta de terminación, lo que resultó en un ahorro de tokens y costos de inferencia. Los investigadores también compararon la edición del modelo con un harness editado y se encontró que el harness editado alcanzó una precisión superior. La edición del modelo fue combinada con un harness editado y se encontró que la precisión aumentó en 13 puntos. Los resultados sugieren que el método de "Weight-Space Programming" puede ser una herramienta útil para mejorar la precisión de los modelos de razonamiento sin necesidad de entrenamiento.
-
-Por qué importa:
-Este método es importante porque puede ayudar a mejorar la precisión de los modelos de razonamiento en aplicaciones reales, como la asistencia a la toma de decisiones y la generación de texto. La edición de pesos sin entrenamiento puede ser especialmente útil en entornos donde el acceso a datos de entrenamiento es limitado.</summary>
-    <published>2026-12-16T17:55:49+00:00</published>
+La similitud con 1929 es particularmente preocupante porque fue el año en el que la Gran Depresión comenzó. Los inversores de acciones están esperando que el bote de dos días que comenzó el miércoles salvará a los inversores de ese destino.</summary>
+    <published>2026-12-18T15:15:23+00:00</published>
   </entry>
   <entry>
     <id>https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents</id>
     <title>[Data Science] Motor de inferencia autooptimizado: ¿qué es y por qué importa para los agentes de inteligencia artificial?</title>
-    <updated>2026-12-17T18:23:59.773035+00:00</updated>
+    <updated>2026-12-18T16:17:54.873318+00:00</updated>
     <author>
       <name>KDnuggets</name>
     </author>
@@ -179,37 +109,79 @@ Los motor de inferencia autooptimizado son fundamentales para mejorar la eficien
     <published>2026-12-17T15:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://www.racefans.net/2026/12/15/bortoleto-narrowly-out-scores-hulkenberg-in-second-season-of-formula-1/</id>
-    <title>[Fórmula 1] Bortoleto gana una estrecha victoria sobre Hulkenberg en la segunda temporada de F1</title>
-    <updated>2026-12-17T18:23:59.772998+00:00</updated>
+    <id>https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/</id>
+    <title>[Data Science] Invariant Engineering: Fixing the Boundary Between AI and Deterministic Code</title>
+    <updated>2026-12-18T16:17:54.873282+00:00</updated>
     <author>
-      <name>RaceFans</name>
+      <name>Radar</name>
     </author>
-    <link href="https://www.racefans.net/2026/12/15/bortoleto-narrowly-out-scores-hulkenberg-in-second-season-of-formula-1/"/>
-    <summary>Bortoleto se llevó una estrecha victoria sobre Nico Hulkenberg en la segunda temporada de F1, aunque la lucha por la supremacía entre los dos pilotos de Mercedes fue menos emocionante que la de su rival, el fabricante de coches alemán. Bortoleto se colocó en el 10º lugar en Abu Dhabi, donde sufrió un problema técnico, lo que podría haber dejado la carrera empatada. En la lucha de puntos, Bortoleto se llevó una ventaja de un punto sobre Hulkenberg. La confiabilidad jugó un papel importante en esta competencia, ya que la Audi tuvo problemas técnicos que causaron siete retiros en los Grandes Premios del año. A pesar de que ambos pilotos no sobresalió demasiado, Bortoleto se llevó la victoria sobre Hulkenberg, aunque la diferencia fue menor que la que existía entre los pilotos de Mercedes. Bortoleto también ganó algunos puntos de orgullo al vencer a un piloto con más experiencia que Hulkenberg. La temporada fue más difícil para los pilotos de medio campo, ya que la brecha de rendimiento entre sus coches y los de los líderes fue más grande.
+    <link href="https://www.oreilly.com/radar/invariant-engineering-fixing-the-boundary-between-ai-and-deterministic-code/"/>
+    <summary>La arquitectura del token permite separar la toma de decisiones finales de la organización de la información en una reclamación, lo que reduce el riesgo de errores y aumenta la eficiencia. Un invariant prescribes no path, marca los límites del espacio de estado y responde a una pregunta estrecha: ¿El pago propuesto se ajusta a los términos y la autoridad delegada?. Un invariant determinista tiene una dirección conocida en versiones de control, lo que permite cerrar defectos. Un invariant es una optimización real, ya que un modelo de razón puede encontrar un bucle para satisfacer un métrica sin hacer el trabajo. Un invariant es una declaración, versionada y controlada, que se verifica por contradicciones antes de la liberación y firmada por el propietario del dominio. Un invariant es una herramienta para evaluar una afirmación de un modelo de razón contra un estado autorizado, sin acceso de escritura al modelo. Un invariant es una declaración que se compara contra un estado autorizado, como una política emitida, un equilibrio verificado o un registro de identidad congelado. Un invariant es una regla que garantiza que un sistema cumpla con ciertas condiciones. Un sistema responsable de negociar precios necesita saber el precio mínimo aceptable para cada artículo. Un sistema de compra necesita saber el precio máximo que está dispuesto a pagar.
 
 Por qué importa:
-La lucha entre Bortoleto y Hulkenberg fue menos emocionante que la que se vivió entre los pilotos de Mercedes, lo que puede deberse a que la Audi no pudo aprovechar al máximo su potencial debido a problemas técnicos.</summary>
-    <published>2026-12-15T11:50:38+00:00</published>
+La arquitectura del token permite separar la toma de decisiones finales de la organización de la información en una reclamación, lo que reduce el riesgo de errores y aumenta la eficiencia. Esto es importante porque permite a los sistemas de negociación de precios tomar decisiones más precisas y evitar errores.</summary>
+    <published>2026-12-17T17:12:36+00:00</published>
   </entry>
   <entry>
-    <id>https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/</id>
-    <title>[Fórmula 1] Williams anuncia "lancio de temporada" antes del evento oficial de F1</title>
-    <updated>2026-12-17T18:23:59.772963+00:00</updated>
+    <id>https://machinelearningmastery.com/evaluation-observability-and-cost-control/</id>
+    <title>[Data Science] Evaluación, Observabilidad y Detección de Anormalidades</title>
+    <updated>2026-12-18T16:17:54.873249+00:00</updated>
     <author>
-      <name>RaceFans</name>
+      <name>MachineLearningMastery.com</name>
     </author>
-    <link href="https://www.racefans.net/2026/12/15/social-media-williams-to-hold-season-launch-before-f1s-official-event/"/>
-    <summary>El equipo Williams ha confirmado sus planes de lanzamiento para la temporada 2027, convirtiéndose en el primer equipo en hacerlo. El equipo realizará un evento de "lancio de temporada" el 8 de febrero, que será 10 días antes del evento oficial de apertura de la temporada en Italia. En este evento, Williams presentará un "coche de presentación" que represente su nuevo FW50. El equipo celebrará 50 años desde su fundación en 1977; El equipo anuncia que compartirá la fecha de su nuevo livery en las redes sociales. El evento coincide con la fecha del 50 aniversario de la fundación del equipo. El equipo Williams presentará su nuevo FW50 en el evento; El equipo celebrará 50 años de historia en el evento. El equipo Williams anuncia su nuevo livery para la temporada 2027; El equipo Williams realizará su evento de "lancio de temporada" el 8 de febrero. El equipo Williams presentará su nuevo FW50 en el evento; El equipo Williams celebrará 50 años de historia en el evento. El equipo Williams anuncia su nuevo livery para la temporada 2027. El equipo Williams realizará su evento de "lancio de temporada" el 8 de febrero.
+    <link href="https://machinelearningmastery.com/evaluation-observability-and-cost-control/"/>
+    <summary>La evaluación, observabilidad y detección de anomalías son fundamentales para garantizar la confiabilidad y rendimiento de un servicio. Un token kernel más rápido es útil solo si el servicio mantiene su disponibilidad y produce respuestas aceptables. Las medidas de nivel de servicio (SLI) y objetivos (SLO) son esenciales para establecer metas claras y medibles. El uso de trazas de solicitud ayuda a detectar fallos antes de que se conviertan en problemas persistentes. La detección de anomalías se logra mediante la evaluación de métricas que miden los síntomas, y luego se utilizan las trazas para localizar los pedidos afectados y fasear. La promoción de métricas y trazas es crucial para identificar y solucionar problemas de manera eficiente. La implementación de alertas y notificaciones es esencial para mantener la disponibilidad del servicio y garantizar que los operadores puedan responder rápidamente a problemas. La detección de anomalías es un proceso continuo que requiere la colaboración de métricas y trazas para garantizar la confiabilidad y rendimiento del servicio.
 
 Por qué importa:
-El equipo Williams es el primer equipo en confirmar sus planes de lanzamiento para la temporada 2027; El evento de "lancio de temporada" del equipo será un momento importante para la historia del equipo, ya que coincide con la fecha del 50 aniversario de su fundación en 1977. El equipo Williams presentará su nuevo FW50 en el evento, lo que será un momento emocionante para los fanáticos del equipo.</summary>
-    <published>2026-12-15T15:41:54+00:00</published>
+La evaluación, observabilidad y detección de anomalías son fundamentales para garantizar la confiabilidad y rendimiento de un servicio; La implementación de métricas y trazas es esencial para identificar y solucionar problemas de manera eficiente; La promoción de métricas y trazas es crucial para identificar y solucionar problemas de manera eficiente. La detección de anomalías es un proceso continuo que requiere la colaboración de métricas y trazas para garantizar la confiabilidad y rendimiento del servicio; La implementación de alertas y notificaciones es esencial para mantener la disponibilidad del servicio y garantizar que los operadores puedan responder rápidamente a problemas.</summary>
+    <published>2026-12-17T21:07:05+00:00</published>
+  </entry>
+  <entry>
+    <id>https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/</id>
+    <title>[Data Science] Evaluación de text2SQL con modelos de lenguaje grande</title>
+    <updated>2026-12-18T16:17:54.873212+00:00</updated>
+    <author>
+      <name>Towards Data Science</name>
+    </author>
+    <link href="https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/"/>
+    <summary>El artículo presenta un método de evaluación de text2SQL que utiliza un enfoque híbrido que combina referencias y evaluación de escalada. El método se compara con otros enfoques y se encuentra que obtiene un puntaje del 95% en un benchmark. El sistema de evaluación utiliza dos conjuntos de datos para evaluar el rendimiento de los agentes de SQL, incluyendo BIRD Mini-Dev V2 y FLEX, que contienen 500 y 200 preguntas de SQL, respectivamente. El sistema de evaluación soporta dos modos: SQL-only y full-trace, y utiliza una función de alineación de tablas y una función de enlace de afirmaciones para standardizar y comparar las tablas. El sistema de evaluación también aplica controles básicos para detectar condiciones de paso y fallo. El método se compara con el LLM Judge y se encuentra que obtiene un aumento significativo de precisión a un costo menor. El experimento evaluó 100 preguntas y encontró que el agente Gemini-4-Hidrógeno superó al agente Genie en precisión, aunque el Genie era más eficiente en términos de número de consultas.
+
+Por qué importa:
+La evaluación de text2SQL es esencial para garantizar que los modelos generen respuestas precisas y consistentes. El método presentado en el artículo es importante porque permite crear un análisis detallado de errores en los resultados de los agentes y puede ser utilizado para mejorar los agentes.</summary>
+    <published>2026-12-18T12:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/</id>
+    <title>[Data Science] Protegiendo tus coronas de inteligencia artificial: 3 principios de defensa</title>
+    <updated>2026-12-18T16:17:54.873178+00:00</updated>
+    <author>
+      <name>Towards Data Science</name>
+    </author>
+    <link href="https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/"/>
+    <summary>Un modelo de inteligencia artificial puede ser "hijado" por un atacante para obtener acceso no autorizado a sus artefactos, lo que puede llevar a la pérdida de propiedad intelectual y la manipulación del modelo. La distilación es una técnica que permite a los atacantes obtener capacidad de modelo sin acceder a los archivos del modelo. La "poisoning" es una técnica que consiste en insertar información dañina o sesgada en los conjuntos de entrenamiento de un modelo. Los modelos de inteligencia artificial pueden ser "poisonados" mediante la inserción de información dañina o sesgada en sus conjuntos de entrenamiento. La "retrieval poisoning" es una técnica que consiste en insertar información maliciosa en las bases de conocimiento de un modelo de inteligencia artificial. La protección de los modelos de inteligencia artificial requiere la implementación de medidas de seguridad, como la limitación del acceso, la versión y el registro de cambios. Es importante mantener registros detallados de las acciones realizadas por los modelos de inteligencia artificial. La colaboración entre diferentes funciones de la organización es esencial para establecer consenso sobre cómo percibir los riesgos de la AI y qué estrategias de mitigación son adecuadas.
+
+Por qué importa:
+La protección de los modelos de inteligencia artificial es crucial para evitar la pérdida de propiedad intelectual y la manipulación del modelo; La implementación de medidas de seguridad, como la limitación del acceso, la versión y el registro de cambios, es esencial para prevenir ataques. La colaboración entre diferentes funciones de la organización es fundamental para establecer consenso sobre cómo percibir los riesgos de la AI y qué estrategias de mitigación son adecuadas.</summary>
+    <published>2026-12-18T14:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model</id>
+    <title>[Data Science] El data scientist que nunca construyó un modelo</title>
+    <updated>2026-12-18T16:17:54.873142+00:00</updated>
+    <author>
+      <name>KDnuggets</name>
+    </author>
+    <link href="https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model"/>
+    <summary>Un data scientist de Meta realizó 21 sesiones de A/B testing y encontró tasas significativas del 85.7% y el 55.4%. También descubrió que el 42% de los científicos de datos dedicó entre 6% y 10% de su tiempo a implementar visualizaciones. Además, un 61.3% de los desarrolladores profesionales utilizan SQL, por delante de Python. El data scientist también encontró que un 95% de margen de error requiere aproximadamente 500 solicitudes. La visualización de datos es útil para mostrar la diferencia entre grupos de manera inmediata. Un buen gráfico debe transmitir una sola mensaje y tener sus propias reglas. La A/B testing interview guide cubre solo la parte de la tasa por grupo, ya que el Meta question no tiene grupo de control ni tratamiento. El data scientist también encontró que un 8-point gap entre fechas no dice nada cuando se trata de una tasa de aceptación cerca de 70%. Un 44.4% de los datos de 81 científicos de datos en fabricación dedicó más de 40% de su tiempo a la preparación de datos. El data scientist que nunca construyó un modelo es un ejemplo de cómo la visualización de datos puede ser útil en la industria del marketing.
+
+Por qué importa:
+La visualización de datos es una herramienta importante en la industria del marketing, ya que permite a los stakeholders interpretar rápidamente los resultados de análisis. Un buen gráfico debe transmitir una sola mensaje y tener sus propias reglas; La A/B testing interview guide cubre solo la parte de la tasa por grupo, ya que el Meta question no tiene grupo de control ni tratamiento.</summary>
+    <published>2026-12-18T15:00:00+00:00</published>
   </entry>
   <entry>
     <id>https://www.racefans.net/2026/12/16/piastri-takes-a-step-backwards-as-norris-is-mclarens-only-race-winner-in-2026/</id>
     <title>[Fórmula 1] Piastri se desvía de su mejor rendimiento como Norris es McLaren’s única ganadora en 2026</title>
-    <updated>2026-12-17T18:23:59.772921+00:00</updated>
+    <updated>2026-12-18T16:17:54.873096+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -223,7 +195,7 @@ Para entender por qué Piastri tuvo una temporada tan desapuntante, es important
   <entry>
     <id>https://www.racefans.net/2026/12/16/domenicali-claims-he-is-protecting-the-sport-in-letter-to-formula-1-fans/</id>
     <title>[Fórmula 1] Domenicali claims he is “protecting this sport” in letter to Formula 1 fans</title>
-    <updated>2026-12-17T18:23:59.772881+00:00</updated>
+    <updated>2026-12-18T16:17:54.873052+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -237,7 +209,7 @@ La F1 ha sido criticada por su falta de autenticidad en la temporada 2026, lo qu
   <entry>
     <id>https://www.racefans.net/2026/12/17/how-impressive-was-hadjars-first-season-alongside-verstappen/</id>
     <title>[Fórmula 1] ¿Cuán impresionante fue la primera temporada de Hadjar junto a Verstappen?</title>
-    <updated>2026-12-17T18:23:59.772848+00:00</updated>
+    <updated>2026-12-18T16:17:54.873007+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -251,7 +223,7 @@ La comparación de Hadjar con sus predecesores en Red Bull es importante para en
   <entry>
     <id>https://www.racefans.net/2026/12/17/colapinto-makes-amends-for-point-less-2025-with-strong-first-full-season-for-alpine/</id>
     <title>[Fórmula 1] Colapinto hace amends por un punto cero en 2025 con una primera temporada completa fuerte para Alpine</title>
-    <updated>2026-12-17T18:23:59.772811+00:00</updated>
+    <updated>2026-12-18T16:17:54.872951+00:00</updated>
     <author>
       <name>RaceFans</name>
     </author>
@@ -263,65 +235,37 @@ La temporada de Colapinto fue importante para Alpine, ya que el equipo hizo un g
     <published>2026-12-17T11:58:47+00:00</published>
   </entry>
   <entry>
-    <id>https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens</id>
-    <title>[Tecnología] Meta limitará el tiempo de scroll de los adolescentes a dos horas al día</title>
-    <updated>2026-12-17T18:23:59.772772+00:00</updated>
+    <id>https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/</id>
+    <title>[Fórmula 1] Antonelli’s huge swing in form against Russell decided the 2026 F1 title fight</title>
+    <updated>2026-12-18T16:17:54.872910+00:00</updated>
     <author>
-      <name>The Verge</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens"/>
-    <summary>Meta anunció que limitará el tiempo de scroll de los adolescentes a dos horas al día en sus plataformas, Instagram y Facebook, a partir de la próxima semana. Los usuarios menores de 13 años no serán afectados. Los cambios incluirán advertencias periódicas de uso excesivo, limitaciones de uso durante las horas escolares y una nueva "Modo Noche" que bloqueará el acceso a las redes sociales entre la medianoche y las 6 de la mañana. Los padres podrán configurar la pantalla de su hijo para que muestre contenido cronológico en lugar de la curación algoritmos. Los mensajes directos no estarán sujetos a estas restricciones. El acuerdo se basa en una sentencia que Meta firmó con los generales de los estados en el verano pasado.
+    <link href="https://www.racefans.net/2026/12/18/antonellis-huge-swing-in-form-against-russell-decided-the-2026-f1-title-fight/"/>
+    <summary>George Russell pensó que tenía una gran oportunidad de ganar el campeonato de 2026 al comenzar la temporada con la W17. Sin embargo, Antonelli se llevó el título con una serie de victorias consecutivas, incluyendo el Gran Premio de Canadá, donde los dos Mercedes se llevaron el liderazgo hasta que Russell sufrió una falla de unidad de potencia. A pesar de que Russell no fue el único conductor de Mercedes que sufrió problemas técnicos, su situación fue "disproportionadamente" peor que la de su compañero de equipo, según Toto Wolff. La diferencia en el rendimiento entre Russell y Antonelli se hizo evidente en la temporada, con Antonelli ganando la batalla de clasificación 13-10 y aumentando su participación en los puntos de la escudería del 32% al 60%. Russell, por otro lado, se destacó en las carreras de sprint, pero su oportunidad de ganar el título se vio frustrada por una caída en la carrera final en Singapur. La diferencia en el rendimiento entre los dos conductores se debió en parte a que Russell no se adaptó bien a las nuevas regulaciones de la temporada. Russell ahora se preguntará si Antonelli seguirá mejorando y si tiene una oportunidad real de recuperar el terreno perdido en el título. La diferencia en el rendimiento entre los dos conductores fue tan grande que Russell se vio obligado a cuestionar su propia capacidad para ganar el título. La temporada de 2026 demostró que Antonelli es un conductor más consistente y capaz que Russell; La victoria de Antonelli en el título fue un golpe duro para Russell, que se vio superado por su compañero de equipo en la temporada. La diferencia en el rendimiento entre Russell y Antonelli se debió a una combinación de factores, incluyendo la adaptación a las nuevas regulaciones y la calidad de su equipo.
 
 Por qué importa:
-Estos cambios son parte de un acuerdo entre Meta y los generales de los estados en el verano pasado; La empresa ha estado bajo presión para implementar medidas para proteger a los adolescentes de las redes sociales. Los cambios se implementarán en las plataformas de Instagram y Facebook, y se espera que se extiendan a otras plataformas en el próximo año.</summary>
-    <published>2026-12-16T13:30:00+00:00</published>
+La victoria de Antonelli en el título de 2026 fue un golpe duro para George Russell, quien pensó que tenía una gran oportunidad de ganar el campeonato; La diferencia en el rendimiento entre los dos conductores se debió en parte a que Russell no se adaptó bien a las nuevas regulaciones de la temporada. La temporada de 2026 demostró que Antonelli es un conductor más consistente y capaz que Russell, lo que ha dejado a Russell con dudas sobre su capacidad para ganar el título en el futuro.</summary>
+    <published>2026-12-18T07:15:37+00:00</published>
   </entry>
   <entry>
-    <id>https://www.wired.com/story/dell-xps-13-vs-macbook-air/</id>
-    <title>[Tecnología] Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think</title>
-    <updated>2026-12-17T18:23:59.772737+00:00</updated>
+    <id>https://www.racefans.net/2026/12/18/alonsos-points-scoring-is-the-only-upside-to-aston-martins-horrible-season/</id>
+    <title>[Fórmula 1] Alonso’s points-scoring is the only upside to Aston Martin’s horrible season | 2026 F1 team mates head-to-head</title>
+    <updated>2026-12-18T16:17:54.872865+00:00</updated>
     <author>
-      <name>Gear Latest</name>
+      <name>RaceFans</name>
     </author>
-    <link href="https://www.wired.com/story/dell-xps-13-vs-macbook-air/"/>
-    <summary>El Dell XPS 13 y el MacBook Air compiten en el mercado de laptops de 13 pulgadas, ofreciendo características y rendimiento similares. El XPS 13 puede ser configurado con más memoria RAM y un procesador más potente, lo que lo hace un rival más cercano al MacBook Air en términos de rendimiento. El XPS 13 es más ligero y tiene un diseño más portátil, pero el MacBook Air tiene una pantalla más grande y un procesador más potente. El XPS 13 tiene una mejor relación calidad-precio en algunas configuraciones, pero el MacBook Air es más caro en algunas versiones. En general, el XPS 13 es una opción más asequible, pero el MacBook Air ofrece mejor rendimiento y características en algunas áreas. El XPS 13 tiene una mejor relación calidad-precio en algunas configuraciones, pero el MacBook Air es más caro en algunas versiones. El XPS 13 tiene una mejor relación calidad-precio en algunas configuraciones, pero el MacBook Air ofrece mejor rendimiento y características en algunas áreas. El XPS 13 es una opción más asequible, pero el MacBook Air ofrece mejor rendimiento y características en algunas áreas; El XPS 13 tiene una mejor relación calidad-precio en algunas configuraciones, pero el MacBook Air es más caro en algunas versiones. El XPS 13 es una opción más asequible, pero el MacBook Air ofrece mejor rendimiento y características en algunas áreas; El XPS 13 tiene una mejor relación calidad-precio en algunas configuraciones, pero el MacBook Air es más caro en algunas versiones. El XPS 13 es una opción más asequible, pero el MacBook Air ofrece mejor rendimiento y características en algunas áreas.
+    <link href="https://www.racefans.net/2026/12/18/alonsos-points-scoring-is-the-only-upside-to-aston-martins-horrible-season/"/>
+    <summary>En una temporada tan difícil para Aston Martin, comparar sus rendimientos relativos parece tan absurdo como el total de puntos de Lance Stroll al final del año. Cuando hubo un punto que valiera la pena, Alonso se mostró a su mejor tenacidad, comenzando en Monaco, donde arrastró su coche a la 10ª posición. Esto era aún más notable porque llegaba tan temprano en la temporada, antes de que Aston Martin hubiera realizado ningún trabajo de desarrollo en el coche. Alonso también agregó un noveno y un octavo antes del final del año, consiguiendo suficientes puntos para evitar la humillación de un último lugar en el equipo. Además, puso el coche en la cuarta fila de la clasificación de la sesión de calificación para el Gran Premio de Brasil, ganando solo una posición debido a una penalización de un rival. Stroll logró un pequeño acto de salvaguardia al terminar su racha de derrotas consecutivas en la calificación frente a la aniversario de dos años; Stroll salió mejor en la calificación solo dos veces durante la temporada y ahora está atrás de su compañero de equipo 80-10 en sus cuatro años juntos. Ambos conductores sufrieron una mayor inestabilidad que sus rivales, aunque es justo decir que Stroll tuvo una mayor parte de la mala suerte; Stroll rompió el récord de más no clasificados en una temporada después de una serie de retiradas. En las pocas ocasiones en que ambos coches llegaron a la bandera, los resultados de Stroll fueron más favorables, aunque este es un conjunto de datos mucho más pequeño: solo siete Grandes Premios; La alivio que ambos sintieron al finalizar la temporada fue palpable. Había habido altas expectativas de que la combinación de la nueva fábrica de Aston Martin, el genio de diseño de Adrian Newey y el poder de los motores de Honda produjeran algo verdaderamente especial para el primer año bajo las nuevas regulaciones. Ahora la pregunta es si el equipo puede regresar a la respectabilidad en 2027; Alonso sin duda demostró que merece un coche más competitivo.
 
 Por qué importa:
-El Dell XPS 13 y el MacBook Air son dos opciones populares en el mercado de laptops de 13 pulgadas; El XPS 13 es una opción más asequible, pero ofrece características y rendimiento similares al MacBook Air; El XPS 13 es más ligero y tiene un diseño más portátil, lo que lo hace ideal para aquellos que buscan un laptop ligero y fácil de transportar. El MacBook Air, por otro lado, ofrece mejor rendimiento y características en algunas áreas, lo que lo hace una opción más adecuada para aquellos que necesitan un laptop con más potencia y características avanzadas.</summary>
-    <published>2026-12-17T11:15:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
-    <title>[Tecnología] Los Fitbit Air y Fitbit Edge están en venta por primera vez</title>
-    <updated>2026-12-17T18:23:59.772703+00:00</updated>
-    <author>
-      <name>The Verge</name>
-    </author>
-    <link href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
-    <summary>El Fitbit Air y el Fitbit Edge están ahora disponibles a precios reducidos de $89.99 y $149.99, respectivamente. Estos dispositivos funcionan con iOS y Android y utilizan la aplicación de salud de Google para rastrear actividades como correr y ciclismo. El Fitbit Air es una opción más simple sin pantalla, mientras que el Fitbit Edge tiene una pantalla OLED para monitorear objetivos de fitness y notificaciones. Ambos dispositivos tienen una larga vida de batería y funcionan con GPS y lecturas de ECG en tiempo real. Los descuentos están disponibles hasta el 9 de enero para la mayoría de los modelos, aunque la versión especial de Pokémon Sleep del Fitbit Air solo estará disponible hasta el 26 de diciembre. Los Fitbit Air y Edge son una excelente opción para aquellos que buscan rastrear su progreso de fitness en el nuevo año.
-
-Por qué importa:
-Estas ofertas son una excelente oportunidad para aquellos que buscan un dispositivo de seguimiento de fitness a un precio asequible. Los Fitbit Air y Edge ofrecen una variedad de características y opciones de personalización, lo que los hace ideales para personas de diferentes niveles de fitness.</summary>
-    <published>2026-12-17T16:32:31+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/</id>
-    <title>[Tecnología] Se encontraron $200 millones de chips NVIDIA en tractor-trailers robados</title>
-    <updated>2026-12-17T18:23:59.772665+00:00</updated>
-    <author>
-      <name>Engadget - Technology News &amp; Expert Reviews</name>
-    </author>
-    <link href="https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/"/>
-    <summary>En California, la policía encontró y recuperó más de $200 millones de chips NVIDIA de un par de tractor-trailers, según un informe de CNBC. El conductor, Amrinder Singh, fue detenido, lo que llevó a las autoridades a un segundo tractor-trailer con más chips. La información de los sospechosos permitió a los policías evitar un tercer golpe; Los incidentes parecen ser el trabajo de una "sophisticada organización criminal". Los chips NVIDIA son un objetivo lógico para los ladrones, ya que son muy valiosos; Un rack de chips Vera Rubin NVL72 cuesta entre $5 y $8 millones. Las autoridades dicen que todos los chips robados fueron devueltos a sus transportistas. Sin embargo, la investigación sigue en curso, ya que más chips podrían aparecer. NVIDIA aún no ha comentado sobre este incidente, probablemente porque tiene más problemas que resolver. La empresa está involucrada en una crisis de seguridad nacional después de que el CEO Jensen Huang engañó a su esposa con varias mujeres, incluyendo a Alice Huang, una ejecutiva china que muchos creen que es una espía para Pekín. La empresa inicialmente la removió del cargo, pero la reinstaló después de presión del presidente Trump. Los legisladores han sido críticos tanto de la empresa como de la administración, por lo que la aparición de $200 millones de chips en tractor-trailers robados probablemente no ayudará a mejorar la situación.
-
-Por qué importa:
-La noticia es importante porque muestra la falta de seguridad de las empresas tecnológicas y la posibilidad de que sus productos sean utilizados para fines malintencionados. La situación de NVIDIA es particularmente preocupante debido a las acusaciones de espionaje y la crisis de seguridad nacional que rodea al CEO.</summary>
-    <published>2026-12-17T16:37:24+00:00</published>
+La temporada de Aston Martin fue tan difícil que comparar sus rendimientos relativos parece tan absurdo como el total de puntos de Lance Stroll al final del año. La combinación de la nueva fábrica de Aston Martin, el genio de diseño de Adrian Newey y el poder de los motores de Honda había generado altas expectativas para el primer año bajo las nuevas regulaciones.</summary>
+    <published>2026-12-18T11:50:14+00:00</published>
   </entry>
   <entry>
     <id>https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/</id>
     <title>[Tecnología] Un nuevo fondo para ayudar a los científicos a validar ideas generadas por la inteligencia artificial</title>
-    <updated>2026-12-17T18:23:59.772627+00:00</updated>
+    <updated>2026-12-18T16:17:54.872819+00:00</updated>
     <author>
       <name>Technology</name>
     </author>
@@ -335,7 +279,7 @@ Este fondo de investigación es importante porque ayuda a los científicos a ava
   <entry>
     <id>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</id>
     <title>[Tecnología] Meta’s Muse wants to be the voice of your app</title>
-    <updated>2026-12-17T18:23:59.772590+00:00</updated>
+    <updated>2026-12-18T16:17:54.872779+00:00</updated>
     <author>
       <name>TechCrunch</name>
     </author>
@@ -347,65 +291,65 @@ El Muse Realtime Voice es un modelo de habla a habla que busca proporcionar resp
     <published>2026-12-17T18:00:31+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/taskade/history-of-browserbase-the-browser-for-ai-agents-2023-to-2026-1hm1</id>
-    <title>[Programación] Historia de Browserbase: El navegador para agentes de inteligencia artificial, 2023 a 2026</title>
-    <updated>2026-12-17T18:23:59.772551+00:00</updated>
+    <id>https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale</id>
+    <title>[Tecnología] Amazon’s latest streaming sticks are over 50 percent off right now</title>
+    <updated>2026-12-18T16:17:54.872742+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>The Verge</name>
     </author>
-    <link href="https://dev.to/taskade/history-of-browserbase-the-browser-for-ai-agents-2023-to-2026-1hm1"/>
-    <summary>Browserbase, fundada por Paul Klein IV en enero de 2024, ha alcanzado una valución de $300 millones en junio de 2025 y ha recaudado $67.5 millones en capital. La empresa ha lanzado varios productos, incluyendo Stagehand y Director, que ofrecen herramientas para controlar un navegador con código y lenguaje natural. Browserbase ha alcanzado más de 10.000 clientes y 35 millones de sesiones de navegador al mes. La empresa ha establecido una alianza con Cloudflare, Okta, Stytch, 1Password y Fingerprint, entre otros, para ofrecer una plataforma web para agentes. En junio de 2026, Browserbase Agents ofreció un agente gestionado a través de una sola llamada a API. La empresa ha crecido casi exclusivamente a través de sign-ups inbound y ha reportado más de $3 millones en ingresos y 1.000+ clientes en la ronda de Series B. Paul Klein IV ha hecho una apuesta pública de que la empresa será una compañía de billones de dólares en un día. La empresa ha introducido nuevas características, incluyendo Functions, Fetch y Search APIs, un Gateway de modelos y Agentes de Browserbase, en 2026.
+    <link href="https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale"/>
+    <summary>Amazon está vendiendo sus streaming sticks de midrango, como el Fire TV Stick 4K Plus, por menos de $30. El Fire TV Stick 4K Plus se vende por $27.99 con el código promocional JINGLEBELLS, lo que es $42 de descuento. El mismo código reduce el precio a $24.49 para nuevos clientes, lo que es aproximadamente igual al precio de su reemplazo, el Fire TV Stick 4K, que se vende por $24.99 con un descuento de $35. Ambos modelos tienen acceso a aplicaciones de streaming populares como Netflix, Disney Plus, HBO Max y Prime Video, y soportan Alexa Plus. El Fire TV Stick 4K Plus tiene algunas ventajas, como el soporte a Dolby Vision y Dolby Atmos, pero su sucesor tiene la ventaja de poder conectarse directamente a la entrada USB de la TV. El Fire TV Stick 4K, por otro lado, tiene una versión más conveniente.
 
 Por qué importa:
-Browserbase es una empresa de San Francisco que ofrece navegadores en la nube para agentes de inteligencia artificial y código de automatización; La empresa ha establecido una alianza con Cloudflare, Okta, Stytch, 1Password y Fingerprint, entre otros, para ofrecer una plataforma web para agentes. La creación de Browserbase se debe a la creciente necesidad de herramientas para automatizar tareas en la web, lo que ha llevado a la creación de agentes de inteligencia artificial y código de automatización.</summary>
-    <published>2026-12-16T14:00:00+00:00</published>
+Estas ofertas son una buena oportunidad para aquellos que buscan mejorar su experiencia de streaming.</summary>
+    <published>2026-12-18T15:21:38+00:00</published>
   </entry>
   <entry>
-    <id>https://dev.to/amirapanel/install-wordpress-on-your-own-server-20ag</id>
-    <title>[Programación] Instalar WordPress en tu propio servidor</title>
-    <updated>2026-12-17T18:23:59.772511+00:00</updated>
+    <id>https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/</id>
+    <title>[Tecnología] Cuándo es mejor tener dos discos duros integrados que uno para tu PC</title>
+    <updated>2026-12-18T16:17:54.872703+00:00</updated>
     <author>
-      <name>DEV Community</name>
+      <name>Engadget - Technology News &amp; Expert Reviews</name>
     </author>
-    <link href="https://dev.to/amirapanel/install-wordpress-on-your-own-server-20ag"/>
-    <summary>En este tutorial, se muestra cómo instalar WordPress en tu propio servidor, manteniéndolo actualizado y seguro. El proceso implica seleccionar un dominio, crear un título y un usuario administrativo, y configurar la seguridad. Además, se explican cómo actualizar plugins y vulnerabilidades. El tutorial también menciona la importancia de mantener la seguridad y la actualización constante. El panel de control Amira Solo Community es una opción de alojamiento gratuito y de código abierto. Se proporcionan enlaces a una demo y a una guía de instalación. El proyecto se encuentra en GitHub y se puede encontrar más tutoriales en YouTube.
+    <link href="https://www.engadget.com/2344699/when-two-drives-better-than-one-pc/"/>
+    <summary>La mayoría de los PCs soportan múltiples dispositivos de almacenamiento, pero muchos se contentan con un solo disco duro o SSD debido a sus grandes capacidades. Sin embargo, en ciertas situaciones, tener dos o más discos duros integrados puede ser la mejor opción. Esto se debe a que permite agregar almacenamiento adicional a bajo costo mediante discos duros. Además, puede ser beneficioso para la limpieza del sistema y ciertos trabajos intensivos. Los usuarios que duale boot pueden reservar discos individuales para cada sistema operativo, lo que facilita la instalación y el mantenimiento. Por otro lado, los usuarios de video edición pueden utilizar un segundo disco como un disco de escritura adicional, lo que mejora su rendimiento y confiabilidad.
 
 Por qué importa:
-El panel de control Amira Solo Community es una herramienta de alojamiento gratuito y de código abierto que ofrece una variedad de características. Es una opción viable para aquellos que buscan instalar WordPress en su propio servidor.</summary>
-    <published>2026-12-16T14:00:00+00:00</published>
+Es importante tener en cuenta que los discos duros son más económicos que los SSDs por unidad de almacenamiento; Un disco duro de 4TB puede costar alrededor de $200, mientras que un SSD equivalente puede costar más de $350. Además, tener dos discos duros puede ser beneficioso para los usuarios que están actualizando un sistema existente, ya que permite agregar almacenamiento sin tener que reemplazar el disco principal.</summary>
+    <published>2026-12-18T15:45:00+00:00</published>
   </entry>
   <entry>
-    <id>https://css-tricks.com/scrollytelling-css-animation-timelines/</id>
-    <title>[Programación] Remixable Scrollytelling con Cronogramas de Animación</title>
-    <updated>2026-12-17T18:23:59.772471+00:00</updated>
+    <id>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</id>
+    <title>[Tecnología] OpenAI agrega chat de video a ChatGPT</title>
+    <updated>2026-12-18T16:17:54.872655+00:00</updated>
     <author>
-      <name>CSS-Tricks</name>
+      <name>TechCrunch</name>
     </author>
-    <link href="https://css-tricks.com/scrollytelling-css-animation-timelines/"/>
-    <summary>El autor de un artículo reciente ha compartido sus experiencias con la tecnología CSS random() y su uso en la creación de experiencias interactivas y personales. El autor ha utilizado CSS random() para variar el tamaño y posición de elementos en un paisaje que se desplaza a la derecha, seleccionar contenido y mostrar o ocultar elementos en un fragmento de código. El autor también ha utilizado CSS random() para simular la función random-item() en un fragmento de código y generar palabras aleatorias en un juego de Mad Libs. Además, el autor ha aprendido que la tecnología puede ser utilizada para mejorar la vida, pero también puede ser utilizada para explotar a las personas. El autor se ha dado cuenta de que la identidad es algo que se puede redefinir y que no tiene que estar limitado por la edad o el trabajo. El autor ha estado en la corte familiar durante dos años buscando justicia por cómo sus hijos fueron tratados. El autor ha decidido redefinir qué significa "ganar" en su vida personal y profesional. El autor busca mantener su salud física, su sanidad mental y su curiosidad, en lugar de perderse a sí mismo. El autor quiere tener una relación amorosa y respetuosa con su familia, incluyendo a sus hijos y su esposa; El autor no quiere caer en la trampa de la venganza y la retaliación con su ex. El autor ha encontrado que la tecnología puede ser una herramienta poderosa para crear experiencias interactivas y personales.
+    <link href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"/>
+    <summary>OpenAI lanzó una nueva versión de su modelo de lenguaje, GPT-Live-1.2, que puede entender video, permitiendo a los usuarios mostrar ChatGPT lo que está alrededor de ellos a través de su cámara de teléfono para obtener respuestas basadas en lo que ven. Esta función es útil para traducir menús, entender la función de un componente en una máquina, o obtener una guía paso a paso para construir muebles. Los usuarios también pueden compartir su pantalla de teléfono con ChatGPT para obtener respuestas. La nueva versión del modelo viene con mejoras en inteligencia, percepción auditiva y capacidad para seguir instrucciones. GPT-Live-1.2 es el modelo por defecto para la voz para los usuarios de ChatGPT Plus, Pro, Business y Enterprise, con la capacidad de compartir video y pantalla. La versión Quip es el modelo por defecto para la voz para los usuarios de ChatGPT Free y Go. Además, OpenAI lanzó 15 nuevas voces en inglés, árabe egipcio, mandarín, español y turco. El nuevo modelo está disponible para desarrolladores a través de una API y está siendo probado por organizaciones como Be My Eyes, una aplicación de asistente visual. Esta nueva función pone a ChatGPT en competencia con Google's Gemini Live, que lanzó la capacidad de tomar acción como actualizar una lista hace un mes. Los modelos como este pueden ser beneficiosos para los planes de hardware de OpenAI si el dispositivo tiene una cámara para proporcionar
 
 Por qué importa:
-El autor del artículo ha compartido sus experiencias con la tecnología CSS random() y su uso en la creación de experiencias interactivas y personales; El autor ha utilizado CSS random() para variar el tamaño y posición de elementos en un paisaje que se desplaza a la derecha, seleccionar contenido y mostrar o ocultar elementos en un fragmento de código. El autor ha aprendido que la tecnología puede ser utilizada para mejorar la vida, pero también puede ser utilizada para explotar a las personas; El autor se ha dado cuenta de que la identidad es algo que se puede redefinir y que no tiene que estar limitado por la edad o el trabajo.</summary>
-    <published>2026-12-16T15:12:41+00:00</published>
+visual; El modelo GPT-Live-1.2 se puede utilizar para mejorar la experiencia del usuario y ofrecer respuestas más precisas; CONTEXTO_ES: Esta nueva función de chat de video puede mejorar significativamente la experiencia del usuario al permitirles obtener respuestas más precisas y relevantes. La capacidad de compartir pantalla y video puede ser especialmente útil para usuarios que necesitan obtener ayuda para realizar tareas complejas.</summary>
+    <published>2026-12-18T16:00:00+00:00</published>
   </entry>
   <entry>
-    <id>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</id>
-    <title>[Programación] Cómo utilizar evals para hacer que GitHub Copilot sea más efectivo</title>
-    <updated>2026-12-17T18:23:59.772427+00:00</updated>
+    <id>https://gizmodo.com/scientists-made-glow-in-the-dark-wood-using-fungus-and-it-lights-up-for-years-2000853895</id>
+    <title>[Tecnología] Los científicos han creado madera que emite luz en la oscuridad utilizando hongos y puede brillar durante años</title>
+    <updated>2026-12-18T16:17:54.872438+00:00</updated>
     <author>
-      <name>The GitHub Blog</name>
+      <name>Gizmodo</name>
     </author>
-    <link href="https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"/>
-    <summary>GitHub Copilot es una herramienta de inteligencia artificial que ayuda a los desarrolladores a escribir código más rápido. Para hacer que esta herramienta sea más efectiva, se pueden utilizar evals, que son sesiones de prueba que permiten a los usuarios evaluar el rendimiento de diferentes modelos de Copilot. Los usuarios deben instalar las herramientas adecuadas, elegir una tarea que realicen con frecuencia, definir claramente el trabajo y el resultado bueno, y pedir a Copilot que les ayude. También es importante comparar los resultados de diferentes modelos y correr la evaluación varias veces con cada modelo antes de elegir uno. Los modelos pueden tener diferentes velocidades de ejecución, cantidades de tokens y costos. Correr un eval usa tus créditos de inteligencia artificial de Copilot. Los graders que piden que un modelo de inteligencia artificial juzgue el resultado, como si la resumen fuera claro, también usan créditos. Por defecto, nada corre sin tu aprobación, así que revisa primero los herramientas, permisos y costos. Es recomendable correr la evaluación varias veces con cada modelo antes de elegir uno. Puedes pedir a Copilot mejorar la habilidad utilizando los resultados de un modelo en particular.
+    <link href="https://gizmodo.com/scientists-made-glow-in-the-dark-wood-using-fungus-and-it-lights-up-for-years-2000853895"/>
+    <summary>Los científicos de la Swiss Federal Laboratories for Materials Science and Technology (Empa) han creado madera que emite luz en la oscuridad utilizando hongos. La madera se infunde con bioluminescentes hongos y puede brillar durante años. El equipo de investigación, liderado por Francis Schwarze, ha creado varios prototipos de madera que emiten luz y ha estudiado cómo funcionan. La madera se infunde con hongos que producen una sustancia llamada luciferin, que puede emitir una luz verde. El equipo ha descubierto que la densidad del madera y la forma en que se infunde con los hongos afectan la intensidad de la luz. La madera puede brillar durante años, pero requiere constantes ciclos de rehidratación para mantener viva la luz. El equipo está trabajando en encontrar formas de mantener la madera hidratada y diseñar materiales que no pierdan masa debido a la colonización de los hongos.
 
 Por qué importa:
-Los evals son una herramienta valiosa para mejorar el rendimiento de GitHub Copilot, ya que permiten a los usuarios evaluar el rendimiento de diferentes modelos y elegir el que mejor se adapte a sus necesidades. Al utilizar evals, los usuarios pueden asegurarse de que el modelo que elijan sea capaz de realizar tareas de manera efectiva y eficiente.</summary>
-    <published>2026-12-16T17:31:44+00:00</published>
+La creación de madera que emite luz en la oscuridad puede parecer algo mágico, pero en realidad es el resultado de la combinación de la biología y la tecnología; Los científicos están interesados en crear materiales sostenibles y de bajo consumo de energía, y la madera es una de las opciones más prometedoras; La bioluminescencia de los hongos es un fenómeno natural que ha sido estudiado y emulado en el laboratorio. El equipo de investigación de Empa ha trabajado durante años para entender cómo funcionan los hongos y cómo pueden ser utilizados para crear materiales innovadores.</summary>
+    <published>2026-12-18T16:00:21+00:00</published>
   </entry>
   <entry>
     <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
     <title>[Programación] Deuda de accesibilidad en el flujo de trabajo de Vibe Coding</title>
-    <updated>2026-12-17T18:23:59.772359+00:00</updated>
+    <updated>2026-12-18T16:17:54.872401+00:00</updated>
     <author>
       <name>Articles on Smashing Magazine — For Web Designers And Developers</name>
     </author>
@@ -419,7 +363,7 @@ La accesibilidad es un tema importante en la industria de la programación, ya q
   <entry>
     <id>https://dev.to/kondasviktor/saymd-10-is-live-voice-inbox-new-plans-gemini-transcribe-1-dhm</id>
     <title>[Programación] saymd 1.0 es live: voice inbox, new plans, Gemini Transcribe 1</title>
-    <updated>2026-12-17T18:23:59.772242+00:00</updated>
+    <updated>2026-12-18T16:17:54.872362+00:00</updated>
     <author>
       <name>DEV Community</name>
     </author>
@@ -429,5 +373,61 @@ La accesibilidad es un tema importante en la industria de la programación, ya q
 Por qué importa:
 La herramienta saymd 1.0 es una herramienta de asistencia para la creación de especs de código, que utiliza el modelo de texto a voz de Gemini Transcribe 1; La herramienta ofrece diferentes planes, incluyendo un plan gratuito y dos planes de pago. El modelo de texto a voz de Gemini Transcribe 1 es más rápido y preciso que el modelo de texto a voz de Gemini 3.5 Transcribe, según un test de voz realizado por el creador de la herramienta.</summary>
     <published>2026-12-17T18:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</id>
+    <title>[Programación] ¿Cómo elige GitHub Copilot Fusion un modelo y otras preguntas de GitHub Copilot Day?</title>
+    <updated>2026-12-18T16:17:54.872322+00:00</updated>
+    <author>
+      <name>The GitHub Blog</name>
+    </author>
+    <link href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"/>
+    <summary>GitHub Copilot Fusion se estrenó el 15 de diciembre de 2026. Puede elegir el modelo o combinación de modelos para cada tarea según el nivel de esfuerzo elegido. Esto reduce el costo en un 58% en comparación con Opus 5.5 Max con Claude Code. Además, reduce el consumo de energía en un 41% en comparación con Opus 5.5 Max con Claude Code. GitHub Copilot Fusion permite a los desarrolladores crear fábricas de software que integran estándares, checks y revisión en los flujos de trabajo de los agentes. También permite compartir automaciones entre repositorios y compartir resultados de código y revisión de código. Los desarrolladores pueden utilizar agentes de código para automatizar tareas. A partir del 15 de diciembre, se puede abrir un terminal en un sandbox y buscar archivos y enviar un puerto para probar una aplicación desde su propio dispositivo. Se pueden crear sandboxes aislados y de corta duración en los que se clonan los repositorios y se ejecutan comandos y pruebas. Se pueden establecer presupuestos para la facturación basada en el uso y políticas de modelo para elegir qué modelos pueden utilizar las personas y GitHub Copilot Fusion.
+
+Por qué importa:
+GitHub Copilot Fusion es una herramienta que permite a los desarrolladores crear software de manera más eficiente y sostenible. Su lanzamiento es importante porque ofrece una solución más asequible y eficiente para las tareas de desarrollo de código.</summary>
+    <published>2026-12-17T23:34:10+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/andystanly/designing-zero-spoiler-qr-rooms-and-ink-friendly-print-kits-for-living-room-web-games-892</id>
+    <title>[Programación] Designando salas de QR cero-espaldas y kits de impresión amigables con tinta para juegos de sala web de vivo</title>
+    <updated>2026-12-18T16:17:54.872278+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/andystanly/designing-zero-spoiler-qr-rooms-and-ink-friendly-print-kits-for-living-room-web-games-892"/>
+    <summary>La mayoría de los juegos de partido de navegador asumen uno de dos extremos: o bien todos miran una pantalla de laptop, o cada jugador descarga una aplicación y crea una cuenta antes de comenzar la primera ronda. En un salón de vivienda real con adolescentes, padres y abuelos compartiendo una cama de sofá, ambos extremos crean un abandono instantáneo. Mientras se iteraba en GiftMystery (un juego de deducción de regalos cooperativo gratuito para 3 a 6 jugadores), se encontró que tres patrones de entrega ligeros cubren casi cada hogar de la casa sin forzar inscripciones: Pass-One-Phone Local Mode: cero viajes de red. Una vez que el anfitrión hace clic en Start, la clave de empaque sale del DOM de inmediato, de modo que nadie puede accidentalmente deslizar hacia atrás y revelar los regalos. Agregar un modo de orden de apertura sin anfitrión también eliminó el bloqueo de un solo anfitrión cuando todos quieren resolver juntos, y funciona limpiamente incluso cuando cada persona tiene una pila de varios regalos. Per-Seat QR Seal Links: cuando los jugadores prefieren leer en su propio teléfono, un código QR compartido abre un selector de asiento (/?g=&amp;amp;p=) donde cada persona rompe solo su propia envoltura de tinta sellada. Las respuestas se verifican en el lado del servidor, de modo que inspeccionar la página fuente nunca revela la solución. Print-CSS Tabletop Stationery: utilizando @media imprimible con fronteras monocromáticas crispas, líneas de corte puntiagudas y un código QR compacto, una sola página de navegador se puede doble como etiquetas de regalos cortadas (#01–#06), hojas de descifrado flexibles y una clave maestra del anfitrión separada en una página, ideal para mesas de trabajo sin pantalla o envolturas de sorpresas como boletos de concierto y viajes fin de semana. Para seis configuraciones de salón de vivienda probadas, incluyendo tamaños de caja de decoy para adolescentes, envolturas de regalos de experiencia, y revelaciones a distancia de video llamadas, vea el guía completo: https://mygiftmystery.com/gift-puzzle-ideas
+
+Por qué importa:
+Estos avances permiten a los jugadores disfrutar de una experiencia de juego más inmersiva y social, sin la necesidad de tecnología avanzada o compromisos de tiempo.</summary>
+    <published>2026-12-18T15:59:34+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</id>
+    <title>[Programación] Agregar consultas CodeQL personalizadas a Code Scanning</title>
+    <updated>2026-12-18T16:17:54.872224+00:00</updated>
+    <author>
+      <name>The GitHub Blog</name>
+    </author>
+    <link href="https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/"/>
+    <summary>Code Scanning utiliza CodeQL para detectar vulnerabilidades en el código de los proyectos de código abierto de GitHub. CodeQL produce resultados de alerta en formato SARIF al finalizar el análisis. Se pueden filtrar carpetas irrelevantes agregando paths-ignore a la configuración personalizada. Se pueden crear consultas CodeQL para detectar vulnerabilidades específicas en el código. El VS Code CodeQL Starter Workspace es una herramienta fácil de usar para crear y probar consultas CodeQL. Copilot puede sugerir consultas CodeQL y modelos según sea necesario; Se pueden crear paquetes CodeQL para compartir consultas y modelos. Code Scanning puede detectar vulnerabilidades en proyectos de código abierto de GitHub de forma gratuita. La configuración predeterminada es fácil de usar y se puede activar en varios clics. La configuración avanzada permite personalizar la configuración de Code Scanning y agregar consultas personalizadas. Code Scanning utiliza un flujo de trabajo de GitHub Actions que incluye pasos para verificar el código, iniciar el análisis de vulnerabilidades y subir los resultados.
+
+Por qué importa:
+Code Scanning es una herramienta de análisis de código estático que ayuda a los desarrolladores a detectar vulnerabilidades en su código. Al agregar consultas CodeQL personalizadas, los desarrolladores pueden enfocar el análisis en las áreas más críticas de su código; Esto puede ayudar a mejorar la seguridad y la calidad del código.</summary>
+    <published>2026-12-18T16:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/jaldrishti/groundwater-exploration-methods-combine-signals-cut-risk-524l</id>
+    <title>[Programación] Combina señales, reduce el riesgo</title>
+    <updated>2026-12-18T16:17:54.872130+00:00</updated>
+    <author>
+      <name>DEV Community</name>
+    </author>
+    <link href="https://dev.to/jaldrishti/groundwater-exploration-methods-combine-signals-cut-risk-524l"/>
+    <summary>Cada método de exploración del agua subterránea ve solo una parte de la imagen; Al combinarlos, cada uno con su fidelidad y su fuente, se reduce el riesgo de un pozo seco; El artículo explica las señales, cómo se combinan y dónde se mantiene la incertidumbre. El método de JalDrishti combina datos de satélite, modelos de relieve, registros de lluvia y humedad del suelo, mapas de geología y hidrogeomorfología, y pozos de observación. Cada método tiene puntos ciegos; Un parche verde puede ser irrigado por un canal, no alimentado por agua subterránea; Un mapa de geología regional puede ser dibujado a una escala demasiado grande para un campo. Un pozo cercano puede perforar una fractura diferente; Un bajo resistividad puede ser arcilla; Al combinar las pruebas, se cubren las debilidades de uno con las fortalezas del otro. El método de JalDrishti sigue tres principios: registrar la procedencia de cada entrada, re-ponderar sobre lo que se tiene disponible y ser determinista. El método utiliza datos de Copernicus Sentinel-2, Copernicus de elevación, ERA5 de lluvia y humedad del suelo, NASA POWER de climatología, pozos de observación cercanos y mapas de geología o hidrogeomorfología donde existan. Cada entrada se registra con su fuente y fecha; Los pesos se normalizan sobre los datos disponibles, y se establece un límite con los conjuntos de forma, y se bloquea el escaneo cuando no hace sentido, como cuando la mayoría del área es agua abierto. No hay aleatoriedad: los mismos datos dan el mismo informe; El resultado es una probabilidad de agua del 0 al 100 con un nivel de confianza, un punto de perforación recomendado, una banda de profundidad y las razones detrás de cada una, con fuentes. El método se puede utilizar en diferentes estakes, desde moderados hasta altos, y se puede utilizar en diferentes áreas, como campos, villas, o estancias. El método se utiliza para reducir el riesgo de un pozo seco, pero no es una garantía; El método de JalDrishti se utiliza para explorar el agua subterránea de manera segura y eficiente.
+
+Por qué importa:
+El agua subterránea es un recurso vital, pero su localización y cantidad son difíciles de determinar; Cada método de exploración del agua subterránea tiene sus propias limitaciones; Los satélites ven solo la superficie, los mapas de geología regional ven solo la roca y los pozos de observación ven solo unos pocos puntos; Al combinar estos métodos, cada uno con su fidelidad y su fuente, se reduce el riesgo de un pozo seco. El método de JalDrishti es una herramienta útil para los agricultores, los mineros y los desarrolladores de agua que buscan localizar el agua subterránea de manera segura y eficiente.</summary>
+    <published>2026-12-18T16:00:00+00:00</published>
   </entry>
 </feed>
